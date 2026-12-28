@@ -1,0 +1,11 @@
+# Changelog
+
+All notable scientific and engineering milestones of **Glypton-Dendron** (Paper I, covering Glypton `v5.0`–`v5.2`).
+
+## [1.0.0] - 2026-12-28 (Paper I Zenodo & GitHub Release)
+### Added
+- **Bilingual Scientific Monograph:** Complete LaTeX + compiled PDF editions in English (`paper/glypton_dendron_paper_en.pdf`) and Spanish (`paper/glypton_dendron_paper_es.pdf`), 24 verified BibTeX citations, and 8 vector PDF + 300-DPI PNG figures generated deterministically from verified JSONs and Lean 4 logs.
+- **v5.0 Biophysical Active-Dendrite Core & Deep Credit (`dendron_core_rs`, `dendron_deep_rs`):** Non-monotonic dCaAP basal subunits, ATP/MDL metabolic pruning (`EXP-D1/D2/D3`), and 4–16 layer local-credit architectures (`EXP-D4`: `98.36%` vs `41.36%` ResNet-BP on 4-task continual learning with 0% forgetting; `M2-R23` learning-rate and $\mu$PC audit).
+- **v5.1 Context-Free Autonomous Compartmentalization, Epigenetic Macros & Adaptive Routing (`continuo_rs`, `macros_rs`):** Task-ID-free drift detection (`CP-F1=1.00`), 10-task (`99.26%`) and 100-task sparse growth (`85.62%`–`90.01%`), shunting-inhibition veto on partial contradictory interference (`98.67%` joint vs `49.58%` without veto), few-shot positive transfer (`+17.25 pp` to `+20.33 pp`, 10/10 seeds), and epigenetic methylated program-search macros (`72.8%` / `64.6%`).
+- **v5.2 Production Supermask-16, VOI Adaptive Router & Atomic Persistence (`supermask_rs`, `voi_router_rs`):** Frozen 16-base `Auto-Supermask-16` reaching `96.36%` (100 tasks, 544 KB) and `98.11%` (200 distinct tasks, 748 KB, 27 MB RSS, `1.46 KB/task`, `100%` retention, `p50=0.122 ms` serving, `0` `/forget` residues); physical `E-Stitch` (`12.66×` speedup at L=16); epistemic/aleatoric `VOI Router` (`3.0×–5.32×` faster than v5.1, `0` monotone $\mu$PC energy violations); OOG Sleep Library (`0.46 ms` median, `0/240` errors, `100%` trap abstention).
+- **Formal Verification Ledger:** `213` standalone Lean 4.36.0 theorems and lemmas across 7 modules (`Dendron50`, `Continuo51`, `Enrutado51`, `Macros51`, `Supermask52`, `VoiRouter52`, `OpenPL05_52`) with `17/17` falsified negative controls rejected, `0` Mathlib, `0` `sorryAx`, `0` `native_decide`, and `0` warnings.

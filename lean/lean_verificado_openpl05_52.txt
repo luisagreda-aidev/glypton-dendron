@@ -1,0 +1,34 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: OpenPL05_52.lean
+ExitCode: 0
+DeclaredTheorems: 21
+PrintedAxiomAudits: 21
+NegativeControlsRejected: 2/2
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'OpenPL05_52.active_passive_role_equivalence' does not depend on any axioms
+'OpenPL05_52.active_passive_never_flagged_inversion' depends on axioms: [propext]
+'OpenPL05_52.active_passive_verified_zero_fp' depends on axioms: [propext]
+'OpenPL05_52.svo_ovs_case_equivalence' does not depend on any axioms
+'OpenPL05_52.passive_ovs_role_equivalence' does not depend on any axioms
+'OpenPL05_52.svo_ovs_verified_zero_fp' depends on axioms: [propext]
+'OpenPL05_52.open_asymmetric_role_inversion_always_caught' depends on axioms: [propext]
+'OpenPL05_52.open_asymmetric_passive_inversion_caught' depends on axioms: [propext]
+'OpenPL05_52.open_asymmetric_ovs_inversion_caught' depends on axioms: [propext]
+'OpenPL05_52.open_asymmetric_inversion_always_rejected' depends on axioms: [propext]
+'OpenPL05_52.symmetric_verb_swap_never_flagged' depends on axioms: [propext]
+'OpenPL05_52.symmetric_verb_swap_always_approved' depends on axioms: [propext]
+'OpenPL05_52.symmetric_verb_still_catches_polarity_flip' depends on axioms: [propext]
+'OpenPL05_52.mem_le_maxNatList' depends on axioms: [propext]
+'OpenPL05_52.inClosedList_false_of_gt_max' depends on axioms: [propext]
+'OpenPL05_52.closed_list_blind_spot_exists' depends on axioms: [propext]
+'OpenPL05_52.spanish_negative_concord_single_negation' does not depend on any axioms
+'OpenPL05_52.paired_unit_mismatch_always_rejected' depends on axioms: [propext]
+'OpenPL05_52.thymic_oneshot_gate_blocks_all_open_inversions' depends on axioms: [propext]
+'OpenPL05_52.thymic_oneshot_gate_allows_legitimate_paraphrases' depends on axioms: [propext]
+'OpenPL05_52.shunting_veto_dominates_excitation' depends on axioms: [propext]
+
+--- NEGATIVE CONTROLS ---
+[REJECTED exit=1] NegControl_OpenPL05_52_1.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_OpenPL05_52_1.lean:23:88: error: unsolved goals
+[REJECTED exit=1] NegControl_OpenPL05_52_2.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_OpenPL05_52_2.lean:9:69: error: unsolved goals

@@ -1,0 +1,43 @@
+{
+  "title": "Glypton-Dendron (v5.0–v5.2): Biophysical Active-Dendrite Compartmentalization, Zero-Forgetting 200-Task Continual Learning Without Task IDs or Replay, VOI Adaptive Routing, and 213 Standalone Lean 4.36.0 Formal Proofs",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Agreda Gonzalez, Luis Eduardo",
+      "affiliation": "Independent Researcher, Caracas, Venezuela",
+      "orcid": "0009-0005-0761-9337"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "Active Dendrites",
+    "Dendritic Calcium Action Potentials (dCaAP)",
+    "Continual Learning",
+    "Catastrophic Forgetting",
+    "Task-Free Continual Learning",
+    "Replay-Free Continual Learning",
+    "Supermasks",
+    "Backpropagation-Free Deep Learning",
+    "Burstprop",
+    "Predictive Coding (muPC)",
+    "Shunting Inhibition",
+    "Value-of-Information Routing",
+    "Epigenetic Program Synthesis",
+    "Formal Verification",
+    "Lean 4",
+    "Rust"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/luisagreda-aidev/glypton-dendron",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Glypton-Dendron Paper I (v1.0.0, covering Glypton v5.0–v5.2). Complete reproducible scientific monograph and zero-dependency Rust/Lean 4 software bundle: English (glypton_dendron_paper_en.pdf) and Spanish (glypton_dendron_paper_es.pdf) compiled PDFs, LaTeX sources, 24 verified BibTeX citations, 8 vector PDF + 300-DPI PNG publication figures, deterministic figure generator (paper/generate_figures.py), 6 pure-Rust zero-dependency crates (dendron_core_rs, dendron_deep_rs, continuo_rs, supermask_rs, voi_router_rs, macros_rs), 10 verified JSON experimental logs, and 213 standalone Lean 4.36.0 theorems across 7 modules (0 Mathlib, 0 sorryAx, 0 native_decide, 0 warnings, 17/17 falsified negative controls rejected). Key verified findings: (1) Single-neuron dCaAP + ATP/MDL achieves 100% XOR/Parity-6/Parity-8 with 40x–160x fewer parameters, 96.80% test accuracy at 30% label noise (0 consolidated buds at 50% pure noise), and sublinear scaling (beta_train=0.456 up to d_in=4096); (2) Deep 16-layer local-credit Hybrid-Dendron (0 global backprop, 0 W^T) reaches 99.63% hierarchical parity and 98.36% 4-task continual learning (100% retention, 0% forgetting, 8.66s) vs. 41.36% for ResNet-BP (+57.0 pp); (3) Context-free Supermask-16 achieves 96.36% across 100 distinct tasks (544 KB, 16.8 MB RSS) and 98.11% across 200 distinct tasks (748 KB, 27.0 MB RSS, 100% retention, CP-F1=1.00, 1.46 KB/task, p50=0.122 ms serving, 0 forget residues); (4) Shunting inhibition veto solves partial contradictory interference (98.67% joint, 0.17 pp dip vs. 49.58% without veto) while preserving +20.33 pp few-shot positive transfer (LCB95=+16.71 pp, 10/10 seeds); (5) Physical E-Stitch delivers 12.66x inference speedup at L=16 and VOI routing cuts compute 3.0x–5.32x vs. confidence routing with 0 monotone muPC energy violations."
+}

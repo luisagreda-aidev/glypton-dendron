@@ -1,0 +1,33 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: VoiRouter52.lean
+ExitCode: 0
+DeclaredTheorems: 20
+PrintedAxiomAudits: 20
+NegativeControlsRejected: 2/2
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'VoiRouter52.quota_token_conservation' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.quota_escalations_hard_bound_with_burst' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.quota_total_cost_eq' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_quota_cost_hard_bound' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_quota_cost_hard_bound_with_burst' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_quota_100pct_aleatoric_hard_bound' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_router_v52_deep_chain_below_2_2x' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.backtrackFrom_monotone' depends on axioms: [propext]
+'VoiRouter52.backtrackStep_monotone' depends on axioms: [propext]
+'VoiRouter52.relaxEarlyStop_monotone' depends on axioms: [propext]
+'VoiRouter52.warmstart_early_stop_monotone' depends on axioms: [propext]
+'VoiRouter52.warmstart_early_stop_sweeps_le_max' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.warmstart_early_stop_immediate_trigger' depends on axioms: [propext]
+'VoiRouter52.warmstart_local_layer_monotone_global' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_filter_never_escalates_when_gain_le_cost' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_filter_escalates_iff_positive_net_utility' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_filter_pointwise_optimal' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_filter_nonnegative_utility' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_filter_strictly_beats_escalating_on_aleatoric' depends on axioms: [propext, Quot.sound]
+'VoiRouter52.voi_policy_batch_optimal' depends on axioms: [propext, Quot.sound]
+
+--- NEGATIVE CONTROLS ---
+[REJECTED exit=1] NegControl_VoiRouter52_1.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_VoiRouter52_1.lean:8:2: error: Tactic `decide` proved that the proposition
+[REJECTED exit=1] NegControl_VoiRouter52_2.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_VoiRouter52_2.lean:10:2: error: omega could not prove the goal:

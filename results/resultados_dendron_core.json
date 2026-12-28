@@ -1,0 +1,1567 @@
+{
+  "subsystem": "dendron-core",
+  "rust_meta": {
+    "crate": "dendron_core_rs",
+    "external_deps": 0,
+    "operators": [
+      "sparse_delayed_basal_branches",
+      "dcaap_band_and_nmda",
+      "shunting_veto_divisive_and_hard",
+      "larkum_basal_apical_asymmetry",
+      "three_factor_eligibility_metaplasticity",
+      "muro1_eprocess_mdl_pacbayes",
+      "thymic_negative_selection_atp_cap"
+    ],
+    "unsafe_code": false,
+    "version": "0.1.0"
+  },
+  "total_wall_seconds": 78.708,
+  "peak_rss_mb": 679.148,
+  "exp_d1": {
+    "experiment": "EXP-D1",
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "tasks": [
+      {
+        "d_in": 2,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 1.2601,
+            "mean": 0.69934,
+            "min": 0.2931,
+            "std": 0.3726862796
+          },
+          "params": {
+            "max": 5,
+            "mean": 5,
+            "min": 5,
+            "std": 0
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 92.8825,
+            "mean": 82.43078,
+            "min": 60.1399,
+            "std": 13.8524132655
+          },
+          "params": {
+            "max": 202,
+            "mean": 202,
+            "min": 202,
+            "std": 0
+          }
+        },
+        "n_test": 4,
+        "n_train": 200,
+        "perceptron": {
+          "acc": {
+            "max": 0.75,
+            "mean": 0.45,
+            "min": 0.25,
+            "std": 0.2091650066
+          },
+          "cpu_ms": {
+            "max": 22.2185,
+            "mean": 17.40466,
+            "min": 8.6007,
+            "std": 5.3870134479
+          },
+          "params": {
+            "max": 6,
+            "mean": 6,
+            "min": 6,
+            "std": 0
+          }
+        },
+        "task": "xor"
+      },
+      {
+        "d_in": 6,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 3,
+            "mean": 3,
+            "min": 3,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 28.1278,
+            "mean": 17.24822,
+            "min": 5.4531,
+            "std": 9.620598291
+          },
+          "params": {
+            "max": 13,
+            "mean": 13,
+            "min": 13,
+            "std": 0
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 1319.6031,
+            "mean": 1253.28844,
+            "min": 1165.2807,
+            "std": 59.4440834361
+          },
+          "params": {
+            "max": 1562,
+            "mean": 1562,
+            "min": 1562,
+            "std": 0
+          }
+        },
+        "n_test": 64,
+        "n_train": 640,
+        "perceptron": {
+          "acc": {
+            "max": 0.5,
+            "mean": 0.5,
+            "min": 0.5,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 82.7662,
+            "mean": 52.9438,
+            "min": 31.9547,
+            "std": 23.1448021674
+          },
+          "params": {
+            "max": 14,
+            "mean": 14,
+            "min": 14,
+            "std": 0
+          }
+        },
+        "task": "parity_6"
+      },
+      {
+        "d_in": 8,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 4,
+            "mean": 4,
+            "min": 4,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 45.3089,
+            "mean": 25.96434,
+            "min": 14.0559,
+            "std": 12.241508252
+          },
+          "params": {
+            "max": 17,
+            "mean": 17,
+            "min": 17,
+            "std": 0
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 0.9890625,
+            "min": 0.95703125,
+            "std": 0.0181965855
+          },
+          "cpu_ms": {
+            "max": 4531.3951,
+            "mean": 4167.07912,
+            "min": 3822.7692,
+            "std": 272.0463551879
+          },
+          "params": {
+            "max": 2722,
+            "mean": 2722,
+            "min": 2722,
+            "std": 0
+          }
+        },
+        "n_test": 256,
+        "n_train": 1600,
+        "perceptron": {
+          "acc": {
+            "max": 0.51171875,
+            "mean": 0.50234375,
+            "min": 0.4921875,
+            "std": 0.0076146831
+          },
+          "cpu_ms": {
+            "max": 181.6014,
+            "mean": 144.75446,
+            "min": 122.2511,
+            "std": 22.9364258697
+          },
+          "params": {
+            "max": 18,
+            "mean": 18,
+            "min": 18,
+            "std": 0
+          }
+        },
+        "task": "parity_8"
+      },
+      {
+        "d_in": 10,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 0.990234375,
+            "min": 0.98046875,
+            "std": 0.0069053397
+          },
+          "branches": {
+            "max": 5,
+            "mean": 4,
+            "min": 3,
+            "std": 0.7071067812
+          },
+          "cpu_ms": {
+            "max": 95.8473,
+            "mean": 72.18696,
+            "min": 44.6776,
+            "std": 21.1435366241
+          },
+          "params": {
+            "max": 21,
+            "mean": 17,
+            "min": 13,
+            "std": 2.8284271247
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 0.9990234375,
+            "mean": 0.9912109375,
+            "min": 0.9892578125,
+            "std": 0.0043673203
+          },
+          "cpu_ms": {
+            "max": 8343.6128,
+            "mean": 7789.80192,
+            "min": 7040.9676,
+            "std": 630.046953716
+          },
+          "params": {
+            "max": 2850,
+            "mean": 2850,
+            "min": 2850,
+            "std": 0
+          }
+        },
+        "n_test": 1024,
+        "n_train": 4200,
+        "perceptron": {
+          "acc": {
+            "max": 0.50390625,
+            "mean": 0.4984375,
+            "min": 0.4892578125,
+            "std": 0.0054635159
+          },
+          "cpu_ms": {
+            "max": 417.8393,
+            "mean": 385.6085,
+            "min": 299.2642,
+            "std": 49.8235838953
+          },
+          "params": {
+            "max": 22,
+            "mean": 22,
+            "min": 22,
+            "std": 0
+          }
+        },
+        "task": "parity_10"
+      },
+      {
+        "d_in": 8,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 2.9925,
+            "mean": 1.9163,
+            "min": 0.8763,
+            "std": 0.9082742207
+          },
+          "params": {
+            "max": 5,
+            "mean": 5,
+            "min": 5,
+            "std": 0
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 0.9921875,
+            "min": 0.98828125,
+            "std": 0.0047841597
+          },
+          "cpu_ms": {
+            "max": 538.5482,
+            "mean": 483.74494,
+            "min": 416.8545,
+            "std": 58.077248524
+          },
+          "params": {
+            "max": 850,
+            "mean": 850,
+            "min": 850,
+            "std": 0
+          }
+        },
+        "n_test": 256,
+        "n_train": 512,
+        "perceptron": {
+          "acc": {
+            "max": 0.96484375,
+            "mean": 0.9546875,
+            "min": 0.92578125,
+            "std": 0.0169370964
+          },
+          "cpu_ms": {
+            "max": 67.3812,
+            "mean": 44.86788,
+            "min": 26.6451,
+            "std": 18.4201125297
+          },
+          "params": {
+            "max": 18,
+            "mean": 18,
+            "min": 18,
+            "std": 0
+          }
+        },
+        "task": "avisos_k2"
+      },
+      {
+        "d_in": 8,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 11.236,
+            "mean": 5.2109,
+            "min": 2.5113,
+            "std": 3.6903004302
+          },
+          "params": {
+            "max": 5,
+            "mean": 5,
+            "min": 5,
+            "std": 0
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 550.8899,
+            "mean": 515.54342,
+            "min": 494.8746,
+            "std": 23.6331023062
+          },
+          "params": {
+            "max": 850,
+            "mean": 850,
+            "min": 850,
+            "std": 0
+          }
+        },
+        "n_test": 256,
+        "n_train": 512,
+        "perceptron": {
+          "acc": {
+            "max": 0.765625,
+            "mean": 0.71953125,
+            "min": 0.63671875,
+            "std": 0.0580968514
+          },
+          "cpu_ms": {
+            "max": 60.9128,
+            "mean": 41.66164,
+            "min": 25.2417,
+            "std": 15.7641077471
+          },
+          "params": {
+            "max": 18,
+            "mean": 18,
+            "min": 18,
+            "std": 0
+          }
+        },
+        "task": "avisos_k3"
+      },
+      {
+        "d_in": 8,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 16.1426,
+            "mean": 9.47598,
+            "min": 3.3566,
+            "std": 4.9350494731
+          },
+          "params": {
+            "max": 5,
+            "mean": 5,
+            "min": 5,
+            "std": 0
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 537.4755,
+            "mean": 470.2365,
+            "min": 431.3554,
+            "std": 43.4839056151
+          },
+          "params": {
+            "max": 850,
+            "mean": 850,
+            "min": 850,
+            "std": 0
+          }
+        },
+        "n_test": 256,
+        "n_train": 512,
+        "perceptron": {
+          "acc": {
+            "max": 0.71875,
+            "mean": 0.4765625,
+            "min": 0.2734375,
+            "std": 0.1982590241
+          },
+          "cpu_ms": {
+            "max": 90.4751,
+            "mean": 54.97326,
+            "min": 38.5637,
+            "std": 20.858863499
+          },
+          "params": {
+            "max": 18,
+            "mean": 18,
+            "min": 18,
+            "std": 0
+          }
+        },
+        "task": "avisos_k4"
+      },
+      {
+        "d_in": 6,
+        "dendron_formal": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "branches": {
+            "max": 3,
+            "mean": 2.8,
+            "min": 2,
+            "std": 0.4472135955
+          },
+          "cpu_ms": {
+            "max": 22.24,
+            "mean": 18.97836,
+            "min": 15.5472,
+            "std": 2.9751942244
+          },
+          "params": {
+            "max": 9,
+            "mean": 8.2,
+            "min": 5,
+            "std": 1.788854382
+          }
+        },
+        "mlp_backprop": {
+          "acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "cpu_ms": {
+            "max": 391.8586,
+            "mean": 342.57224,
+            "min": 320.1196,
+            "std": 28.6654345359
+          },
+          "params": {
+            "max": 1362,
+            "mean": 1362,
+            "min": 1362,
+            "std": 0
+          }
+        },
+        "n_test": 240,
+        "n_train": 480,
+        "perceptron": {
+          "acc": {
+            "max": 0.9,
+            "mean": 0.8583333333,
+            "min": 0.7375,
+            "std": 0.0697838926
+          },
+          "cpu_ms": {
+            "max": 43.5726,
+            "mean": 36.59328,
+            "min": 33.9474,
+            "std": 4.0251315751
+          },
+          "params": {
+            "max": 50,
+            "mean": 50,
+            "min": 50,
+            "std": 0
+          }
+        },
+        "perceptron_bag_of_events_acc": {
+          "max": 0.75,
+          "mean": 0.6725,
+          "min": 0.5833333333,
+          "std": 0.0659203012
+        },
+        "task": "orden_ab_pl05"
+      }
+    ]
+  },
+  "exp_d2": {
+    "d_in": 12,
+    "experiment": "EXP-D2",
+    "invariants": {
+      "apical_hallucination_rate": 0,
+      "apical_hallucinations": 0,
+      "apical_trials": 1000,
+      "shunting_veto_trials": 1000,
+      "shunting_veto_violation_rate": 0,
+      "shunting_veto_violations": 0,
+      "thymic_regression_rate": 0,
+      "thymic_regressions": 0,
+      "thymic_trials": 200
+    },
+    "n_test": 400,
+    "n_train": 1200,
+    "noise_sweep": [
+      {
+        "dendron_muro1": {
+          "consolidated_branches": {
+            "max": 2,
+            "mean": 1.8,
+            "min": 1,
+            "std": 0.4472135955
+          },
+          "max_labiles_observed": {
+            "max": 32,
+            "mean": 32,
+            "min": 32,
+            "std": 0
+          },
+          "overfit_gap": {
+            "max": 0.0083333333,
+            "mean": 0.0016666667,
+            "min": 0,
+            "std": 0.00372678
+          },
+          "pruned_atp": {
+            "max": 410,
+            "mean": 262.6,
+            "min": 176,
+            "std": 88.6414124436
+          },
+          "test_acc": {
+            "max": 1,
+            "mean": 0.994,
+            "min": 0.97,
+            "std": 0.0134164079
+          },
+          "train_acc": {
+            "max": 1,
+            "mean": 0.9956666667,
+            "min": 0.9783333333,
+            "std": 0.0096896279
+          }
+        },
+        "dendron_sin_filtros": {
+          "consolidated_branches": {
+            "max": 1238,
+            "mean": 1132.2,
+            "min": 955,
+            "std": 105.9396054363
+          },
+          "overfit_gap": {
+            "max": 0.0491666667,
+            "mean": 0.0071666667,
+            "min": -0.045,
+            "std": 0.0339863126
+          },
+          "test_acc": {
+            "max": 0.8,
+            "mean": 0.6605,
+            "min": 0.5625,
+            "std": 0.1017257342
+          },
+          "train_acc": {
+            "max": 0.8025,
+            "mean": 0.6676666667,
+            "min": 0.53,
+            "std": 0.1200540966
+          }
+        },
+        "eta": 0,
+        "mlp_backprop": {
+          "overfit_gap": {
+            "max": 0,
+            "mean": 0,
+            "min": 0,
+            "std": 0
+          },
+          "test_acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "train_acc": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          }
+        }
+      },
+      {
+        "dendron_muro1": {
+          "consolidated_branches": {
+            "max": 2,
+            "mean": 1.2,
+            "min": 1,
+            "std": 0.4472135955
+          },
+          "max_labiles_observed": {
+            "max": 32,
+            "mean": 32,
+            "min": 32,
+            "std": 0
+          },
+          "overfit_gap": {
+            "max": -0.125,
+            "mean": -0.1366666667,
+            "min": -0.1558333333,
+            "std": 0.012346277
+          },
+          "pruned_atp": {
+            "max": 2659,
+            "mean": 2439.6,
+            "min": 2211,
+            "std": 210.9876773653
+          },
+          "test_acc": {
+            "max": 1,
+            "mean": 0.9775,
+            "min": 0.965,
+            "std": 0.0147901995
+          },
+          "train_acc": {
+            "max": 0.8733333333,
+            "mean": 0.8408333333,
+            "min": 0.8283333333,
+            "std": 0.0187453698
+          }
+        },
+        "dendron_sin_filtros": {
+          "consolidated_branches": {
+            "max": 1112,
+            "mean": 1031.4,
+            "min": 977,
+            "std": 59.2097964867
+          },
+          "overfit_gap": {
+            "max": 0.0308333333,
+            "mean": 0.0118333333,
+            "min": -0.0108333333,
+            "std": 0.0168263187
+          },
+          "test_acc": {
+            "max": 0.58,
+            "mean": 0.505,
+            "min": 0.465,
+            "std": 0.0465026881
+          },
+          "train_acc": {
+            "max": 0.5691666667,
+            "mean": 0.5168333333,
+            "min": 0.4891666667,
+            "std": 0.0309535943
+          }
+        },
+        "eta": 0.15,
+        "mlp_backprop": {
+          "overfit_gap": {
+            "max": 0.0433333333,
+            "mean": 0.0188333333,
+            "min": 0,
+            "std": 0.0192534268
+          },
+          "test_acc": {
+            "max": 0.9175,
+            "mean": 0.9005,
+            "min": 0.8775,
+            "std": 0.0181486914
+          },
+          "train_acc": {
+            "max": 0.9266666667,
+            "mean": 0.9193333333,
+            "min": 0.9075,
+            "std": 0.0071053579
+          }
+        }
+      },
+      {
+        "dendron_muro1": {
+          "consolidated_branches": {
+            "max": 1,
+            "mean": 1,
+            "min": 1,
+            "std": 0
+          },
+          "max_labiles_observed": {
+            "max": 32,
+            "mean": 32,
+            "min": 32,
+            "std": 0
+          },
+          "overfit_gap": {
+            "max": -0.2575,
+            "mean": -0.277,
+            "min": -0.2933333333,
+            "std": 0.0141984937
+          },
+          "pruned_atp": {
+            "max": 3685,
+            "mean": 3430,
+            "min": 3315,
+            "std": 145.7686523228
+          },
+          "test_acc": {
+            "max": 0.975,
+            "mean": 0.968,
+            "min": 0.9575,
+            "std": 0.0064710896
+          },
+          "train_acc": {
+            "max": 0.7,
+            "mean": 0.691,
+            "min": 0.6741666667,
+            "std": 0.0119518711
+          }
+        },
+        "dendron_sin_filtros": {
+          "consolidated_branches": {
+            "max": 1021,
+            "mean": 990.8,
+            "min": 937,
+            "std": 33.2671008656
+          },
+          "overfit_gap": {
+            "max": 0.0691666667,
+            "mean": 0.019,
+            "min": 0.0025,
+            "std": 0.0281637079
+          },
+          "test_acc": {
+            "max": 0.5125,
+            "mean": 0.476,
+            "min": 0.42,
+            "std": 0.0373580647
+          },
+          "train_acc": {
+            "max": 0.515,
+            "mean": 0.495,
+            "min": 0.4666666667,
+            "std": 0.0188100889
+          }
+        },
+        "eta": 0.3,
+        "mlp_backprop": {
+          "overfit_gap": {
+            "max": 0.0966666667,
+            "mean": 0.0641666667,
+            "min": 0.0308333333,
+            "std": 0.031748797
+          },
+          "test_acc": {
+            "max": 0.8,
+            "mean": 0.7845,
+            "min": 0.7675,
+            "std": 0.0140756883
+          },
+          "train_acc": {
+            "max": 0.8658333333,
+            "mean": 0.8486666667,
+            "min": 0.82,
+            "std": 0.0215992541
+          }
+        }
+      },
+      {
+        "dendron_muro1": {
+          "consolidated_branches": {
+            "max": 0,
+            "mean": 0,
+            "min": 0,
+            "std": 0
+          },
+          "max_labiles_observed": {
+            "max": 32,
+            "mean": 32,
+            "min": 32,
+            "std": 0
+          },
+          "overfit_gap": {
+            "max": 0.0316666667,
+            "mean": -0.0226666667,
+            "min": -0.065,
+            "std": 0.037838289
+          },
+          "pruned_atp": {
+            "max": 4291,
+            "mean": 4036.4,
+            "min": 3729,
+            "std": 213.3618991292
+          },
+          "test_acc": {
+            "max": 0.5525,
+            "mean": 0.529,
+            "min": 0.4975,
+            "std": 0.0216217483
+          },
+          "train_acc": {
+            "max": 0.5291666667,
+            "mean": 0.5063333333,
+            "min": 0.4875,
+            "std": 0.0163256785
+          }
+        },
+        "dendron_sin_filtros": {
+          "consolidated_branches": {
+            "max": 1079,
+            "mean": 1003.8,
+            "min": 946,
+            "std": 67.5107398863
+          },
+          "overfit_gap": {
+            "max": 0.0741666667,
+            "mean": 0.0363333333,
+            "min": -0.0083333333,
+            "std": 0.0367073638
+          },
+          "test_acc": {
+            "max": 0.4925,
+            "mean": 0.469,
+            "min": 0.4475,
+            "std": 0.0186748494
+          },
+          "train_acc": {
+            "max": 0.5416666667,
+            "mean": 0.5053333333,
+            "min": 0.4841666667,
+            "std": 0.0233526706
+          }
+        },
+        "eta": 0.5,
+        "mlp_backprop": {
+          "overfit_gap": {
+            "max": 0.3608333333,
+            "mean": 0.3188333333,
+            "min": 0.2825,
+            "std": 0.0344278634
+          },
+          "test_acc": {
+            "max": 0.5375,
+            "mean": 0.492,
+            "min": 0.465,
+            "std": 0.0279732015
+          },
+          "train_acc": {
+            "max": 0.8383333333,
+            "mean": 0.8108333333,
+            "min": 0.79,
+            "std": 0.0203271849
+          }
+        }
+      }
+    ],
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ]
+  },
+  "exp_d3": {
+    "experiment": "EXP-D3",
+    "continual_10tasks_d48": {
+      "d_in": 48,
+      "n_tasks": 10,
+      "num_classes": 20,
+      "n_train_per_task": 260,
+      "n_test_per_task": 40,
+      "seeds": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "summary": {
+        "dendron_formal": {
+          "acc_final": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "task0_retention": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "bwt": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "cpu_ms": {
+            "mean": 37.21088,
+            "std": 9.869755,
+            "min": 23.2809,
+            "max": 49.0241
+          },
+          "params": {
+            "mean": 984.6,
+            "std": 76.904486,
+            "min": 888.0,
+            "max": 1063.0
+          },
+          "total_branches": {
+            "mean": 137.8,
+            "std": 10.986355,
+            "min": 124.0,
+            "max": 149.0
+          }
+        },
+        "mlp_backprop": {
+          "acc_final": {
+            "mean": 0.1,
+            "std": 0.0,
+            "min": 0.1,
+            "max": 0.1
+          },
+          "task0_retention": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "bwt": {
+            "mean": -1.0,
+            "std": 0.0,
+            "min": -1.0,
+            "max": -1.0
+          },
+          "cpu_ms": {
+            "mean": 886.0804,
+            "std": 42.261474,
+            "min": 841.6532,
+            "max": 941.4102
+          },
+          "params": {
+            "mean": 3332.0,
+            "std": 0.0,
+            "min": 3332.0,
+            "max": 3332.0
+          }
+        },
+        "cpec_lab_v4": {
+          "acc_final": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "task0_retention": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "bwt": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "cpu_ms": {
+            "mean": 38932.11012,
+            "std": 322.780467,
+            "min": 38577.3953,
+            "max": 39445.0272
+          },
+          "params": {
+            "mean": 3332.0,
+            "std": 0.0,
+            "min": 3332.0,
+            "max": 3332.0
+          }
+        }
+      },
+      "per_seed": {
+        "dendron_formal": [
+          {
+            "acc_final": 1,
+            "bwt": 0,
+            "cpu_ms": 23.2809,
+            "params": 888,
+            "per_task_acc": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "task0_retention": 1,
+            "total_branches": 124,
+            "seed": 101
+          },
+          {
+            "acc_final": 1,
+            "bwt": 0,
+            "cpu_ms": 33.3999,
+            "params": 944,
+            "per_task_acc": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "task0_retention": 1,
+            "total_branches": 132,
+            "seed": 202
+          },
+          {
+            "acc_final": 1,
+            "bwt": 0,
+            "cpu_ms": 43.6359,
+            "params": 965,
+            "per_task_acc": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "task0_retention": 1,
+            "total_branches": 135,
+            "seed": 303
+          },
+          {
+            "acc_final": 1,
+            "bwt": 0,
+            "cpu_ms": 36.7136,
+            "params": 1063,
+            "per_task_acc": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "task0_retention": 1,
+            "total_branches": 149,
+            "seed": 404
+          },
+          {
+            "acc_final": 1,
+            "bwt": 0,
+            "cpu_ms": 49.0241,
+            "params": 1063,
+            "per_task_acc": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "task0_retention": 1,
+            "total_branches": 149,
+            "seed": 505
+          }
+        ],
+        "mlp_backprop": [
+          {
+            "acc_final": 0.1,
+            "bwt": -1,
+            "cpu_ms": 941.4102,
+            "params": 3332,
+            "per_task_acc": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "task0_retention": 0,
+            "seed": 101
+          },
+          {
+            "acc_final": 0.1,
+            "bwt": -1,
+            "cpu_ms": 841.6532,
+            "params": 3332,
+            "per_task_acc": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "task0_retention": 0,
+            "seed": 202
+          },
+          {
+            "acc_final": 0.1,
+            "bwt": -1,
+            "cpu_ms": 915.8224,
+            "params": 3332,
+            "per_task_acc": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "task0_retention": 0,
+            "seed": 303
+          },
+          {
+            "acc_final": 0.1,
+            "bwt": -1,
+            "cpu_ms": 879.8717,
+            "params": 3332,
+            "per_task_acc": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "task0_retention": 0,
+            "seed": 404
+          },
+          {
+            "acc_final": 0.1,
+            "bwt": -1,
+            "cpu_ms": 851.6445,
+            "params": 3332,
+            "per_task_acc": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "task0_retention": 0,
+            "seed": 505
+          }
+        ],
+        "cpec_lab_v4": [
+          {
+            "seed": 101,
+            "acc_final": 1.0,
+            "task0_retention": 1.0,
+            "bwt": 0.0,
+            "cpu_ms": 39445.027200039476,
+            "params": 3332,
+            "rank_ratios_final": [
+              0.0048,
+              0.0088
+            ],
+            "per_task_acc": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "seed": 202,
+            "acc_final": 1.0,
+            "task0_retention": 1.0,
+            "bwt": 0.0,
+            "cpu_ms": 38980.29019997921,
+            "params": 3332,
+            "rank_ratios_final": [
+              0.0048,
+              0.0091
+            ],
+            "per_task_acc": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "seed": 303,
+            "acc_final": 1.0,
+            "task0_retention": 1.0,
+            "bwt": 0.0,
+            "cpu_ms": 38782.961199991405,
+            "params": 3332,
+            "rank_ratios_final": [
+              0.0049,
+              0.009
+            ],
+            "per_task_acc": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "seed": 404,
+            "acc_final": 1.0,
+            "task0_retention": 1.0,
+            "bwt": 0.0,
+            "cpu_ms": 38874.876699992456,
+            "params": 3332,
+            "rank_ratios_final": [
+              0.0049,
+              0.0099
+            ],
+            "per_task_acc": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "seed": 505,
+            "acc_final": 1.0,
+            "task0_retention": 1.0,
+            "bwt": 0.0,
+            "cpu_ms": 38577.39529997343,
+            "params": 3332,
+            "rank_ratios_final": [
+              0.0049,
+              0.0093
+            ],
+            "per_task_acc": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "scaling_d_256_1024_4096": {
+      "dims": [
+        256,
+        1024,
+        4096
+      ],
+      "rows": [
+        {
+          "d_in": 256,
+          "dendron_formal": {
+            "acc_final": 1,
+            "infer_ms_per_sample": 0.000952,
+            "params": 1014,
+            "task0_retention": 1,
+            "total_branches": 142,
+            "total_train_ms": 27.0655,
+            "train_step_ms": 0.0037590972
+          },
+          "mlp_backprop": {
+            "acc_final": 0.1,
+            "infer_ms_per_sample": 0.00451225,
+            "params": 8884,
+            "task0_retention": 0,
+            "total_train_ms": 277.9398,
+            "train_step_ms": 0.019301375
+          },
+          "cpec_lab_v4": {
+            "d_in": 256,
+            "init_ms": 0.9836,
+            "train_step_ms": 4.9718,
+            "consolidate_step_ms": 5.2728,
+            "infer_ms_per_sample": 0.246,
+            "params": 8884,
+            "projector_entries": 67138,
+            "projector_f64_mb": 0.512,
+            "peak_rss_mb": 40.008,
+            "measured_steps": {
+              "train_steps": 8,
+              "consolidate_samples": 4,
+              "infer_samples": 20
+            }
+          }
+        },
+        {
+          "d_in": 1024,
+          "dendron_formal": {
+            "acc_final": 1,
+            "infer_ms_per_sample": 0.0011285,
+            "params": 1210,
+            "task0_retention": 1,
+            "total_branches": 170,
+            "total_train_ms": 46.16,
+            "train_step_ms": 0.0064111111
+          },
+          "mlp_backprop": {
+            "acc_final": 0.1,
+            "infer_ms_per_sample": 0.016653,
+            "params": 33460,
+            "task0_retention": 0,
+            "total_train_ms": 1042.9908,
+            "train_step_ms": 0.0724299167
+          },
+          "cpec_lab_v4": {
+            "d_in": 1024,
+            "init_ms": 7.2292,
+            "train_step_ms": 40.3077,
+            "consolidate_step_ms": 73.3598,
+            "infer_ms_per_sample": 0.9734,
+            "params": 33460,
+            "projector_entries": 1051714,
+            "projector_f64_mb": 8.024,
+            "peak_rss_mb": 72.742,
+            "measured_steps": {
+              "train_steps": 4,
+              "consolidate_samples": 2,
+              "infer_samples": 20
+            }
+          }
+        },
+        {
+          "d_in": 4096,
+          "dendron_formal": {
+            "acc_final": 1,
+            "infer_ms_per_sample": 0.001164,
+            "params": 1217,
+            "task0_retention": 1,
+            "total_branches": 171,
+            "total_train_ms": 95.9348,
+            "train_step_ms": 0.0133242778
+          },
+          "mlp_backprop": {
+            "acc_final": 0.1025,
+            "infer_ms_per_sample": 0.06697975,
+            "params": 131764,
+            "task0_retention": 0,
+            "total_train_ms": 6703.9456,
+            "train_step_ms": 0.4655517778
+          },
+          "cpec_lab_v4": {
+            "d_in": 4096,
+            "init_ms": 86.0492,
+            "train_step_ms": 512.7489,
+            "consolidate_step_ms": 1252.2626,
+            "infer_ms_per_sample": 3.9557,
+            "params": 131764,
+            "projector_entries": 16786498,
+            "projector_f64_mb": 128.071,
+            "peak_rss_mb": 679.148,
+            "measured_steps": {
+              "train_steps": 2,
+              "consolidate_samples": 1,
+              "infer_samples": 5
+            }
+          }
+        }
+      ],
+      "empirical_scaling_exponents": {
+        "dendron_train_step_beta": 0.456,
+        "dendron_infer_beta": 0.073,
+        "mlp_train_step_beta": 1.148,
+        "cpec_train_step_beta": 1.672,
+        "cpec_consolidate_beta": 1.973,
+        "cpec_projector_mem_beta": 1.992
+      }
+    }
+  }
+}

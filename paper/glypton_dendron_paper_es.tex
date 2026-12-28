@@ -1,0 +1,608 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.88in,headheight=14.5pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{placeins}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,margin=0.2cm}
+
+\floatname{algorithm}{Algoritmo}
+\algrenewcommand\algorithmicrequire{\textbf{Entrada:}}
+\algrenewcommand\algorithmicensure{\textbf{Salida:}}
+\algrenewcommand\algorithmicfor{\textbf{para}}
+\algrenewcommand\algorithmicdo{\textbf{hacer}}
+\algrenewcommand\algorithmicend{\textbf{fin}}
+\algrenewcommand\algorithmicif{\textbf{si}}
+\algrenewcommand\algorithmicthen{\textbf{entonces}}
+\algrenewcommand\algorithmicelse{\textbf{si no}}
+
+\definecolor{accent}{HTML}{0D5C5C}
+\definecolor{rowtint}{HTML}{F2F7F7}
+\newcommand{\gd}{\textsc{Glypton-Dendron}}
+\newcommand{\dcaap}{\operatorname{dCaAP}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ip}[2]{\left\langle #1, #2 \right\rangle}
+
+\let\oldunderscore\_
+\renewcommand{\_}{\oldunderscore\allowbreak}
+\emergencystretch=1.8em
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.78}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{proposition}[theorem]{Proposici\'on}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize\textcolor{gray!75!black}{\gd{} (v5.0--v5.2): 200 Tareas sin Olvido y 213 Teoremas Lean~4}}
+\fancyhead[R]{\footnotesize\textcolor{gray!75!black}{L.\ E.\ Agreda Gonzalez}}
+\fancyfoot[C]{\footnotesize\thepage}
+
+\begin{document}
+\thispagestyle{plain}
+
+% --- Portada estilo monografía científica Zenodo ---
+\begin{center}
+  {\fontsize{16}{19.5}\selectfont\bfseries Glypton-Dendron: Compartimentaci\'on Biof\'isica de Dendritas\\[0.16em]
+  Activas, Aprendizaje Continuo sin Olvido en 200 Tareas sin\\[0.16em]
+  Identificador ni Repaso, y Enrutamiento Adaptativo VOI\par}
+  \vspace{0.3em}
+  {\large\itshape Subunidades Basales dCaAP No Mon\'otonas, Defensa Metab\'olica ATP/MDL contra Ruido,\\
+  Supermask-16, E-Stitch F\'isico y $\mu$PC Mon\'otono, Seis Motores Rust y 213 Teoremas Lean~4\par}
+  \vspace{0.55em}
+  {\large\bfseries Luis Eduardo Agreda Gonzalez\par}
+  \vspace{0.15em}
+  {\normalsize Investigador Independiente, Caracas, Venezuela\par}
+  \vspace{0.12em}
+  {\small\texttt{ORCID: \href{https://orcid.org/0009-0005-0761-9337}{0009-0005-0761-9337}} \;\;|\;\; \texttt{Email: \href{mailto:luisagreda.ai@gmail.com}{luisagreda.ai@gmail.com}}\par}
+  \vspace{0.10em}
+  {\small\texttt{Framework Open-Source: \href{https://github.com/luisagreda-aidev/glypton-dendron}{https://github.com/luisagreda-aidev/glypton-dendron}}\par}
+  \vspace{0.15em}
+  {\small 28 de diciembre de 2026\par}
+\end{center}
+\vspace{-0.45em}
+
+\begin{abstract}\footnotesize
+\noindent
+Las redes neuronales artificiales basadas en neuronas puntuales entrenadas con retropropagaci\'on global padecen cuatro cuellos de botella estructurales acoplados: (i)~baja expresividad por unidad, que exige circuitos multicapa densos incluso para funciones booleanas elementales como XOR y paridad de $k$ bits; (ii)~memorizaci\'on sin control de ruido de etiquetas; (iii)~olvido catastr\'ofico severo entre tareas secuenciales salvo que se almacenen ejemplos pasados (\emph{replay}) o se entreguen identificadores expl\'icitos de tarea; y (iv)~dependencia del transporte sim\'etrico de pesos ($W^\top$) y del c\'omputo uniforme a profundidad completa.
+Presentamos \textbf{\gd{} (\texttt{v5.0--v5.2})}---una arquitectura neuronal en Rust puro sin dependencias externas y verificada formalmente en Lean~4.36.0, construida alrededor de \emph{compartimentos dendr\'iticos activos biof\'isicos}: potenciales de acci\'on dendr\'iticos mediados por calcio no mon\'otonos ($\dcaap(z) = \tanh(z) + 0{,}25\,z\,e^{-z^2/2}$), brote basal constructivo regulado por una doble compuerta metab\'olica ATP/MDL, modulaci\'on apical contextual, veto por inhibici\'on de derivaci\'on (\emph{shunting}), asignaci\'on de ranuras \textsf{Auto-Supermask-16} sobre bases congeladas, atajos f\'isicos \textsf{E-Stitch}, enrutamiento adaptativo por Valor de Informaci\'on (\textsf{VOI}) epist\'emico/aleatorio hacia $\mu$PC mon\'otono, y macros epigen\'eticas metiladas para b\'usqueda de programas.
+Operando estrictamente sin retropropagaci\'on global, sin transporte de pesos $W^\top$, sin repaso de datos pasados y sin identificadores de tarea en los bancos continuos, demostramos seis resultados auditados a trav\'es de seis motores Rust y \textbf{213 teoremas aut\'onomos en Lean~4.36.0} (0 Mathlib, 0 \texttt{sorryAx}, 0 \texttt{native\_decide}, 0 avisos, \textbf{17/17} controles negativos falsificados rechazados):
+\textbf{(1)~Expresividad Mononeuronal, Inmunidad Metab\'olica al Ruido y Escalado Sublineal (\texttt{EXP-D1/D2/D3}):} Un \'unico Dendr\'on formal resuelve XOR ($100\%$, $5$\,par\'ametros, $0{,}70$\,ms), paridad-6 ($100\%$, $13$\,p, $17{,}2$\,ms) y paridad-8 ($100\%$, $17$\,p, $26{,}0$\,ms) con \textbf{$40\times$--$160\times$ menos par\'ametros} y hasta \textbf{$160\times$ menos tiempo CPU} que un MLP con backprop. Bajo $30\%$ de corrupci\'on aleatoria de etiquetas, la doble compuerta ATP/MDL conserva \textbf{$96{,}80\%$} de acierto limpio con \textbf{$1{,}0$ rama consolidada} (podando $3.430$ brotes ruidosos) frente a $78{,}45\%$ de MLP ($+18{,}35$\,pp) y $47{,}60\%$ ($991$ ramas explotadas) sin filtros; bajo ruido puro ($\eta{=}0{,}50$), consolida \textbf{$0{,}0$ ramas} ($0\%$ sobreajuste) mientras el MLP sobreajusta $+31{,}9$\,pp. Entre $d_{\text{in}} \in \{256, 1024, 4096\}$ (10 tareas secuenciales), escala de forma \textbf{sublineal} ($\beta_{\text{train}}{=}0{,}456$, $\beta_{\text{infer}}{=}0{,}073$, $100\%$ retenci\'on) frente a proyectores ortogonales $O(d^2)$ ($\beta_{\text{mem}}{=}1{,}992$, $128$\,MB, $38.500\times$ m\'as lentos en $d{=}4096$).
+\textbf{(2)~Cr\'edito Local Profundo a 4--16 Capas y Victoria en Aprendizaje Continuo (\texttt{EXP-D4}):} En $L \in \{4, 8, 12, 16\}$ (5 semillas), \textsf{Hybrid-Dendron} sin backprop ni $W^\top$ alcanza \textbf{$99{,}63\%$} en paridad jer\'arquica a 16 capas (superando a \textsf{ResNet-BP} $98{,}44\%$ mientras \textsf{PCN-Classic} colapsa a $24{,}62\%$ por extinci\'on EVPE $10^{-8}$) y logra \textbf{$98{,}36\%$} tras 4 tareas secuenciales con \textbf{$100{,}0\%$ de retenci\'on ($0{,}0\%$ olvido)} en $8{,}66$\,s frente a \textbf{$41{,}36\%$} ($23{,}6\%$ retenci\'on, $9{,}75$\,s) de \textsf{ResNet-BP} (\textbf{$+57{,}00$\,pp}, m\'as r\'apido en tiempo real).
+\textbf{(3)~Escalado Aut\'onomo sin Contexto hasta 100 y 200 Tareas Distintas (\texttt{v5.1--v5.2}):} Eliminando los identificadores de tarea con un detector de deriva en l\'inea (\texttt{CP-F1} $= 1{,}00$), \textsf{Auto-K16} de capacidad fija se satura honestamente en $33{,}57\%$ sobre 100 tareas distintas, \textsf{Auto-Sparse-K100} recupera $90{,}01\%$ ($13{,}1$\,MB) y \textbf{\textsf{Auto-Supermask-16}} (16 bases congeladas + ranuras de $1{,}46$\,KB/tarea) alcanza \textbf{$96{,}36\% \pm 1{,}21\%$} en 100 tareas ($544$\,KB, $16{,}8$\,MB RSS) y \textbf{$98{,}11\% \pm 0{,}63\%$} en \textbf{200 tareas distintas} ($748$\,KB totales---$24\times$ menor por tarea---$27{,}0$\,MB RSS, $100\%$ retenci\'on, $0{,}0\%$ BWT, servicio $p_{50}{=}0{,}122$\,ms y $0$ residuos tras \texttt{/forget}).
+\textbf{(4)~Protecci\'on ante Interferencia Contradictoria y Transferencia Positiva:} En tareas parcialmente contradictorias (\texttt{Test~4}), el veto de derivaci\'on separa los subespacios en conflicto (\textbf{$98{,}67\%$} conjunto, $100\%$ conflicto, ca\'ida m\'axima $0{,}17$\,pp frente a $49{,}58\%$ sin veto); en tareas relacionadas con pocos ejemplos (\texttt{Test~5}, 10 semillas), la reutilizaci\'on de bases congeladas aporta \textbf{$+20{,}33$\,pp de transferencia positiva} ($59{,}54\%$ frente a $39{,}21\%$ desde cero, $\text{LCB}_{95}{=}{+}16{,}71$\,pp, \textbf{10/10 semillas ganadas}, $100\%$ retenci\'on en Tarea~A).
+\textbf{(5)~\textsf{E-Stitch} F\'isico, Enrutamiento \textsf{VOI} y Macros Epigen\'eticas:} Los atajos f\'isicos \textsf{E-Stitch} aceleran la inferencia a 16 capas en \textbf{$12{,}66\times$} ($39{,}26 \to 3{,}12\,\mu\text{s}$/inf, $-0{,}06$\,pp); el enrutador \textsf{VOI} recorta el c\'omputo \textbf{$3{,}0\times$--$5{,}32\times$} frente al enrutador por confianza con \textbf{$0$ violaciones de energ\'ia en $\mu$PC mon\'otono}; las macros metiladas alcanzan $72{,}8\%$ / $64{,}6\%$ (frente a $9{,}8\%$ del control sin metilar en $B{=}90$), y la biblioteca \emph{Sleep} fuera de gram\'atica resuelve $12/12$ mundos isomorfos in\'editos en $0{,}46$\,ms con $0/240$ errores y $100\%$ abstenci\'on en trampas.
+\textbf{(6)~L\'imites Honestos:} La haza\~na de 200 tareas se demuestra en tareas vectoriales estructuradas de alta dimensi\'on, no todav\'ia en fotograf\'ia natural ni en modelado autorregresivo abierto del lenguaje (objeto de nuestra monograf\'ia complementaria Paper~II sobre \emph{Glypton Dual-Dendron / Dendron-LM}).
+\end{abstract}
+
+% =============================================================================
+% 1. Introducción
+% =============================================================================
+\section{Introducci\'on}
+\label{sec:intro}
+
+La unidad computacional cl\'asica del aprendizaje profundo moderno---la neurona puntual de McCulloch--Pitts $y = \sigma(w^\top x + b)$ ajustada por diferenciaci\'on autom\'atica inversa global---reduce cada neurona a una suma lineal pasiva seguida de un umbral escalar mon\'otono.
+En las neuronas piramidales neocorticales de las capas~2/3 y~5, sin embargo, los \'arboles dendr\'iticos act\'uan como procesadores no lineales activos y compartimentados \citep{poirazi2003pyramidal,larkum2013cellular,gidon2020dendritic}.
+Las ramas dendr\'iticas basales ejecutan detecci\'on de coincidencias no mon\'otona mediante potenciales de acci\'on dendr\'iticos mediados por calcio (\textsc{dCaAP}), los penachos apicales integran se\~nales contextuales descendentes y r\'afagas de error locales sin transporte sim\'etrico $W^\top$ \citep{payeur2021burst}, las interneuronas inhibitorias aplican vetos de derivaci\'on (\emph{shunting}) selectivos para blindar subcircuitos consolidados, y la plasticidad estructural genera y poda espinas bajo presupuestos metab\'olicos finitos.
+
+Comprimir esta maquinaria celular a un perceptr\'on puntual origina cuatro patolog\'ias de ingenier\'ia persistentes:
+(i)~\textbf{Desperdicio de expresividad:} una neurona puntual no puede separar XOR ni la paridad de $k$ bits, imponiendo matrices densas multicapa incluso ante estructura booleana elemental;
+(ii)~\textbf{Memorizaci\'on del ruido:} el descenso de gradiente sin restricci\'on memoriza ruido puro de etiquetas en lugar de detener el crecimiento estructural;
+(iii)~\textbf{Olvido catastr\'ofico:} actualizar pesos densos compartidos en tareas secuenciales destruye las tareas previas salvo que se conserven muestras pasadas (\emph{replay}) o se suministren identificadores de tarea \citep{kirkpatrick2017overcoming}; y
+(iv)~\textbf{C\'omputo uniforme y acoplamiento $W^\top$:} la inferencia est\'andar recorre todas las capas por igual en cada entrada, mientras la retropropagaci\'on exige transporte exacto de pesos y bloqueo inverso global.
+
+\paragraph{Desambiguaci\'on de nomenclatura.}
+En neurociencia cl\'asica, \emph{dendr\'on} designa una unidad dendr\'itica cortical; en aprendizaje autom\'atico, \citet{shalby2025dendron} publicaron de forma independiente un clasificador jer\'arquico TinyML de actividad humana titulado \emph{Dendron}.
+Para evitar toda confusi\'on, denominamos a nuestra arquitectura \textbf{\gd{}} (\texttt{v5.0--v5.2}), diferenci\'andola claramente de aquel clasificador TinyML y reconociendo expl\'icitamente su deuda te\'orica con los potenciales $\dcaap$ \citep{gidon2020dendritic}, las dendritas activas \citep{iyer2022avoiding}, Burstprop \citep{payeur2021burst}, $\mu$PC \citep{innocenti2025mupc} y Supermasks \citep{wortsman2020supermasks}.
+
+\paragraph{Contribuciones.}
+Presentamos la arquitectura completa \gd{} (\texttt{v5.0--v5.2}), seis motores en Rust puro sin dependencias externas, diez suites experimentales auditadas y 213 teoremas verificados en Lean~4.36.0 (Figura~\ref{fig:arch}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{N\'ucleo biof\'isico de dendrita activa con doble compuerta ATP/MDL (\S\ref{sec:method}, \S\ref{sec:res_core}):} Compresi\'on param\'etrica de $40\times$--$160\times$ en paridad booleana, $96{,}80\%$ de acierto limpio con $30\%$ de ruido ($0{,}0$ ramas consolidadas bajo ruido puro) y escalado sublineal ($\beta_{\text{train}}{=}0{,}456$) hasta $d_{\text{in}}{=}4096$.
+  \item \textbf{Cr\'edito local profundo a 4--16 capas sin backprop global ni $W^\top$ (\S\ref{sec:res_deep}):} En 5 semillas y profundidades $4$--$16$, \textsf{Hybrid-Dendron} iguala o supera a \textsf{ResNet-BP} en tareas est\'aticas ($99{,}63\%$ en paridad jer\'arquica) y abre una brecha de \textbf{$+57{,}00$\,pp en aprendizaje continuo} a 16 capas ($98{,}36\%$ vs.\ $41{,}36\%$, $100\%$ retenci\'on, $8{,}66$\,s vs.\ $9{,}75$\,s).
+  \item \textbf{Compartimentaci\'on aut\'onoma sin identificador de tarea y \textsf{Auto-Supermask-16} hasta 200 tareas (\S\ref{sec:res_continual}):} Eliminamos todo contexto externo mediante un detector de deriva en l\'inea (\texttt{CP-F1} $= 1{,}00$), diagnosticamos con honestidad la saturaci\'on de $K{=}16$ fijo ($33{,}57\%$ en 100 tareas) e introducimos \textsf{Auto-Supermask-16}: \textbf{$96{,}36\%$} en 100 tareas ($544$\,KB) y \textbf{$98{,}11\%$} en \textbf{200 tareas distintas} ($748$\,KB, $27{,}0$\,MB RSS en Rust, $1{,}46$\,KB/tarea, servicio $p_{50}{=}0{,}122$\,ms, recuperaci\'on at\'omica SHA-256 y $0$ residuos tras \texttt{/forget}).
+  \item \textbf{Blindaje ante interferencia contradictoria y transferencia positiva (\S\ref{sec:res_interf}):} El veto de derivaci\'on separa subespacios parcialmente contradictorios ($98{,}67\%$ conjunto, $0{,}17$\,pp de ca\'ida m\'axima frente a $49{,}58\%$ sin veto), mientras la reutilizaci\'on de bases congeladas produce $+20{,}33$\,pp de transferencia positiva con pocos datos ($\text{LCB}_{95}{=}{+}16{,}71$\,pp, $10/10$ semillas ganadas, $100\%$ retenci\'on).
+  \item \textbf{\textsf{E-Stitch} f\'isico, enrutador \textsf{VOI} y macros epigen\'eticas (\S\ref{sec:res_voi}):} Aceleraci\'on f\'isica de $12{,}66\times$ en $L{=}16$; recorte de c\'omputo $3{,}0\times$--$5{,}32\times$ frente al enrutador por confianza con $0$ violaciones de energ\'ia en $\mu$PC mon\'otono; macros metiladas que evitan explosi\'on combinatoria ($56{,}4\%$ vs.\ $9{,}8\%$ en $B{=}90$); y biblioteca \emph{Sleep} OOG con $12/12$ isomorfos in\'editos resueltos en $0{,}46$\,ms, $0/240$ errores y $100\%$ abstenci\'on en trampas.
+  \item \textbf{213 teoremas aut\'onomos verificados en Lean~4.36.0 (\S\ref{sec:lean}):} Siete m\'odulos sin Mathlib, $0$ \texttt{sorryAx}, $0$ \texttt{native\_decide}, $0$ avisos y $17/17$ controles negativos falsificados rechazados por el n\'ucleo.
+\end{enumerate}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig1_architecture_overview.pdf}
+  \caption{Arquitectura unificada de \gd{} (\texttt{v5.0--v5.2}): Pilar~1 (n\'ucleo dendr\'itico activo con ramas basales $\dcaap$, doble compuerta ATP/MDL y veto de derivaci\'on), Pilar~2 (cr\'edito local profundo a 4--16 capas y \textsf{Auto-Supermask-16} sin contexto hasta 200 tareas en $748$\,KB), Pilar~3 (\textsf{E-Stitch} f\'isico, enrutamiento \textsf{VOI} hacia $\mu$PC mon\'otono y macros epigen\'eticas / relevo \emph{Sleep} OOG), entorno Rust at\'omico sin dependencias y Pilar~4 (213 teoremas en Lean~4.36.0 + 17/17 controles negativos rechazados).}
+  \label{fig:arch}
+\end{figure}
+
+% =============================================================================
+% 2. Trabajo Relacionado
+% =============================================================================
+\section{Trabajo Relacionado}
+\label{sec:related}
+
+\paragraph{Dendritas activas y cr\'edito profundo biol\'ogicamente plausible.}
+\citet{poirazi2003pyramidal} mostraron que una neurona piramidal equivale computacionalmente a una red de dos capas, \citet{larkum2013cellular} formul\'o la coincidencia apical--basal como principio asociativo cortical, y \citet{gidon2020dendritic} descubrieron potenciales $\dcaap$ no mon\'otonos en dendritas humanas capaces de resolver XOR en un solo compartimento.
+En aprendizaje autom\'atico, \citet{iyer2022avoiding} aplicaron compuertas dendr\'iticas activas contra la interferencia multitarea, mientras \citet{payeur2021burst} propusieron Burstprop para transmitir cr\'edito descendente mediante r\'afagas sin transporte exacto $W^\top$.
+La codificaci\'on predictiva \citep{rao1999predictive,whittington2017approximation} ofrece minimizaci\'on local de energ\'ia, pero sufre extinci\'on exponencial de varianza de error (\textsc{Evpe}) en profundidad; \citet{innocenti2025mupc} resolvieron el escalado con $\mu$PC, aunque a alto coste iterativo.
+En l\'ineas ortogonales sin backprop destacan Feedback Alignment \citep{lillicrap2016random}, Weight Mirroring \citep{akrout2019deep} y Polar-Woodbury Target Propagation (\textsc{Pwtp}) \citep{agreda2026pwtp}.
+\gd{} integra $\dcaap$, cr\'edito tipo Burstprop ($0\,W^\top$), $\mu$PC mon\'otono invocado bajo demanda por VOI epist\'emico y regulaci\'on metab\'olica MDL \citep{rissanen1978modeling}.
+
+\paragraph{Aprendizaje continuo sin repaso ni identificadores de tarea.}
+Los m\'etodos de regularizaci\'on como EWC \citep{kirkpatrick2017overcoming} y SI \citep{zenke2017continual} se degradan al crecer el n\'umero de tareas.
+La proyecci\'on ortogonal en subespacios como OWM \citep{zeng2019continual} y GPM \citep{saha2021gradient} incurre en memoria cuadr\'atica $O(d^2)$ (verificado en nuestra comparativa CPEC en $d{=}4096$).
+\textsc{Acil} \citep{zhuang2022acil} congela un extractor para clasificaci\'on recursiva anal\'itica, mientras PackNet \citep{mallya2018packnet} y Supermasks in Superposition \citep{wortsman2020supermasks} asignan subredes binarias sobre pesos fijos.
+\gd{} \textsf{Auto-Supermask-16} extiende la superposici\'on de m\'ascaras a flujos completamente aut\'onomos sin identificador de tarea (\texttt{CP-F1} $= 1{,}00$), congelando hasta 16 bases ortogonales con ranuras de $1{,}46$\,KB/tarea y protecci\'on por veto de derivaci\'on.
+
+\paragraph{S\'intesis neuro-simb\'olica y verificaci\'on formal.}
+La s\'intesis vigilia--sue\~no \citep{ellis2021dreamcoder}, las redes GFlowNet \citep{bengio2021flow} y el aprendizaje activo de aut\'omatas $L^*$ \citep{angluin1987learning} inspiran nuestras macros epigen\'eticas y biblioteca \emph{Sleep} OOG.
+Siguiendo pr\'acticas de verificaci\'on en Lean~4 puro \citep{demoura2021lean4,agreda2026pwtp}, cada invariante clave se demuestra sin Mathlib junto a controles negativos falsificados.
+
+% =============================================================================
+% 3. Arquitectura Biofísica y Fundamentos Matemáticos
+% =============================================================================
+\section{Arquitectura Biof\'isica y Fundamentos Matem\'aticos}
+\label{sec:method}
+
+\subsection{Dendr\'on Activo Mononeuronal, Doble Compuerta ATP/MDL y Veto de Derivaci\'on}
+\label{sec:method_core}
+
+Una unidad formal de \gd{} sustituye el perceptr\'on puntual por $B$ ramas dendr\'iticas basales ($b \in \{1,\dots,B\}$), una ganancia apical contextual $a(x_{\text{ctx}})$ y una compuerta de veto inhibitorio $v_{\text{shunt}} \in \{0,1\}$.
+Cada rama basal calcula un potencial local $z_b = w_b^\top x + \theta_b$ transformado por la activaci\'on $\dcaap$ no mon\'otona:
+\begin{equation}
+  \phi_{\dcaap}(z) \;=\; \tanh(z) \;+\; \gamma\, z\, \exp\!\left(-\tfrac{1}{2} z^2\right), \qquad \gamma = 0{,}25.
+  \label{eq:dcaap}
+\end{equation}
+A diferencia de sigmoides o ReLUs mon\'otonos, $\phi_{\dcaap}$ presenta un extremo local no mon\'otono que permite separar regiones tipo XOR con una sola rama, manteniendo derivada acotada $|\phi'_{\dcaap}(z)| \le 1 + \gamma$.
+En el soma las ramas se integran bajo modulaci\'on apical y veto:
+\begin{equation}
+  r(x) \;=\; \left(1 - v_{\text{shunt}}(x)\right) \sum_{b=1}^{B} \alpha_b\, \phi_{\dcaap}(w_b^\top x + \theta_b)\cdot \bigl(1 + \beta_b \tanh(a_b(x))\bigr).
+  \label{eq:soma}
+\end{equation}
+
+\paragraph{Doble compuerta metab\'olica ATP/MDL.}
+Para impedir la explosi\'on de ramas ante flujos con ruido puro ($H_\perp$), todo brote candidato nace en una piscina \emph{l\'abil} acotada a $B_{\text{labile}} \le 32$ con energ\'ia metab\'olica finita (ATP), y solo se consolida si supera simult\'aneamente dos compuertas sobre validaci\'on local:
+\begin{equation}
+  \Delta \mathcal{L}_{\text{LOFO}}(b) \;>\; \tau_{\text{MDL}}(n_{\text{sup}}) \qquad \wedge \qquad n_{\text{sup}}(b) \;\ge\; n_{\min},
+  \label{eq:double_gate}
+\end{equation}
+donde $\Delta\mathcal{L}_{\text{LOFO}}$ mide la reducci\'on de riesgo al retirar la rama y $\tau_{\text{MDL}}$ es la penalizaci\'on de longitud de descripci\'on m\'inima \citep{rissanen1978modeling}. Los brotes que no aprueban agotan su ATP y se podan sin contaminar la estructura consolidada.
+
+\begin{theorem}[Detenci\'on ante Ruido Puro y Seguridad del Veto; \texttt{Dendron50.lean}]
+Bajo la doble compuerta ATP/MDL con $\tau_{\text{MDL}} > 0$, toda rama candidata cuya reducci\'on esperada de riesgo satisfaga $\mathbb{E}[\Delta\mathcal{L}] \le 0$ falla la consolidaci\'on y se poda en tiempo ATP finito; adem\'as, siempre que se activa un veto de derivaci\'on $v_{\text{shunt}}=1$ sobre una rama consolidada, su contribuci\'on som\'atica es id\'enticamente $0$ y su actualizaci\'on satisface $\Delta w_b = 0$.
+\end{theorem}
+
+\subsection{Cr\'edito Local Profundo a 4--16 Capas sin Backprop Global ni $W^\top$}
+\label{sec:method_deep}
+
+Las redes predictivas cl\'asicas (PCN) sufren extinci\'on exponencial de varianza de error (\textsc{Evpe}): a 12 capas la raz\'on de varianza cae a $10^{-8}$--$10^{-11}$ (\S\ref{sec:res_deep}).
+Evaluamos tres variantes dendr\'iticas estrictamente locales en $L \in \{4, 8, 12, 16\}$ capas residuales ($W{=}32$):
+\begin{itemize}[leftmargin=1.4em,itemsep=1.5pt]
+  \item \textbf{\textsf{Burstprop-Dendron}:} Matrices de realimentaci\'on independientes $Y_\ell$ (inicializadas ortogonalmente a $W_\ell$, coseno inicial $\approx 0$, cero copia $W^\top$) propagan diferencias apicales de r\'afaga $\delta_\ell = \text{burst}_\ell - \text{event}_\ell$, elevando de forma natural el alineamiento a $\cos \approx 0{,}79\text{--}0{,}85$.
+  \item \textbf{$\mu$PC-Dendron con b\'usqueda de l\'inea mon\'otona:} Escala residual $1/\sqrt{L}$ \citep{innocenti2025mupc} con b\'usqueda de l\'inea exacta sobre la energ\'ia libre variacional $\mathcal{F}(x_{1:L})$, garantizando $\mathcal{F}^{(k+1)} \le \mathcal{F}^{(k)}$ en cada barrido (\texttt{0} violaciones).
+  \item \textbf{\textsf{Hybrid-Dendron}:} Combina bloques residuales $\dcaap$, cr\'edito local de tres factores ($\eta{=}0{,}024$, validado en \texttt{M2-R23}) y compuertas apicales compartimentadas, logrando velocidad de ResNet sin retropropagaci\'on global.
+\end{itemize}
+
+\subsection{Compartimentaci\'on Aut\'onoma sin Contexto y \textsf{Auto-Supermask-16}}
+\label{sec:method_supermask}
+
+Para superar la limitaci\'on de \texttt{v5.0} (donde las 4 tareas recib\'ian vector de contexto), \texttt{v5.1--v5.2} eliminan todo identificador de tarea tanto en entrenamiento como en inferencia (Algoritmo~\ref{alg:supermask}):
+(1)~\textbf{Detector aut\'onomo de deriva:} monitoriza sorpresa local y similitud coseno con prototipos (\texttt{CP-F1} $= 1{,}00$ en $4, 10, 100$ y $200$ tareas);
+(2)~\textbf{\textsf{Auto-Supermask-16} sobre bases congeladas:} congela un m\'aximo de $K_{\text{base}} = 16$ bases dendr\'iticas ortogonales ($358{,}6$\,KB totales) y asigna a cada tarea $t \in \{1,\dots,200\}$ una ranura dispersa de solo $1{,}36\text{--}1{,}56$\,KB (m\'ascara binaria sobre bases congeladas, prototipo y cabeza local), garantizando $\text{BWT} = 0{,}0$ con huella $358{,}6\text{\,KB} + 1{,}46\text{\,KB}\cdot T$;
+(3)~\textbf{Veto de derivaci\'on ante contradicci\'on parcial:} ante entradas compartidas con etiquetas contradictorias, congela la rama com\'un ($0{,}17$\,pp de ca\'ida m\'axima) y crea una ranura de conflicto independiente.
+
+\begin{algorithm}[t]
+\caption{\textsf{Auto-Supermask-16} Aut\'onomo sin Contexto con Veto de Derivaci\'on (\texttt{v5.2}, 0 Repaso)}
+\label{alg:supermask}
+\small
+\begin{algorithmic}[1]
+\Require Flujo $\{(x_t, y_t)\}$, m\'ax.\ bases congeladas $K_{\text{base}}{=}16$, umbrales $\tau_{\text{cp}}, \tau_{\text{veto}}$
+\Ensure Banco congelado $\mathcal{B}$ ($|\mathcal{B}| \le 16$), ranuras compactas $\mathcal{S} = \{s_1, \dots, s_T\}$ ($1{,}46$\,KB/ranura)
+\For{cada minilote entrante $(x_t, y_t)$}
+  \State Calcular similitud de prototipo $c^* = \max_{j \in \mathcal{S}} \text{sim}(x_t, \mu_j)$ y sorpresa local $e_t$
+  \If{deriva detectada ($c^* < \tau_{\text{sim}}$ o CUSUM$(e_t) > \tau_{\text{cp}}$)}
+    \State Congelar ranura activa $s_{\text{cur}}$ y bloquear su base si $|\mathcal{B}| < K_{\text{base}}$
+    \If{$|\mathcal{B}| < K_{\text{base}}$}
+      \State Inicializar nueva base dendr\'itica $B_{\text{new}} \in \mathcal{B}$ + ranura $s_{\text{new}}$
+    \Else
+      \State Seleccionar mejor base congelada $b^* \in \mathcal{B}$ (transferencia positiva) y crear ranura de m\'ascara $s_{\text{new}}$ ($1{,}46$\,KB)
+    \EndIf
+  \ElsIf{alta similitud $c^* \ge \tau_{\text{sim}}$ \textbf{y} contradicci\'on persistente $e_t > \tau_{\text{veto}}$}
+    \State Activar \textbf{Veto de Derivaci\'on}: proteger rama compartida $s^*$ y bifurcar subespacio en conflicto
+  \EndIf
+  \State Actualizar \emph{solo} la ranura activa por regla local de 3 factores ($\eta{=}0{,}024$, $0\,W^\top$, $0$ backprop)
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{\textsf{E-Stitch} F\'isico, Enrutador Adaptativo \textsf{VOI} y Macros Epigen\'eticas}
+\label{sec:method_voi}
+
+Para evitar el coste de $3{,}8\times$--$16\times$ de ejecutar $\mu$PC en todas las muestras, \texttt{v5.2} introduce (Algoritmo~\ref{alg:voi}):
+(i)~\textbf{Atajos f\'isicos \textsf{E-Stitch}:} compilan bloques de 4 capas en 2--4 saltos reales en inferencia ($5{,}65\times$--$12{,}66\times$ m\'as r\'apido);
+(ii)~\textbf{Enrutador \textsf{VOI} epist\'emico/aleatorio:} separa incertidumbre epist\'emica $U_{\text{epi}}$ de ruido aleatorio irreducible $U_{\text{ale}}$ y escala a $\mu$PC mon\'otono precalentado (con parada temprana y tope $q_{\max}=0{,}28$) solo cuando $\text{VOI}(x) = U_{\text{epi}}(x) - \kappa\,U_{\text{ale}}(x) > \tau_{\text{VOI}}$;
+(iii)~\textbf{Metilaci\'on epigen\'etica de macros:} silencia din\'amicamente macros improductivas durante la b\'usqueda de programas (DSL EvoCausal) y consolida reglas fuera de gram\'atica (OOG) en una biblioteca \emph{Sleep} de consulta submilisegundo.
+
+\begin{algorithm}[t]
+\caption{\textsf{E-Stitch} F\'isico + Enrutador Adaptativo \textsf{VOI} Epist\'emico/Aleatorio (\texttt{v5.2})}
+\label{alg:voi}
+\small
+\begin{algorithmic}[1]
+\Require Entrada $x$, grafo r\'apido \textsf{E-Stitch} $\mathcal{E}$ (2--4 saltos), refinador $\mu$PC mon\'otono $\mathcal{M}$, tope $q_{\max}$
+\Ensure Predicci\'on $\hat{y}$ con descenso mon\'otono garantizado $\mathcal{F}^{(k+1)} \le \mathcal{F}^{(k)}$
+\State Ejecutar ruta r\'apida f\'isica \textsf{E-Stitch}: $(p_{\text{fast}}, U_{\text{epi}}, U_{\text{ale}}) \leftarrow \mathcal{E}(x)$
+\If{$\text{VOI}(x) = U_{\text{epi}} - \kappa\,U_{\text{ale}} > \tau_{\text{VOI}}$ \textbf{y} tasa m\'ovil de escalado $< q_{\max}$}
+  \State Precalentar $\mathcal{M}$ desde $\mathcal{E}(x)$; ejecutar $\le 6$ barridos $\mu$PC mon\'otonos con parada temprana
+  \State \Return $\arg\max \mathcal{M}(x)$
+\Else
+  \State \Return $\arg\max p_{\text{fast}}$ \Comment{Ruta r\'apida: $0{,}08\times$--$0{,}18\times$ del coste completo}
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+% =============================================================================
+% 4. Protocolo Experimental e Implementación en Rust Puro
+% =============================================================================
+\section{Protocolo Experimental e Implementaci\'on en Rust Puro}
+\label{sec:setup}
+
+Todos los experimentos se ejecutan de forma nativa en CPU de consumo mediante seis paquetes Rust autocontenidos sin dependencias externas (\texttt{dendron\_core\_rs}, \texttt{dendron\_deep\_rs}, \texttt{continuo\_rs}, \texttt{supermask\_rs}, \texttt{voi\_router\_rs}, \texttt{macros\_rs}), guardando resultados JSON deterministas en \texttt{results/}.
+Cada comparativa emplea semillas expl\'icitas (3, 5 o 10 semillas), l\'ineas base lineales/perceptr\'on, comparadores \textsf{MLP-BP} y \textsf{ResNet-BP} del mismo ancho, y controles negativos expl\'icitos (brote sin filtros, macros sin metilar, ablaci\'on sin veto, envenenamiento al $25\%$ y mundos trampa).
+La persistencia at\'omica binaria (\texttt{supermask\_rs/src/persist.rs}) valida escritura-renombrado resistente a fallos, verificaci\'on SHA-256, recuperaci\'on de respaldo y borrado \texttt{/forget} con cero residuos en RAM y disco.
+
+% =============================================================================
+% 5. Resultados: Núcleo Biofísico
+% =============================================================================
+\section{Expresividad Mononeuronal, Defensa ante Ruido y Escalado Sublineal}
+\label{sec:res_core}
+
+Las Tablas~\ref{tab:exp_d1} y~\ref{tab:exp_d2} y la Figura~\ref{fig:core} resumen los experimentos del n\'ucleo biof\'isico (\texttt{EXP-D1/D2/D3}, 5 semillas).
+
+\begin{table}[t]
+\centering
+\caption{\texttt{EXP-D1}: Unidad \'unica \gd{} frente a Perceptr\'on y MLP con backprop en ocho tareas booleanas y estructurales no lineales (5 semillas, Rust CPU nativo).}
+\label{tab:exp_d1}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l r rrr rrr r@{}}
+\toprule
+& & \multicolumn{3}{c}{\textbf{\gd{} (1 Unidad)}} & \multicolumn{3}{c}{\textbf{MLP Backprop}} & \textbf{Perceptr\'on} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(l){9-9}
+Tarea & $d_{\text{in}}$ & Acierto (\%) & Par\'am. & Tiempo (ms) & Acierto (\%) & Par\'am. & Tiempo (ms) & Acierto (\%) \\
+\midrule
+XOR             &  2 & \textbf{100{,}00} & \textbf{5}  & \textbf{0{,}7}  & 100{,}00 &   202 &    82{,}4 & 45{,}00 \\
+\rowcolor{rowtint}
+Paridad-6       &  6 & \textbf{100{,}00} & \textbf{13} & \textbf{17{,}2} & 100{,}00 & 1.562 & 1.253{,}3 & 50{,}00 \\
+Paridad-8       &  8 & \textbf{100{,}00} & \textbf{17} & \textbf{26{,}0} &  98{,}91 & 2.722 & 4.167{,}1 & 50{,}23 \\
+\rowcolor{rowtint}
+Paridad-10      & 10 &  99{,}02 & \textbf{17} & \textbf{72{,}2} &  99{,}12 & 2.850 & 7.789{,}8 & 49{,}84 \\
+Avisos-$k2$     &  8 & \textbf{100{,}00} & \textbf{5}  & \textbf{1{,}9}  &  99{,}22 &   850 &   483{,}7 & 95{,}47 \\
+\rowcolor{rowtint}
+Avisos-$k3$     &  8 & \textbf{100{,}00} & \textbf{5}  & \textbf{5{,}2}  & 100{,}00 &   850 &   515{,}5 & 71{,}95 \\
+Avisos-$k4$     &  8 & \textbf{100{,}00} & \textbf{5}  & \textbf{9{,}5}  & 100{,}00 &   850 &   470{,}2 & 47{,}66 \\
+\rowcolor{rowtint}
+Orden-AB (PL05) &  6 & \textbf{100{,}00} & \textbf{8}  & \textbf{19{,}0} & 100{,}00 & 1.362 &   342{,}6 & 85{,}83 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{\texttt{EXP-D2}: Barrido de ruido de etiquetas ($\eta \in \{0; 0{,}15; 0{,}30; 0{,}50\}$, 5 semillas, $d_{\text{in}}{=}12$). Invariantes de seguridad en 2.200 ensayos: 0/1.000 alucinaciones apicales, 0/1.000 violaciones del veto de derivaci\'on y 0/200 regresiones t\'imicas.}
+\label{tab:exp_d2}
+\small
+\begin{tabular}{@{}c rrr rrr rr@{}}
+\toprule
+Ruido & \multicolumn{3}{c}{\textbf{\gd{} + ATP/MDL}} & \multicolumn{2}{c}{\textbf{MLP Backprop}} & \multicolumn{2}{c}{\textbf{Dendr\'on sin Filtros}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6} \cmidrule(l){7-8}
+$\eta$ & Test (\%) & Ramas Cons. & Podados & Test (\%) & Brecha Overfit & Test (\%) & Ramas Cons. \\
+\midrule
+0{,}00 & 99{,}40 & \textbf{1{,}8} &   262{,}6 & 100{,}00 &  0{,}00\,pp & 66{,}05 & 1.132{,}2 \\
+\rowcolor{rowtint}
+0{,}15 & \textbf{97{,}75} & \textbf{1{,}2} & 2.439{,}6 &  90{,}05 & +1{,}88\,pp & 50{,}50 & 1.031{,}4 \\
+0{,}30 & \textbf{96{,}80} & \textbf{1{,}0} & 3.430{,}0 &  78{,}45 & +6{,}42\,pp & 47{,}60 &   990{,}8 \\
+\rowcolor{rowtint}
+0{,}50 ($H_\perp$) & 52{,}90 & \textbf{0{,}0} & 4.036{,}4 & 49{,}25 & \textbf{+31{,}88\,pp} & 46{,}90 & 1.003{,}8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Hallazgos principales.}
+(1)~En paridad-8, un solo Dendr\'on alcanza $100{,}0\%$ con $17$ par\'ametros en $26{,}0$\,ms---$160\times$ menos par\'ametros y $160\times$ m\'as r\'apido que el MLP con backprop ($2.722$ par\'ametros, $98{,}91\%$).
+(2)~Sin poda ATP/MDL el brote constructivo explota a $>1.000$ ramas; con doble compuerta conserva $96{,}80\%$ de acierto limpio con $30\%$ de ruido ($+18{,}35$\,pp sobre MLP) y consolida estrictamente \textbf{$0{,}0$ ramas} ante ruido puro ($\eta{=}0{,}50$).
+(3)~En \texttt{EXP-D3} sobre 10 tareas secuenciales en $d_{\text{in}} \in \{256, 1024, 4096\}$, mantiene $100{,}0\%$ de acierto y $100\%$ de retenci\'on en Tarea-0 con exponente emp\'irico sublineal $\beta_{\text{train}}{=}0{,}456$ y $\beta_{\text{infer}}{=}0{,}073$ ($0{,}0133$\,ms/paso y $1.217$ par\'ametros en $d{=}4096$), frente al colapso del MLP ($10{,}25\%$, $0\%$ retenci\'on) y el coste cuadr\'atico $O(d^2)$ de CPEC ($\beta_{\text{mem}}{=}1{,}992$, proyector de $128{,}07$\,MB, $679{,}1$\,MB RSS, $38.500\times$ m\'as lento).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig2_core_expressivity_noise_scaling.pdf}
+  \caption{Validaci\'on del n\'ucleo biof\'isico (\texttt{EXP-D1/D2/D3}): (a)~compresi\'on param\'etrica $40\times$--$170\times$ en XOR, paridad y orden; (b)~inmunidad metab\'olica ATP/MDL hasta $50\%$ de ruido ($0{,}0$ ramas bajo $H_\perp$); (c)~escalado sublineal ($\beta_{\text{train}}{=}0{,}456$) frente a MLP y proyectores $O(d^2)$ hasta $d_{\text{in}}{=}4096$.}
+  \label{fig:core}
+\end{figure}
+
+% =============================================================================
+% 6. Resultados: Crédito Local Profundo a 4-16 Capas
+% =============================================================================
+\section{Cr\'edito Local Profundo a 4--16 Capas y Aprendizaje Continuo sin Olvido}
+\label{sec:res_deep}
+
+La Tabla~\ref{tab:exp_d4} y la Figura~\ref{fig:deep} reportan la matriz completa de 5 arquitecturas $\times$ 4 profundidades (\texttt{EXP-D4}, 5 semillas) en paridad jer\'arquica (\texttt{d4a}), cadena profunda no lineal (\texttt{d4b}) y aprendizaje continuo de 4 tareas sin repaso (\texttt{d4c}).
+
+\begin{table}[t]
+\centering
+\caption{\texttt{EXP-D4}: Cr\'edito local profundo en $L \in \{4, 8, 12, 16\}$ capas (5 semillas, Rust nativo). En aprendizaje continuo a 16 capas sin repaso, \textsf{Hybrid-Dendron} supera a \textsf{ResNet-BP} por \textbf{$+57{,}00$\,pp} con $0\%$ de olvido y menor tiempo real ($8{,}66$\,s vs.\ $9{,}75$\,s).}
+\label{tab:exp_d4}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l rrrr r rrr@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{Continuo 4 Tareas: Acierto Final (\%)}} & \textbf{Ret.\ (\%)} & \textbf{Par.\ Jer.} & \textbf{Cadena} & \textbf{Tiempo (s)} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-6} \cmidrule(lr){7-9}
+Arquitectura & $L{=}4$ & $L{=}8$ & $L{=}12$ & $L{=}16$ & $L{=}16$ & $L{=}16$ & $L{=}16$ & Cont.\ $L{=}16$ \\
+\midrule
+\textsf{PCN-Classic}        & 39{,}67 & 31{,}22 & 24{,}69 & 25{,}64 & 115{,}4$^*$ & 24{,}62 & 29{,}25 & 258{,}62 \\
+\textsf{$\mu$PC-Dendron}    & 39{,}69 & 43{,}06 & 40{,}19 & 38{,}56 &  18{,}3     & 99{,}38 & 65{,}81 & 215{,}22 \\
+\textsf{Burstprop-Dendron}  & 41{,}42 & 38{,}33 & 40{,}47 & 38{,}28 &  17{,}7     & \textbf{99{,}63} & 69{,}19 &  31{,}23 \\
+\textsf{ResNet Backprop}    & 42{,}42 & 43{,}89 & 43{,}69 & 41{,}36 &  23{,}6     & 98{,}44 & \textbf{69{,}37} &   9{,}75 \\
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Dendron} (0-BP)} & \textbf{94{,}97} & \textbf{95{,}97} & \textbf{97{,}83} & \textbf{98{,}36} & \textbf{100{,}0} & \textbf{99{,}63} & 68{,}38 & \textbf{8{,}66} \\
+\bottomrule
+\multicolumn{9}{@{}l}{\footnotesize $^*$La retenci\'on $>100\%$ en PCN es un artefacto de su acierto inicial cercano al azar ($\sim 25\%$).}
+\end{tabular}
+\end{table}
+
+\paragraph{Auditor\'ia \texttt{M2-R23}.}
+La auditor\'ia independiente sobre semillas reservadas (\texttt{resultados\_m2\_r23.json}) identific\'o dos mejoras incorporadas a \texttt{v5.1--v5.2}: (i)~el $\mu$PC de paso fijo presentaba incrementos no mon\'otonos de energ\'ia tras entrenar ($84$--$170$ violaciones en $L{=}4$--$12$), lo que motiv\'o nuestra b\'usqueda de l\'inea mon\'otona (\S\ref{sec:res_voi}, $0$ violaciones); y (ii)~calibrar \textsf{Hybrid-Dendron} a $\eta{=}0{,}024$ consolid\'o la estabilidad en 12 capas a lo largo de 10 semillas preservando el olvido cero.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig3_deep_credit_4_to_16_layers.pdf}
+  \caption{Escalado profundo \texttt{EXP-D4} ($L \in \{4, 8, 12, 16\}$, 5 semillas): (a)~\textsf{Hybrid-Dendron} y \textsf{Burstprop} alcanzan $99{,}63\%$ en paridad jer\'arquica a 16 capas mientras \textsf{PCN-Classic} colapsa; (b)~paridad con \textsf{ResNet-BP} en cadena no lineal; (c)~ascenso mon\'otono $94{,}97\% \to \mathbf{98{,}36\%}$ ($100\%$ retenci\'on) en aprendizaje continuo frente al desplome de \textsf{ResNet-BP} a $41{,}36\%$ ($+57{,}00$\,pp).}
+  \label{fig:deep}
+\end{figure}
+
+% =============================================================================
+% 7. Resultados: Aprendizaje Continuo sin Contexto hasta 200 Tareas
+% =============================================================================
+\section{Aprendizaje Continuo sin Contexto de 4 a 200 Tareas Distintas}
+\label{sec:res_continual}
+
+Eliminar por completo el vector de contexto de tarea (\texttt{v5.1--v5.2}) somete la compartimentaci\'on dendr\'itica al despliegue aut\'onomo real bajo memoria acotada (Tabla~\ref{tab:continual_200}, Figura~\ref{fig:continual}).
+
+\begin{table}[t]
+\centering
+\caption{Aprendizaje continuo sin identificador de tarea ni repaso de 4 a 200 tareas secuenciales distintas (\texttt{resultados\_continuo.json} y \texttt{resultados\_supermask.json}, $\eta{=}0{,}024$, base lineal $= 29{,}69\%$).}
+\label{tab:continual_200}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l r r r r r r r@{}}
+\toprule
+Variante & Tareas & Semillas & Acierto Final (\%) & Ret.\ (\%) & BWT (\%) & CP-F1 & Huella / RSS \\
+\midrule
+\textsf{ResNet Backprop} ($L{=}12$)      &   4 & 5 & 57{,}37 $\pm$ 4{,}27 &  48{,}1 & $-47{,}8$ & 0{,}00 & --- \\
+\textsf{Hybrid sin Router} ($L{=}12$)    &   4 & 5 & 56{,}58 $\pm$ 4{,}43 &  44{,}3 & $-55{,}5$ & 0{,}00 & --- \\
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Auto}} ($L{=}12$) &   4 & 5 & \textbf{99{,}08 $\pm$ 1{,}04} & \textbf{100{,}0} & \textbf{0{,}0} & \textbf{1{,}00} & 4 comp. \\
+\midrule
+\textsf{ResNet Backprop}                 &  10 & 5 & 40{,}40 $\pm$ 3{,}36 &  37{,}9 & $-58{,}1$ & 0{,}00 & --- \\
+\textsf{Hybrid-Fixed4} (saturado)        &  10 & 5 & 48{,}26 $\pm$ 5{,}38 &  65{,}5 & $-29{,}1$ & 0{,}13 & 4 comp. \\
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Auto-K10}}        &  10 & 5 & \textbf{99{,}26 $\pm$ 0{,}50} & \textbf{100{,}0} & \textbf{0{,}0} & \textbf{1{,}00} & 10 comp. \\
+\midrule
+\textsf{Auto-K16} (saturaci\'on fija)    & 100 & 3 & 33{,}57 $\pm$ 0{,}82 &  78{,}4 & $-14{,}1$ & 0{,}15 & 2.611\,KB / 22{,}7\,MB \\
+\textsf{Auto-Sparse-K100}                & 100 & 3 & 90{,}01 $\pm$ 2{,}09 & 100{,}0 &   0{,}0 & 1{,}00 & 13.119\,KB / 55{,}7\,MB \\
+\rowcolor{rowtint}
+\textbf{\textsf{Auto-Supermask-16}}      & 100 & 3 & \textbf{96{,}36 $\pm$ 1{,}21} & \textbf{100{,}0} & \textbf{0{,}0} & \textbf{1{,}00} & \textbf{544\,KB / 16{,}8\,MB} \\
+\rowcolor{rowtint}
+\textbf{\textsf{Auto-Supermask-16}}      & \textbf{200} & 3 & \textbf{98{,}11 $\pm$ 0{,}63} & \textbf{100{,}0} & \textbf{0{,}0} & \textbf{1{,}00} & \textbf{748\,KB / 27{,}0\,MB} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Saturaci\'on honesta y salto de \textsf{Auto-Supermask-16}.}
+Cuando se fuerzan 100 tareas estrictamente distintas en 16 compartimentos mutables (\textsf{Auto-K16}), el acierto se satura honestamente en $33{,}57\%$. En flujos recurrentes (100 episodios de 16 familias, \texttt{Test~3a}), \textsf{Auto-K16-Reuse} alcanza $98{,}93\%$ ($93{,}7$ reutilizaciones, $99{,}71\%$ retenci\'on).
+Para 100 y 200 tareas estrictamente distintas, congelar 16 bases ortogonales y asignar ranuras de m\'ascara dispersa de $1{,}36\text{--}1{,}56$\,KB (\textsf{Auto-Supermask-16}) supera a \textsf{Auto-Sparse-K100} en precisi\'on ($96{,}36\%$ vs.\ $90{,}01\%$ en 100 tareas; \textbf{$98{,}11\%$} en 200 tareas) reduciendo el tama\~no del modelo \textbf{$24{,}1\times$} ($544$\,KB vs.\ $13.119$\,KB) y el RSS pico en Rust $3{,}3\times$ ($16{,}8$ vs.\ $55{,}7$\,MB).
+En producci\'on, la latencia de servicio es $p_{50}{=}0{,}122$\,ms, $p_{95}{=}0{,}146$\,ms y $p_{99}{=}0{,}164$\,ms en $4{,}58$\,MB de RSS, con recuperaci\'on exacta tras corte simulado (SHA-256 verificado) y $0$ residuos en RAM y disco tras \texttt{/forget}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig4_autonomous_continual_10_to_200.pdf}
+  \caption{Escalado continuo sin identificador de tarea ni repaso: (a)~autonom\'ia en 4 y 10 tareas (\texttt{CP-F1}$=1{,}0$); (b)~100 y 200 tareas distintas mostrando la saturaci\'on de \textsf{Auto-K16} ($33{,}57\%$) y el salto de \textsf{Auto-Supermask-16} hasta $96{,}36\%$ (100) y $98{,}11\%$ (200); (c)~Pareto acierto frente a memoria ($24\times$ m\'as compacto que \textsf{Sparse-K100}).}
+  \label{fig:continual}
+\end{figure}
+
+% =============================================================================
+% 8. Interferencia Contradictoria y Transferencia Positiva
+% =============================================================================
+\section{Interferencia Contradictoria Parcial y Transferencia Positiva}
+\label{sec:res_interf}
+
+El aislamiento continuo solo tiene valor si el sistema resuelve contradicciones sobre entradas compartidas y a la vez transfiere conocimiento a tareas relacionadas (\texttt{Test~4} y \texttt{Test~5}, Tabla~\ref{tab:interf}, Figura~\ref{fig:interf}).
+
+\begin{table}[t]
+\centering
+\caption{\texttt{Test~4} (Interferencia contradictoria parcial, 5 semillas) y \texttt{Test~5} (Transferencia positiva con 96 ejemplos de Tarea~B, 10 semillas, acuerdo bruto de etiquetas $A/B{=}25\%$).}
+\label{tab:interf}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l rrrr r@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{Panel A --- Test 4: Interferencia Contradictoria Parcial (5 Semillas)}} \\
+\midrule
+Variante & Compartido (\%) & Conflicto (\%) & Conjunto (\%) & Ca\'ida M\'ax.\ (pp) & Cortes Veto \\
+\midrule
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Auto + Veto Derivaci\'on}} & 97{,}33 & \textbf{100{,}00} & \textbf{98{,}67} & \textbf{0{,}17} & 1{,}0 \\
+\textsf{Hybrid (Sin Meta / Sin Veto)}             & 99{,}33 &  90{,}50 & 94{,}92 & 19{,}83 & 0{,}0 \\
+\textsf{Hybrid (Sin Veto Derivaci\'on)}           & 98{,}00 &   1{,}17 & 49{,}58 &  1{,}67 & 0{,}0 \\
+\textsf{ResNet Backprop}                          & 96{,}83 &  78{,}50 & 87{,}67 &  4{,}50 & 0{,}0 \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel B --- Test 5: Transferencia Positiva con Pocos Datos ($N{=}10$ Semillas, Bootstrap Pareado)}} \\
+\midrule
+Sistema & Preentrenado $B$ (\%) & Desde Cero $B$ (\%) & $\Delta$ (pp) & $\text{LCB}_{95}$ (pp) & Victorias / Ret.\ $A$ \\
+\midrule
+\textsf{v5.1 Hybrid-Auto} & 56{,}33 $\pm$ 5{,}03 & 39{,}08 $\pm$ 4{,}55 & $+17{,}25$ & $+13{,}71$ & 10/10 / 100\% \\
+\rowcolor{rowtint}
+\textbf{\textsf{v5.2 Supermask-16}} & \textbf{59{,}54 $\pm$ 7{,}00} & 39{,}21 $\pm$ 2{,}65 & \textbf{$+20{,}33$} & \textbf{$+16{,}71$} & \textbf{10/10 / 100\%} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Al suprimir el veto de derivaci\'on (\textsf{Hybrid Sin Veto}), el subconjunto contradictorio cae a $1{,}17\%$ ($49{,}58\%$ conjunto); al retirar tambi\'en la metaprotecci\'on, la zona compartida sufre una ca\'ida transitoria de $19{,}83$\,pp. Con el veto activo, la ca\'ida es de apenas $0{,}17$\,pp mientras la regla contradictoria alcanza $100{,}0\%$ ($98{,}92\%$ conjunto en \texttt{v5.2}).
+Simult\'aneamente, en \texttt{Test~5}, \textsf{v5.2 Supermask-16} logra $+20{,}33$\,pp de transferencia positiva ($\text{IC}_{95}\,[+16{,}17; +25{,}50]$\,pp, $\text{LCB}_{95}{=}{+}16{,}71$\,pp, 10/10 semillas ganadas) con $100{,}0\%$ de retenci\'on en Tarea~$A$.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig5_interference_and_positive_transfer.pdf}
+  \caption{(a)~Ablaci\'on \texttt{Test~4} demostrando que el veto de derivaci\'on es causalmente necesario ante interferencia contradictoria parcial ($98{,}67\%$ conjunto, $0{,}17$\,pp de ca\'ida frente a $49{,}58\%$ sin veto); (b)~transferencia positiva \texttt{Test~5} ($+17{,}25$\,pp en \texttt{v5.1}, $+20{,}33$\,pp en \texttt{v5.2}, 10/10 semillas, $100\%$ retenci\'on en Tarea~$A$).}
+  \label{fig:interf}
+\end{figure}
+
+% =============================================================================
+% 9. Enrutamiento VOI, E-Stitch Físico y Macros Epigenéticas
+% =============================================================================
+\section{Enrutamiento Adaptativo VOI, \textsf{E-Stitch} F\'isico y Macros Epigen\'eticas}
+\label{sec:res_voi}
+
+La Tabla~\ref{tab:voi} y la Figura~\ref{fig:voi} eval\'uan \textsf{E-Stitch} f\'isico (10.000 inferencias, 5 semillas) y el enrutador \textsf{VOI} de 5 brazos bajo reg\'imenes limpio, de desajuste y de ruido alto en $L \in \{4, 8, 12, 16\}$.
+
+\begin{table}[t]
+\centering
+\caption{\texttt{v5.2} \textsf{E-Stitch} f\'isico (10k inferencias) y enrutador adaptativo \textsf{VOI} frente a \textsf{Router v5.1} y \textsf{Siempre-$\mu$PC} (5 semillas; 0 violaciones de energ\'ia mon\'otona en el 100\% de corridas).}
+\label{tab:voi}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l c rr rrrr r@{}}
+\toprule
+& & \multicolumn{2}{c}{\textbf{E-Stitch (10k inf)}} & \multicolumn{2}{c}{\textbf{Router v5.1}} & \multicolumn{2}{c}{\textbf{VOI Router v5.2}} & \textbf{Aceleraci\'on} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(l){9-9}
+Banco / R\'egimen & $L$ & Acierto (\%) & Acel. & Acierto (\%) & Coste ($\times$) & Acierto (\%) & Coste ($\times$) & vs.\ v5.1 \\
+\midrule
+Par.\ Jer\'arq.\ (Limpio)   &  4 & 99{,}94 &  5{,}65$\times$ & 99{,}94 & 0{,}27 & \textbf{99{,}94} & \textbf{0{,}24} & 1{,}12$\times$ \\
+Par.\ Jer\'arq.\ (Limpio)   & 16 & 99{,}94 & \textbf{12{,}66$\times$} & 99{,}94 & 0{,}18 & \textbf{100{,}00} & \textbf{0{,}12} & 1{,}50$\times$ \\
+\rowcolor{rowtint}
+Par.\ Jer\'arq.\ (Desajuste)& 16 & 87{,}25 & --- & 87{,}25 & 3{,}29 & 86{,}44 & \textbf{0{,}94} & \textbf{4{,}04$\times$} \\
+Par.\ Jer\'arq.\ (Ruido)    & 16 & 80{,}69 & --- & 82{,}06 & 3{,}78 & 81{,}19 & \textbf{1{,}03} & \textbf{4{,}32$\times$} \\
+\midrule
+Cadena Prof.\ (Limpio)      &  8 & 73{,}62 & --- & 74{,}25 & 4{,}01 & \textbf{74{,}81} & \textbf{0{,}98} & \textbf{4{,}87$\times$} \\
+\rowcolor{rowtint}
+Cadena Prof.\ (Limpio)      & 12 & 72{,}63 & --- & 74{,}06 & 4{,}65 & 73{,}19 & \textbf{1{,}06} & \textbf{5{,}32$\times$} \\
+Cadena Prof.\ (Limpio)      & 16 & 72{,}06 & --- & 75{,}31 & 5{,}00 & 74{,}31 & \textbf{1{,}20} & \textbf{4{,}38$\times$} \\
+Cadena Prof.\ (Ruido)       & 16 & 56{,}94 & --- & 58{,}62 & 4{,}51 & 58{,}44 & \textbf{1{,}19} & \textbf{4{,}20$\times$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+En 16 capas limpias, \textsf{E-Stitch} f\'isico acelera la inferencia \textbf{$12{,}66\times$} ($39{,}26 \to 3{,}12\,\mu\text{s}$/inf) con solo $-0{,}06$\,pp de variaci\'on, y \textsf{VOI Router v5.2} logra $100{,}00\%$ a $0{,}12\times$ del coste completo. Bajo alta incertidumbre estructural (\texttt{deep\_chain} y ruido), \textsf{VOI v5.2} filtra el ruido aleatorio y reduce el coste \textbf{$3{,}0\times$--$5{,}32\times$} frente a \texttt{v5.1} ($0{,}94\times$--$1{,}32\times$ del paso completo, $10{,}9\times$--$15{,}2\times$ m\'as r\'apido que siempre-$\mu$PC) con \textbf{cero violaciones de energ\'ia}.
+
+\paragraph{Macros epigen\'eticas y relevo \emph{Sleep} OOG (Figura~\ref{fig:macros}).}
+Sobre 100 mundos Avisos y 100 mundos AST profundidad-23 (\texttt{resultados\_macros.json}, 5 semillas), las macros epigen\'eticas metiladas alcanzan $72{,}8\%$ ($0{,}00\%$ error selectivo) y $64{,}6\%$ ($0{,}31\%$ error) en $B{=}1.000$, superando a \textsf{EvoCausal GFlowNet} ($56{,}6\%$ / $54{,}2\%$).
+Desactivar la metilaci\'on (\textsf{Unmethylated-200}) hunde el acierto en $B{=}90$ de $56{,}4\% \to 9{,}8\%$, confirmando que el silenciamiento epigen\'etico es causalmente indispensable.
+En \texttt{v5.2}, la biblioteca \emph{Sleep} OOG resuelve \textbf{$12/12$} isomorfos in\'editos sin llamadas $L^*$, con \textbf{$0/240$ errores}, $0{,}461$\,ms de mediana ($0{,}629$\,ms m\'aximo) y \textbf{$100\%$ de abstenci\'on} en mundos trampa y datos envenenados al $25\%$. De forma complementaria, el verificador abierto PL05 (\texttt{resultados\_pl05\_abierto.json}) conserva $300/300$ de regresi\'on Hito-2, generaliza a $60$ verbos transitivos in\'editos y aprueba $20/20$ actualizaciones t\'imicas de un solo disparo.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig6_voi_router_and_estitch.pdf}
+  \caption{Enrutamiento adaptativo (\texttt{v5.2}): (a)~aceleraci\'on f\'isica \textsf{E-Stitch} de $5{,}65\times$--$12{,}66\times$ en 10k inferencias; (b)~recorte de c\'omputo $4{,}38\times$--$5{,}32\times$ frente a \texttt{v5.1} en cadena profunda; (c)~coste acotado ($0{,}94\times$--$1{,}32\times$) en reg\'imenes limpio, desajuste y ruido a $L{=}16$ con $0$ violaciones de energ\'ia.}
+  \label{fig:voi}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig7_epigenetic_macros_and_oof.pdf}
+  \caption{(a)~Las macros epigen\'eticas superan a \textsf{EvoCausal GFlowNet} y demuestran la necesidad causal de la metilaci\'on ($56{,}4\%$ vs.\ $9{,}8\%$ en $B{=}90$); (b)~el relevo \emph{Sleep} OOG resuelve $12/12$ isomorfos in\'editos ($0/240$ errores, $0{,}461$\,ms) con $100\%$ de abstenci\'on en trampas y envenenamiento al $25\%$.}
+  \label{fig:macros}
+\end{figure}
+
+% =============================================================================
+% 10. Verificación Formal en Lean 4.36.0
+% =============================================================================
+\section{Verificaci\'on Formal Mecanizada en Lean~4.36.0 Aut\'onomo}
+\label{sec:lean}
+
+Cada invariante matem\'atico central de \gd{} (\texttt{v5.0--v5.2}) est\'a mecanizado en Lean~4.36.0 puro \citep{demoura2021lean4} con \textbf{cero dependencias de Mathlib}, \textbf{cero \texttt{sorryAx}}, \textbf{cero \texttt{native\_decide}} y \textbf{cero avisos}, auditado en fresco por \texttt{scripts/verify\_lean.py} (Tabla~\ref{tab:lean}, Figura~\ref{fig:lean}).
+Adicionalmente, \textbf{17 archivos de control negativo falsificados} (\texttt{NegControl\_*.lean})---que afirman propiedades falsas como olvido cero sin aislamiento o energ\'ia mon\'otona sin b\'usqueda de l\'inea---son rechazados estrictamente (\texttt{exit} $\neq 0$) por el n\'ucleo de Lean~4.36.0.
+
+\begin{table}[t]
+\centering
+\caption{Registro de verificaci\'on formal en Lean~4.36.0 puro (\texttt{scripts/verify\_lean.py}; 0 Mathlib, 0 \texttt{sorryAx}, 0 \texttt{native\_decide}, 0 avisos).}
+\label{tab:lean}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r l@{}}
+\toprule
+M\'odulo & Teoremas & Neg.\ Rechazados & Alcance Matem\'atico Verificado \\
+\midrule
+\texttt{Dendron50.lean}   & 71 & 5 / 5 & No monoton\'ia $\dcaap$, doble compuerta ATP/MDL, veto, EVPE \\
+\rowcolor{rowtint}
+\texttt{Continuo51.lean}  & 26 & ---   & Enrutamiento por deriva, aislamiento sin olvido, corte por veto \\
+\texttt{Enrutado51.lean}  & 22 & 3 / 3 & Descenso Lyapunov $\mu$PC mon\'otono, atajos E-Stitch, seguridad OOG \\
+\rowcolor{rowtint}
+\texttt{Macros51.lean}    & 23 & 3 / 3 & Silenciamiento por metilaci\'on, anti-explosi\'on, cotas de compuerta \\
+\texttt{Supermask52.lean} & 30 & 2 / 2 & Aislamiento Supermask-16, ranuras $O(1)$ y \texttt{/forget} sin residuos \\
+\rowcolor{rowtint}
+\texttt{VoiRouter52.lean} & 20 & 2 / 2 & Compuerta VOI epist\'emica/aleatoria, tope de cuota y $\mu$PC mon\'otono \\
+\texttt{OpenPL05\_52.lean}& 21 & 2 / 2 & Solidez PL05 de l\'exico abierto, negaci\'on/excepci\'on y 1-shot t\'imico \\
+\midrule
+\textbf{Total} & \textbf{213} & \textbf{17 / 17} & \textbf{100\% Verificado por el N\'ucleo (0 Mathlib, 0 \texttt{sorryAx}, 0 avisos)} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig8_lean4_verification_ledger.pdf}
+  \caption{Registro formal en Lean~4.36.0 generado directamente desde los registros verificados en \texttt{lean/}: 213 teoremas y lemas en 7 m\'odulos con 17/17 controles negativos falsificados rechazados.}
+  \label{fig:lean}
+\end{figure}
+
+% =============================================================================
+% 11. Limitaciones Honestas y Hoja de Ruta al Paper II
+% =============================================================================
+\section{Limitaciones Honestas y Fronteras Abiertas}
+\label{sec:limitations}
+
+El rigor cient\'ifico exige delimitar con claridad lo que esta monograf\'ia \emph{no} demuestra todav\'ia:
+\begin{enumerate}[leftmargin=1.4em,itemsep=2pt]
+  \item \textbf{Dominio experimental (tareas vectoriales estructuradas vs.\ visi\'on fotogr\'afica y LLMs autorregresivos):} El hito de $98{,}11\%$ en 200 tareas secuenciales est\'a probado en bancos vectoriales estructurados de alta dimensi\'on ($d \le 4096$), a\'un no en fotograf\'ia natural a escala ImageNet ni en conversaci\'on libre de modelos de lenguaje. La extensi\'on de las dendritas activas hacia un Modelo de Lenguaje Dendr\'itico de Dos Fases (Fase~1 con memoria $O(1)$ Gated-DeltaNet DendronM2 + Fase~2 continua \texttt{0-BP} sobre espa\~nol enciclop\'edico y dominios especializados) constituye nuestra monograf\'ia complementaria Paper~II (\emph{Glypton Dual-Dendron / Dendron-LM}).
+  \item \textbf{Saturaci\'on con capacidad fija:} Sin expansi\'on por superm\'ascaras o ranuras dispersas, los compartimentos mutables fijos (\textsf{Auto-K16}) se saturan en 100 tareas distintas ($33{,}57\%$). Escalar sin olvido requiere asignar ranuras compactas ($1{,}46$\,KB/tarea), lo que crece linealmente con el n\'umero de tareas $T$ ($O(T)$ bytes, aunque con constante $24\times$ menor que clonar pesos).
+  \item \textbf{Sobrecarga en reg\'imenes de alta incertidumbre:} Aunque \textsf{E-Stitch} acelera $12{,}66\times$ la inferencia limpia y \textsf{VOI} reduce hasta $5{,}32\times$ el coste frente a \texttt{v5.1}, las entradas de \texttt{deep\_chain} bajo ruido severo conservan un coste de $1{,}04\times$--$1{,}32\times$ del paso completo por el escalado leg\'itimo a $\mu$PC.
+  \item \textbf{Frontera formal--emp\'irica:} Los 213 teoremas en Lean~4 certifican invariantes algebraicos, de Lyapunov, de aislamiento y de complejidad del modelo matem\'atico discreto, pero no sustituyen la evaluaci\'on emp\'irica fuera de distribuci\'on.
+\end{enumerate}
+
+% =============================================================================
+% 12. Conclusión y Reproducibilidad
+% =============================================================================
+\section{Conclusi\'on y Reproducibilidad}
+\label{sec:conclusion}
+
+Presentamos \gd{} (\texttt{v5.0--v5.2}), demostrando que restaurar la computaci\'on dendr\'itica activa---ramas basales $\dcaap$ no mon\'otonas, poda metab\'olica ATP/MDL, cr\'edito apical sin $W^\top$, veto por inhibici\'on de derivaci\'on, \textsf{Auto-Supermask-16} sobre bases congeladas y enrutamiento epist\'emico \textsf{VOI}---resuelve el dilema estabilidad--plasticidad en redes profundas de hasta 16 capas y 200 tareas secuenciales distintas sin identificador ni repaso ($98{,}11\%$ de acierto, $100\%$ de retenci\'on, $748$\,KB de huella y $+20{,}33$\,pp de transferencia positiva), verificado de extremo a extremo por seis motores en Rust puro y 213 teoremas aut\'onomos en Lean~4.36.0.
+
+\paragraph{Reproducibilidad.}
+Los seis paquetes Rust, diez registros JSON experimentales, siete m\'odulos Lean~4.36.0, 17 controles negativos, generador determinista de figuras (\texttt{paper/generate\_figures.py}), PDFs biling\"ues y sumas criptogr\'aficas (\texttt{SHA256SUMS.txt}) se publican en \url{https://github.com/luisagreda-aidev/glypton-dendron} y en el archivo de liberaci\'on de Zenodo. El comando \texttt{python scripts/verify\_all.py} re-verifica los registros Lean~4, la integridad JSON, las 8 figuras y las pruebas Rust.
+
+\FloatBarrier
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

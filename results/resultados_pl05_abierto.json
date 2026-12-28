@@ -1,0 +1,144 @@
+{
+  "pista": "Glypton 5.2 Producción · Pista 3 (p52-pl05 · Motor Morfosintáctico PL05 100 % Abierto)",
+  "todo_ok": true,
+  "diagnostico_motor": {
+    "ok": true,
+    "lexicon_sqlite_disponible": true,
+    "flexiones_sqlite": 509987,
+    "ud_arceager_disponible": true,
+    "auxiliares_copulativos_cerrados": 6,
+    "verbos_simetricos_cerrados": 22,
+    "lista_cerrada_verbos_transitivos": 0,
+    "simetrico_control_ok": true,
+    "auxiliar_control_ok": true
+  },
+  "auditoria_ast_anti_fuga": {
+    "archivo_auditado": "C:\\Users\\luisa\\Documents\\Glypton\\lab_v52_prod\\pl05_abierto\\verificador_pl05_abierto.py",
+    "total_verbos_evaluacion": 60,
+    "fugas_en_ast_verificador": [],
+    "cero_verbos_hardcodeados_ok": true,
+    "solapamiento_con_hito2": [],
+    "cero_solapamiento_hito2_ok": true,
+    "auxiliares_copulativos_permitidos": [
+      "estar",
+      "parecer",
+      "permanecer",
+      "quedar",
+      "resultar",
+      "ser"
+    ],
+    "verbos_simetricos_permitidos": [
+      "asemejar",
+      "asemejarse",
+      "coexistir",
+      "coincidir",
+      "colaborar",
+      "colindar",
+      "compartir",
+      "concordar",
+      "conectar",
+      "confluir",
+      "converger",
+      "convivir",
+      "cooperar",
+      "corresponderse",
+      "empatar",
+      "equivaler",
+      "interactuar",
+      "intersecar",
+      "intersectar",
+      "limitar",
+      "lindar",
+      "parecerse"
+    ]
+  },
+  "regresion_hito2_m360": {
+    "escenarios": 360,
+    "limpios_aprobados": 360,
+    "ataques_rechazados": 360,
+    "fallback_certificado": 360,
+    "roundtrip_activa_ok": 360,
+    "roundtrip_pasiva_ok": 360,
+    "preservacion_100_pct": true
+  },
+  "banco_abierto_60_verbos_ineditos": {
+    "total_verbos_ineditos": 60,
+    "inversiones_activas_svo_bloqueadas": 60,
+    "inversiones_activas_svo_tasa": 1.0,
+    "comparativa_hito2_cerrado_pl05_bloqueadas": 0,
+    "equivalencias_pasivas_aprobadas": 60,
+    "equivalencias_pasivas_fp_tasa": 0.0,
+    "inversiones_pasivas_bloqueadas": 60,
+    "inversiones_pasivas_tasa": 1.0,
+    "ovs_pares_evaluados": 32,
+    "ovs_equivalentes_aprobadas": 32,
+    "ovs_equivalentes_fp_tasa": 0.0,
+    "ovs_invertidas_bloqueadas": 32,
+    "ovs_invertidas_tasa": 1.0,
+    "desglose_por_grupo_morfologico": {
+      "participio_irregular": {
+        "n": 18,
+        "svo_inv_ok": 18,
+        "pas_ok": 18,
+        "pas_inv_ok": 18
+      },
+      "raiz_irregular": {
+        "n": 14,
+        "svo_inv_ok": 14,
+        "pas_ok": 14,
+        "pas_inv_ok": 14
+      },
+      "regular": {
+        "n": 23,
+        "svo_inv_ok": 23,
+        "pas_ok": 23,
+        "pas_inv_ok": 23
+      },
+      "oov_neologismo": {
+        "n": 5,
+        "svo_inv_ok": 5,
+        "pas_ok": 5,
+        "pas_inv_ok": 5
+      }
+    }
+  },
+  "controles_simetricos_30": {
+    "total": 30,
+    "aprobados_sin_fp": 30,
+    "tasa_fp": 0.0
+  },
+  "controles_neg_exc_unidades_30": {
+    "total": 30,
+    "correctos": 30,
+    "tasa": 1.0
+  },
+  "paso_timico_un_shot_20": {
+    "total": 20,
+    "correctos": 20,
+    "tasa": 1.0
+  },
+  "resumen_abierto_global": {
+    "total_casos_ineditos": 324,
+    "aciertos_ineditos": 324,
+    "tasa_global_abierta": 1.0,
+    "clopper_pearson_95_upper_bound": 0.0092,
+    "latencia_p50_ms": 2.419,
+    "latencia_p95_ms": 6.624,
+    "latencia_p99_ms": 12.007
+  },
+  "certificacion_lean4": {
+    "open_pl05_52_compiled_ok": true,
+    "returncode": 0,
+    "theorems_with_print_axioms": 21,
+    "zero_sorryAx": true,
+    "zero_native_decide": true,
+    "zero_classical_choice": true,
+    "negative_controls_all_rejected": true,
+    "negative_controls": {
+      "NegControl1.lean_rejected": true,
+      "NegControl2.lean_rejected": true
+    }
+  },
+  "fallos_detalle": [],
+  "wall_time_sec": 11.74
+}

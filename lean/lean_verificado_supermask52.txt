@@ -1,0 +1,43 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: Supermask52.lean
+ExitCode: 0
+DeclaredTheorems: 30
+PrintedAxiomAudits: 29
+NegativeControlsRejected: 2/2
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'Supermask52.frozen_base_bank_update_noop' does not depend on any axioms
+'Supermask52.list_getElem?_set_ne' depends on axioms: [propext]
+'Supermask52.new_task_op_preserves_slot_len_ge' depends on axioms: [propext, Quot.sound]
+'Supermask52.top_m_frozen_selection_zero_drift' depends on axioms: [propext]
+'Supermask52.add_slot_preserves_prev_task_exact' depends on axioms: [propext]
+'Supermask52.train_disjoint_slot_preserves_prev_task_exact' depends on axioms: [propext, Quot.sound]
+'Supermask52.run_new_task_ops_prefix_invariant' depends on axioms: [propext, Quot.sound]
+'Supermask52.frozen_bases_disjoint_masks_zero_forgetting' depends on axioms: [propext, Quot.sound]
+'Supermask52.added_slot_reads_frozen_bases_exact' depends on axioms: [propext]
+'Supermask52.supermask_memory_linear_bound' depends on axioms: [propext, Quot.sound]
+'Supermask52.supermask_memory_heterogeneous_upper_bound' depends on axioms: [propext, Quot.sound]
+'Supermask52.supermask_beats_dense_crossover' depends on axioms: [propext, Quot.sound]
+'Supermask52.supermask_beats_dense_asymptotic_threshold' depends on axioms: [propext, Quot.sound]
+'Supermask52.supermask_beats_dense_100_200' depends on axioms: [propext, Quot.sound]
+'Supermask52.supermask_compression_ratios_100_200' does not depend on any axioms
+'Supermask52.supermask_slot_within_2kb_budget' depends on axioms: [propext, Quot.sound]
+'Supermask52.default_supermask_slot_within_2kb' depends on axioms: [propext, Quot.sound]
+'Supermask52.truncated_or_corrupt_checked_blob_invalid' depends on axioms: [propext, Quot.sound]
+'Supermask52.recoverClean_sound' depends on axioms: [propext]
+'Supermask52.truncated_tmp_leaves_committed_intact' depends on axioms: [propext]
+'Supermask52.corrupted_primary_recovers_backup_exact' depends on axioms: [propext]
+'Supermask52.missing_primary_recovers_backup_exact' depends on axioms: [propext]
+'Supermask52.atomic_recovery_never_returns_corrupt' depends on axioms: [propext]
+'Supermask52.atomic_commit_all_crash_stages_recover_valid' depends on axioms: [propext]
+'Supermask52.verifiable_forget_zero_residues' depends on axioms: [propext]
+'Supermask52.shunting_gate_laws' depends on axioms: [propext]
+'Supermask52.shunting_shared_exact' depends on axioms: [propext]
+'Supermask52.shunting_conflict_exact' depends on axioms: [propext]
+'Supermask52.shunting_preserves_shared_and_overrides_conflict' depends on axioms: [propext]
+'Supermask52.additive_superposition_corrupted_by_parent' depends on axioms: [propext, Quot.sound]
+
+--- NEGATIVE CONTROLS ---
+[REJECTED exit=1] NegControl_Supermask52_1.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Supermask52_1.lean:30:2: error: omega could not prove the goal:
+[REJECTED exit=1] NegControl_Supermask52_2.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Supermask52_2.lean:48:2: error: Tactic `decide` proved that the proposition

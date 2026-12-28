@@ -1,0 +1,38 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: Continuo51.lean
+ExitCode: 0
+DeclaredTheorems: 26
+PrintedAxiomAudits: 26
+NegativeControlsRejected: 0/0
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'Continuo51.betting_step_martingale_identity' depends on axioms: [propext, Quot.sound]
+'Continuo51.int_mul_nonneg_le' depends on axioms: [propext, Quot.sound]
+'Continuo51.solvent_bet_wealth_nonneg' depends on axioms: [propext, Quot.sound]
+'Continuo51.ofNat_toNat_nonneg' depends on axioms: [propext, Quot.sound]
+'Continuo51.stoppedWealth_lt_eq' depends on axioms: [propext, Quot.sound]
+'Continuo51.alarmedBy_iff_stoppedWealth_ge' depends on axioms: [propext]
+'Continuo51.stopped_preserves_supermartingale' depends on axioms: [propext, Quot.sound]
+'Continuo51.supermartingale_expected_le' depends on axioms: [propext, Quot.sound]
+'Continuo51.markov_stopped_alarm' depends on axioms: [propext]
+'Continuo51.ville_finite_sample_bound' depends on axioms: [propext, Quot.sound]
+'Continuo51.stopped_sr_preserves_edetector' depends on axioms: [propext, Quot.sound]
+'Continuo51.sr_edetector_expected_le' depends on axioms: [propext, Quot.sound]
+'Continuo51.shiryaev_roberts_false_alarm_bound' depends on axioms: [propext, Quot.sound]
+'Continuo51.dualChannelAlarm_le_sum' depends on axioms: [propext, Quot.sound]
+'Continuo51.dual_channel_sr_fwer_bound' depends on axioms: [propext, Quot.sound]
+'Continuo51.allocator_step_preserves_atp_cap' depends on axioms: [propext, Quot.sound]
+'Continuo51.allocator_trace_bounded_atp' depends on axioms: [propext, Quot.sound]
+'Continuo51.reuse_and_quarantine_consume_zero_atp' does not depend on any axioms
+'Continuo51.shunting_override_preserves_shared_exact' depends on axioms: [propext]
+'Continuo51.shunting_override_resolves_conflict_exact' depends on axioms: [propext]
+'Continuo51.frozen_parent_with_shunting_preserves_and_overrides' depends on axioms: [propext]
+'Continuo51.additive_override_corrupted_by_parent' depends on axioms: [propext, Quot.sound]
+'Continuo51.sprouted_compartment_reads_exact_shared_trunk' depends on axioms: [propext]
+'Continuo51.append_sparse_compartments_zero_forgetting' depends on axioms: [propext]
+'Continuo51.combined_residual_prefix_bound' depends on axioms: [propext, Quot.sound]
+'Continuo51.combined_residual_depth_bounded' depends on axioms: [propext, Quot.sound]
+
+--- NEGATIVE CONTROLS ---
+(none)

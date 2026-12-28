@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: "Glypton-Dendron (v5.0–v5.2): Biophysical Active-Dendrite Compartmentalization, Zero-Forgetting 200-Task Continual Learning Without Task IDs or Replay, VOI Adaptive Routing, and 213 Standalone Lean 4.36.0 Proofs"
+message: "If you use Glypton-Dendron, its zero-dependency Rust crates, Lean 4 formal proofs, or benchmark datasets in your research, please cite this work."
+type: software
+authors:
+  - family-names: "Agreda Gonzalez"
+    given-names: "Luis Eduardo"
+    affiliation: "Independent Researcher, Caracas, Venezuela"
+    orcid: "https://orcid.org/0009-0005-0761-9337"
+    email: "luisagreda.ai@gmail.com"
+repository-code: "https://github.com/luisagreda-aidev/glypton-dendron"
+url: "https://github.com/luisagreda-aidev/glypton-dendron"
+abstract: >-
+  Glypton-Dendron (v5.0–v5.2) is a biologically grounded, backpropagation-free
+  and weight-transport-free neural architecture built around active dendritic
+  compartments (non-monotonic dCaAP basal branches, ATP/MDL metabolic pruning,
+  apical contextual modulation, shunting inhibition veto, and frozen-base
+  Supermask-16 allocation). Across six pure-Rust engines and 213 standalone
+  Lean 4.36.0 formal proofs (0 Mathlib, 0 sorryAx, 0 native_decide, 17/17
+  negative controls rejected), Glypton-Dendron demonstrates 40x–160x parameter
+  compression on Boolean parity, 96.80% clean accuracy under 30% label noise
+  (0 buds under pure noise), sublinear high-dimensional scaling (beta=0.456 up
+  to d=4096), 98.36% vs 41.36% (+57.0 pp) 16-layer continual learning over
+  ResNet Backprop, context-free and replay-free 98.11% accuracy across 200
+  distinct sequential tasks in 748 KB (1.46 KB/task, 100% retention, CP-F1=1.0),
+  +20.33 pp few-shot positive transfer (10/10 seeds), 12.66x physical E-Stitch
+  inference acceleration, and 3.0x–5.32x VOI compute reduction with zero
+  monotone muPC energy violations.
+keywords:
+  - Active Dendrites
+  - dCaAP
+  - Continual Learning
+  - Catastrophic Forgetting
+  - Task-Free Continual Learning
+  - Replay-Free Continual Learning
+  - Supermasks
+  - Backpropagation-Free Deep Learning
+  - Shunting Inhibition
+  - Value-of-Information Routing
+  - Formal Verification
+  - Lean 4
+  - Rust
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Agreda Gonzalez"
+      given-names: "Luis Eduardo"
+      affiliation: "Independent Researcher, Caracas, Venezuela"
+      orcid: "https://orcid.org/0009-0005-0761-9337"
+  title: "Glypton-Dendron (v5.0–v5.2): Biophysical Active-Dendrite Compartmentalization, Zero-Forgetting 200-Task Continual Learning Without Task IDs or Replay, VOI Adaptive Routing, and 213 Standalone Lean 4.36.0 Proofs"
+  year: 2026
+  month: 12
+  publisher: "Zenodo"
+  url: "https://github.com/luisagreda-aidev/glypton-dendron"

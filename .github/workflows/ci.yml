@@ -1,0 +1,30 @@
+name: Glypton-Dendron Verification CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  rust-and-artifacts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+      - name: Check & Test Pure-Rust Crates
+        run: |
+          for c in crates/*; do
+            echo "=== Testing $c ==="
+            (cd "$c" && cargo test --release)
+          done
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install plotting dependencies
+        run: pip install matplotlib numpy
+      - name: Verify JSON integrity & regenerate all 8 figures
+        run: |
+          python scripts/verify_all.py --skip-lean --skip-cargo

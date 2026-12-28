@@ -1,0 +1,17 @@
+target/
+**/target/
+__pycache__/
+*.pyc
+*.pyo
+*.olean
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.toc
+*.fls
+*.fdb_latexmk
+.DS_Store
+Thumbs.db
+*.zip

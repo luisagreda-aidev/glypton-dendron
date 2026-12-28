@@ -1,0 +1,605 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.88in,headheight=14.5pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{placeins}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,margin=0.2cm}
+
+\definecolor{accent}{HTML}{0D5C5C}
+\definecolor{rowtint}{HTML}{F2F7F7}
+\newcommand{\gd}{\textsc{Glypton-Dendron}}
+\newcommand{\dcaap}{\operatorname{dCaAP}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ip}[2]{\left\langle #1, #2 \right\rangle}
+
+\let\oldunderscore\_
+\renewcommand{\_}{\oldunderscore\allowbreak}
+\emergencystretch=1.8em
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.78}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize\textcolor{gray!75!black}{\gd{} (v5.0--v5.2): 200-Task Continual Learning \& 213 Lean~4 Proofs}}
+\fancyhead[R]{\footnotesize\textcolor{gray!75!black}{L.\ E.\ Agreda Gonzalez}}
+\fancyfoot[C]{\footnotesize\thepage}
+
+\begin{document}
+\thispagestyle{plain}
+
+% --- Signature Zenodo Monograph Title Block ---
+\begin{center}
+  {\fontsize{16}{19.5}\selectfont\bfseries Glypton-Dendron: Biophysical Active-Dendrite\\[0.16em]
+  Compartmentalization, Zero-Forgetting 200-Task Continual\\[0.16em]
+  Learning Without Task IDs or Replay, and VOI Routing\par}
+  \vspace{0.3em}
+  {\large\itshape Non-Monotonic dCaAP Basal Subunits, ATP/MDL Metabolic Noise Defense, Frozen-Base\\
+  Supermask-16, Physical E-Stitch \& Monotone $\mu$PC, Six Rust Engines, and 213 Lean~4 Proofs\par}
+  \vspace{0.55em}
+  {\large\bfseries Luis Eduardo Agreda Gonzalez\par}
+  \vspace{0.15em}
+  {\normalsize Independent Researcher, Caracas, Venezuela\par}
+  \vspace{0.12em}
+  {\small\texttt{ORCID: \href{https://orcid.org/0009-0005-0761-9337}{0009-0005-0761-9337}} \;\;|\;\; \texttt{Email: \href{mailto:luisagreda.ai@gmail.com}{luisagreda.ai@gmail.com}}\par}
+  \vspace{0.10em}
+  {\small\texttt{Open-Source Framework: \href{https://github.com/luisagreda-aidev/glypton-dendron}{https://github.com/luisagreda-aidev/glypton-dendron}}\par}
+  \vspace{0.15em}
+  {\small December 28, 2026\par}
+\end{center}
+\vspace{-0.45em}
+
+\begin{abstract}\footnotesize
+\noindent
+Standard point-neuron artificial neural networks trained by global backpropagation suffer from four interlocking structural bottlenecks: (i)~poor single-unit expressivity requiring deep multi-layer circuits even for elementary non-linearly separable functions such as XOR and $k$-bit parity; (ii)~unbounded memorization of label noise; (iii)~severe catastrophic forgetting across sequential tasks unless raw replay buffers or explicit task identifiers are supplied; and (iv)~dependence on symmetric weight transport ($W^\top$) and uniform full-depth inference compute.
+We present \textbf{\gd{} (\texttt{v5.0--v5.2})}---a zero-dependency pure-Rust and machine-verified Lean~4.36.0 neural architecture built around \emph{biophysical active dendritic compartments}: non-monotonic dendritic calcium action potentials ($\dcaap(z) = \tanh(z) + 0.25\,z\,e^{-z^2/2}$), constructive basal sprouting regulated by an ATP/Minimum-Description-Length (MDL) double-gate, apical contextual modulation, shunting inhibition veto, frozen-base \textsf{Auto-Supermask-16} slot allocation, physical \textsf{E-Stitch} skip shortcuts, epistemic/aleatoric Value-of-Information (\textsf{VOI}) compute routing into monotone line-search $\mu$PC, and epigenetically methylated program-search macros.
+Operating strictly without global backpropagation, without $W^\top$ weight transport, without raw-sample replay, and without task IDs at test or train time in continual benchmarks, we establish six independently audited experimental and formal results across six pure-Rust engines and \textbf{213 standalone Lean~4.36.0 theorems} (0 Mathlib, 0 \texttt{sorryAx}, 0 \texttt{native\_decide}, 0 warnings, \textbf{17/17} falsified negative controls rejected):
+\textbf{(1)~Single-Neuron Expressivity, Metabolic Noise Immunity \& Sublinear Scaling (\texttt{EXP-D1/D2/D3}):} A single formal Dendron solves XOR ($100\%$, $5$\,params, $0.70$\,ms), 6-bit parity ($100\%$, $13$\,params, $17.2$\,ms), and 8-bit parity ($100\%$, $17$\,params, $26.0$\,ms) with \textbf{$40\times$--$160\times$ fewer parameters} and up to \textbf{$160\times$ lower CPU time} than a Backprop MLP. Under $30\%$ random label corruption, ATP/MDL double-gating retains \textbf{$96.80\%$} clean test accuracy using \textbf{$1.0$ consolidated branch} (pruning $3{,}430$ noisy buds) vs.\ $78.45\%$ for Backprop MLP ($+18.35$\,pp) and $47.60\%$ ($991$ exploded branches) for unfiltered sprouting; under pure random noise ($\eta{=}0.50$), it consolidates \textbf{$0.0$ branches} ($0\%$ overfitting) while MLP overfits by $+31.9$\,pp. Across $d_{\text{in}} \in \{256, 1024, 4096\}$ (10 sequential tasks), Dendron exhibits \textbf{sublinear scaling} ($\beta_{\text{train}}{=}0.456$, $\beta_{\text{infer}}{=}0.073$, $100\%$ retention) vs.\ quadratic $O(d^2)$ orthogonal projectors ($\beta_{\text{mem}}{=}1.992$, $128$\,MB, $38{,}500\times$ slower at $d{=}4096$).
+\textbf{(2)~Deep 4--16 Layer Local Credit \& Continual Learning Victory (\texttt{EXP-D4}):} Across depths $L \in \{4, 8, 12, 16\}$ (5 seeds), 0-BP/0-$W^\top$ \textsf{Hybrid-Dendron} reaches \textbf{$99.63\%$} on 16-layer hierarchical parity (beating \textsf{ResNet-BP} $98.44\%$ while \textsf{PCN-Classic} collapses to $24.62\%$ via $10^{-8}$ vanishing error variance) and achieves \textbf{$98.36\%$} final accuracy after 4 sequential tasks with \textbf{$100.0\%$ retention ($0.0\%$ forgetting)} in $8.66$\,s vs.\ \textbf{$41.36\%$} ($23.6\%$ retention, $9.75$\,s) for \textsf{ResNet-BP} (\textbf{$+57.00$\,pp}, faster wall-clock).
+\textbf{(3)~Context-Free Autonomous Scaling to 100 and 200 Distinct Tasks (\texttt{v5.1--v5.2}):} Removing task identifiers completely via an online drift detector (\texttt{CP-F1} $= 1.00$), fixed-capacity \textsf{Auto-K16} saturates honestly at $33.57\%$ on 100 distinct tasks, whereas \textsf{Auto-Sparse-K100} recovers $90.01\%$ ($13.1$\,MB) and \textbf{\textsf{Auto-Supermask-16}} (16 frozen bases + $1.46$\,KB/task sparse masks/gates) achieves \textbf{$96.36\% \pm 1.21\%$} on 100 tasks ($544$\,KB, $16.8$\,MB RSS) and \textbf{$98.11\% \pm 0.63\%$} on \textbf{200 distinct sequential tasks} ($748$\,KB total---$24\times$ smaller per task---$27.0$\,MB RSS, $100\%$ retention, $0.0\%$ BWT, $p_{50}{=}0.122$\,ms serving, and $0$ RAM/disk residues after cryptographic \texttt{/forget}).
+\textbf{(4)~Contradictory Interference Shielding \& Positive Few-Shot Transfer:} On partially contradictory tasks (\texttt{Test~4}), shunting-inhibition veto splits conflicting subspaces cleanly (\textbf{$98.67\%$} joint, $100\%$ conflict, $0.17$\,pp worst shared dip vs.\ $49.58\%$ joint without veto); on related few-shot tasks (\texttt{Test~5}, 10 seeds), frozen-base reuse delivers \textbf{$+20.33$\,pp positive transfer} ($59.54\%$ vs.\ $39.21\%$ from scratch, $\text{LCB}_{95}{=}{+}16.71$\,pp, \textbf{10/10 seeds won}, $100\%$ Task-A retention).
+\textbf{(5)~Physical \textsf{E-Stitch}, \textsf{VOI} Adaptive Routing \& Epigenetic Sleep Macros:} Physical 4-hop \textsf{E-Stitch} shortcuts accelerate 16-layer inference by \textbf{$12.66\times$} ($39.26 \to 3.12\,\mu\text{s}$/inf, $-0.06$\,pp); epistemic/aleatoric \textsf{VOI} routing cuts compute \textbf{$3.0\times$--$5.32\times$} vs.\ confidence routing ($1.04\text{--}1.32\times$ full pass) with \textbf{$0$ monotone $\mu$PC energy violations}; methylated epigenetic macros boost program search to $72.8\%$ / $64.6\%$ (vs.\ $9.8\%$ unmethylated negative control at $B{=}90$), and the out-of-grammar Sleep Library solves $12/12$ unseen isomorphic worlds in $0.46$\,ms median with $0/240$ errors and $100\%$ trap abstention.
+\textbf{(6)~Candid Scope Boundaries:} All 200-task continual claims are established on structured high-dimensional vectorial tasks rather than natural photographs or autoregressive language modeling (the latter is addressed in our companion Dual-Phase Dendron-LM monograph).
+\end{abstract}
+
+% =============================================================================
+% 1. Introduction
+% =============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+The canonical computational primitive of modern deep learning---the McCulloch--Pitts point neuron $y = \sigma(w^\top x + b)$ updated by global reverse-mode automatic differentiation---treats each neuron as a passive linear summer followed by a monotone scalar threshold.
+In biological neocortical layer~2/3 and layer~5 pyramidal neurons, however, dendritic trees are active, compartmentalized non-linear processors \citep{poirazi2003pyramidal,larkum2013cellular,gidon2020dendritic}.
+Basal dendritic branches perform local non-monotonic coincidence detection via dendritic calcium-mediated action potentials (\textsc{dCaAP}), apical tufts integrate top-down contextual signals and local burst-dependent error signals without symmetric $W^\top$ weight transport \citep{payeur2021burst}, inhibitory interneurons apply targeted shunting vetoes to protect consolidated sub-circuits, and structural plasticity sprouts and prunes spines under strict metabolic budgets.
+
+Simplifying this rich cellular machinery down to a point-neuron perceptron creates four persistent engineering pathologies:
+(i)~\textbf{Expressivity waste:} a single point neuron cannot represent XOR or $k$-bit parity, forcing dense multi-layer weight matrices even on low-arity Boolean structure;
+(ii)~\textbf{Noise memorization:} unconstrained gradient descent memorizes pure label noise into distributed weights rather than halting structural growth;
+(iii)~\textbf{Catastrophic forgetting:} updating shared dense matrices on new sequential tasks overwrites earlier tasks unless raw historical exemplars (replay) or oracle task identifiers are provided \citep{kirkpatrick2017overcoming}; and
+(iv)~\textbf{Uniform compute and $W^\top$ coupling:} standard deep inference traverses every layer on every input, while backpropagation requires exact symmetric weight transport and global backward locking.
+
+\paragraph{Naming Disambiguation.}
+In classical neuroscience, \emph{dendron} denotes a cortical dendritic unit; in machine learning, \citet{shalby2025dendron} independently published a TinyML human-activity classifier titled \emph{Dendron}.
+To avoid ambiguity, we refer to our architecture throughout as \textbf{\gd{}} (\texttt{v5.0--v5.2}), distinguishing it from TinyML hierarchical classifiers and explicitly situating it upon the prior foundations of biological $\dcaap$ spikes \citep{gidon2020dendritic}, active dendritic gating \citep{iyer2022avoiding}, Burstprop \citep{payeur2021burst}, $\mu$PC \citep{innocenti2025mupc}, and Supermasks \citep{wortsman2020supermasks}.
+
+\paragraph{Contributions.}
+We present the complete \gd{} (\texttt{v5.0--v5.2}) architecture, six zero-dependency pure-Rust engines, ten audited benchmark suites, and 213 standalone Lean~4.36.0 formal proofs (Figure~\ref{fig:arch}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Formal Active-Dendrite Core with ATP/MDL Metabolic Double-Gate (\S\ref{sec:method}, \S\ref{sec:res_core}):} Combining non-monotonic $\dcaap$ basal branches, constructive labile sprouting, ATP/MDL pruning, and shunting veto yields $40\times$--$160\times$ parameter compression on parity, $96.80\%$ clean accuracy under $30\%$ label noise ($0.0$ branches under pure noise), and sublinear scaling ($\beta_{\text{train}}{=}0.456$) up to $d_{\text{in}}{=}4096$.
+  \item \textbf{Deep 4--16 Layer Local Credit Without Global Backprop or $W^\top$ (\S\ref{sec:res_deep}):} Across 5 seeds and depths $4$--$16$, \textsf{Hybrid-Dendron} matches or beats \textsf{ResNet-BP} on static deep tasks ($99.63\%$ hierarchical parity) while opening a \textbf{$+57.00$\,pp continual-learning margin} at 16 layers ($98.36\%$ vs.\ $41.36\%$, $100\%$ retention, $8.66$\,s vs.\ $9.75$\,s).
+  \item \textbf{Task-ID-Free Autonomous Compartmentalization \& \textsf{Auto-Supermask-16} to 200 Tasks (\S\ref{sec:res_continual}):} Addressing the explicit limitation that early 4-compartment tests relied on task-context cues, we replace external context with an autonomous drift detector (\texttt{CP-F1} $= 1.00$), diagnose fixed-$K$ saturation honestly ($33.57\%$ at $K{=}16$ on 100 tasks), and introduce frozen-base \textsf{Auto-Supermask-16}: \textbf{$96.36\%$} on 100 tasks ($544$\,KB) and \textbf{$98.11\%$} on \textbf{200 distinct tasks} ($748$\,KB, $27.0$\,MB Rust RSS, $1.46$\,KB/task, $p_{50}{=}0.122$\,ms serving, atomic SHA-256 crash recovery, and $0$ RAM/disk residues after \texttt{/forget}).
+  \item \textbf{Contradictory Interference Protection \& Positive Transfer (\S\ref{sec:res_interf}):} Shunting inhibition veto isolates partially contradictory sub-tasks ($98.67\%$ joint, $0.17$\,pp worst shared dip vs.\ $49.58\%$ without veto), while frozen-base reuse achieves $+20.33$\,pp few-shot positive transfer ($\text{LCB}_{95}{=}{+}16.71$\,pp, $10/10$ seeds won, $100\%$ retention).
+  \item \textbf{Physical \textsf{E-Stitch}, \textsf{VOI} Adaptive Routing \& Epigenetic Sleep Macros (\S\ref{sec:res_voi}):} Physical skip compilation delivers $12.66\times$ speedup at $L{=}16$; epistemic/aleatoric \textsf{VOI} routing slashes compute $3.0\times$--$5.32\times$ over confidence routing with $0$ monotone $\mu$PC energy violations; epigenetically methylated macros prevent combinatorial search explosion ($56.4\%$ vs.\ $9.8\%$ unmethylated control at $B{=}90$), and the OOG Sleep Relay solves $12/12$ unseen isomorphic worlds in $0.46$\,ms with $0/240$ errors and $100\%$ trap abstention.
+  \item \textbf{213 Standalone Lean~4.36.0 Formal Proofs (\S\ref{sec:lean}):} Across seven self-contained zero-Mathlib modules, every structural, stability, isolation, routing, and verification invariant is machine-checked with $0$ \texttt{sorryAx}, $0$ \texttt{native\_decide}, $0$ warnings, and $17/17$ falsified negative controls rejected.
+\end{enumerate}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig1_architecture_overview.pdf}
+  \caption{Unified architecture of \gd{} (\texttt{v5.0--v5.2}): Pillar~1 (Active Dendron Core with $\dcaap$ basal branches, ATP/MDL double-gate, and shunting veto), Pillar~2 (Deep 4--16L local credit and context-free \textsf{Auto-Supermask-16} scaling to 200 sequential tasks in $748$\,KB), Pillar~3 (Physical \textsf{E-Stitch}, epistemic/aleatoric \textsf{VOI} routing to monotone $\mu$PC, and epigenetic macros / OOG Sleep Relay), Zero-Dependency Rust atomic runtime, and Pillar~4 (213 standalone Lean~4.36.0 proofs + 17/17 negative controls rejected).}
+  \label{fig:arch}
+\end{figure}
+
+% =============================================================================
+% 2. Related Work
+% =============================================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Active Dendrites and Biologically Plausible Deep Credit.}
+\citet{poirazi2003pyramidal} demonstrated that a single pyramidal neuron behaves computationally as a two-layer network, \citet{larkum2013cellular} formalized apical--basal coincidence as a cortical association principle, and \citet{gidon2020dendritic} discovered non-monotonic $\dcaap$ spikes in human layer~2/3 dendrites capable of solving XOR within a single dendritic compartment.
+In machine learning, \citet{iyer2022avoiding} applied active dendritic gating to mitigate multi-task interference, while \citet{payeur2021burst} introduced Burstprop to transmit top-down credit via apical burst rates without exact weight transport.
+Predictive coding \citep{rao1999predictive,whittington2017approximation} provides local Hebbian energy minimization, yet classical PCNs suffer severe vanishing error variance across depth; \citet{innocenti2025mupc} resolved depth scaling via $\mu$PC parameterization, albeit at iterative inference cost.
+Orthogonal non-backprop efforts include Feedback Alignment \citep{lillicrap2016random}, Weight Mirroring \citep{akrout2019deep}, and Polar-Woodbury Target Propagation (\textsc{Pwtp}) \citep{agreda2026pwtp}.
+\gd{} unifies $\dcaap$ non-monotonicity, Burstprop-style feedback alignment ($0\,W^\top$), monotone line-search $\mu$PC invoked selectively on demand via epistemic VOI, and metabolic MDL branch regulation \citep{rissanen1978modeling}.
+
+\paragraph{Continual Learning Without Replay or Task IDs.}
+Regularization approaches such as EWC \citep{kirkpatrick2017overcoming} and Synaptic Intelligence \citep{zenke2017continual} penalize parameter drift but degrade rapidly as task counts grow.
+Subspace projection methods including OWM \citep{zeng2019continual} and GPM \citep{saha2021gradient} protect past activation spaces but incur $O(d^2)$ projector memory scaling (confirmed in our \texttt{EXP-D3} CPEC comparison at $d{=}4096$).
+Analytic CIL (\textsc{Acil}) \citep{zhuang2022acil} freezes a feature extractor for recursive ridge classification, while PackNet \citep{mallya2018packnet} and Supermasks in Superposition \citep{wortsman2020supermasks} allocate per-task binary subnetworks inside fixed weights.
+\gd{} \textsf{Auto-Supermask-16} extends supermask superposition to \emph{fully autonomous, context-free} streams: an online drift detector discovers task boundaries with \texttt{CP-F1} $= 1.00$, freezes up to 16 orthogonal dendritic bases, allocates compact $1.46$\,KB sparse masks/apical gates per task, and shields contradictory subspaces via shunting inhibition veto.
+
+\paragraph{Neuro-Symbolic Library Learning and Formal Verification.}
+Wake--sleep program synthesis \citep{ellis2021dreamcoder}, GFlowNets \citep{bengio2021flow}, and active automata learning ($L^*$) \citep{angluin1987learning} motivate our epigenetic macro search and out-of-grammar Sleep Library.
+Following verifiable ML engineering practices in bare Lean~4 \citep{demoura2021lean4,agreda2026pwtp}, every core invariant of \gd{} is formally proved without Mathlib alongside falsified negative controls.
+
+% =============================================================================
+% 3. Biophysical Architecture and Mathematical Foundations
+% =============================================================================
+\section{Biophysical Architecture and Mathematical Foundations}
+\label{sec:method}
+
+\subsection{Single-Neuron Active Dendron, ATP/MDL Double-Gate, and Shunting Veto}
+\label{sec:method_core}
+
+A formal \gd{} unit replaces the monotone point neuron with $B$ basal dendritic branches indexed by $b \in \{1,\dots,B\}$, an apical contextual gain $a(x_{\text{ctx}})$, and a divisive/subtractive shunting veto gate $v_{\text{shunt}} \in \{0,1\}$.
+Each basal branch computes a local receptive potential $z_b = w_b^\top x + \theta_b$ passed through the smooth non-monotonic $\dcaap$ activation:
+\begin{equation}
+  \phi_{\dcaap}(z) \;=\; \tanh(z) \;+\; \gamma\, z\, \exp\!\left(-\tfrac{1}{2} z^2\right), \qquad \gamma = 0.25.
+  \label{eq:dcaap}
+\end{equation}
+Unlike monotone sigmoids or ReLUs, $\phi_{\dcaap}$ achieves a non-monotonic local extremum (coincidence window) enabling a \emph{single} branch to separate XOR-like regions, while its bounded derivative $|\phi'_{\dcaap}(z)| \le 1 + \gamma$ prevents gradient explosion.
+Branch outputs combine at the soma under apical modulation and shunting veto:
+\begin{equation}
+  r(x) \;=\; \left(1 - v_{\text{shunt}}(x)\right) \sum_{b=1}^{B} \alpha_b\, \phi_{\dcaap}(w_b^\top x + \theta_b)\cdot \bigl(1 + \beta_b \tanh(a_b(x))\bigr).
+  \label{eq:soma}
+\end{equation}
+
+\paragraph{Metabolic ATP/MDL Constructive Double-Gate.}
+To prevent constructive branch explosion under noisy streams ($H_\perp$), new candidate branches enter a \emph{labile} pool capped strictly at $B_{\text{labile}} \le 32$, each carrying finite metabolic energy (ATP).
+A labile branch $b$ is promoted to \emph{consolidated} status if and only if it passes two simultaneous gates on a held-out local validation slice:
+\begin{equation}
+  \Delta \mathcal{L}_{\text{LOFO}}(b) \;>\; \tau_{\text{MDL}}(n_{\text{sup}}) \qquad \wedge \qquad n_{\text{sup}}(b) \;\ge\; n_{\min},
+  \label{eq:double_gate}
+\end{equation}
+where $\Delta \mathcal{L}_{\text{LOFO}}$ is the leave-one-feature-out risk reduction and $\tau_{\text{MDL}}$ is the Rissanen description-length penalty \citep{rissanen1978modeling}.
+Branches failing \eqref{eq:double_gate} deplete ATP and are pruned without ever polluting consolidated weights.
+
+\begin{theorem}[Zero-Noise Consolidation Halt \& Shunting Safety; \texttt{Dendron50.lean}]
+Under the ATP/MDL double-gate with $\tau_{\text{MDL}} > 0$, any pure-noise candidate branch whose true expected risk reduction satisfies $\mathbb{E}[\Delta\mathcal{L}] \le 0$ fails consolidation and is pruned within finite ATP steps; furthermore, whenever a shunting veto $v_{\text{shunt}}=1$ fires on a consolidated branch, its somatic contribution is identically $0$ and its consolidated weight update satisfies $\Delta w_b = 0$.
+\end{theorem}
+
+\subsection{Deep 4--16 Layer Local Credit Without Global Backprop or $W^\top$}
+\label{sec:method_deep}
+
+Classical Predictive Coding Networks (PCNs) suffer exponential Error Variance Propagation Extinction (\textsc{Evpe}) across depth: by $L{=}12$, the bottom-to-top error variance ratio collapses to $\sim 10^{-8}$--$10^{-11}$ (\S\ref{sec:res_deep}).
+\gd{} evaluates three strictly local deep credit architectures across $L \in \{4, 8, 12, 16\}$ residual dendritic layers ($W{=}32$ hidden width):
+\begin{itemize}[leftmargin=1.4em,itemsep=1.5pt]
+  \item \textbf{\textsf{Burstprop-Dendron}:} Separate feedback matrices $Y_\ell$ (initialized orthogonally to $W_\ell$, initial cosine alignment $\approx 0$, zero $W^\top$ copy) transmit burst/event apical differences $\delta_\ell = \text{burst}_\ell - \text{event}_\ell$, co-adapting via local Kolen--Pollack-style decay until alignment naturally rises to $\cos \approx 0.79\text{--}0.85$.
+  \item \textbf{Monotone Line-Search $\mu$PC-Dendron:} Parameterized with $1/\sqrt{L}$ residual scaling \citep{innocenti2025mupc} and exact backtracking line search on the variational free energy $\mathcal{F}(x_{1:L})$, guaranteeing $\mathcal{F}^{(k+1)} \le \mathcal{F}^{(k)}$ at every inference sweep (\texttt{0} energy violations).
+  \item \textbf{\textsf{Hybrid-Dendron}:} Combines $\dcaap$ residual blocks, burst-modulated local three-factor credit ($\eta{=}0.024$, verified in audit \texttt{M2-R23}), and compartmentalized apical gating---delivering deep credit at ResNet speed with zero global backpropagation.
+\end{itemize}
+
+\subsection{Context-Free Autonomous Compartmentalization and \textsf{Auto-Supermask-16}}
+\label{sec:method_supermask}
+
+An independent audit of \texttt{v5.0} noted that 4-task continual learning originally relied on explicit task-context vectors.
+In \texttt{v5.1--v5.2} we eliminate all task identifiers at both training and inference time via two mechanisms (Algorithm~\ref{alg:supermask}):
+\begin{enumerate}[leftmargin=1.4em,itemsep=1.5pt]
+  \item \textbf{Autonomous Online Drift Detector:} Tracks a sliding exponential moving average of local prediction surprise and input-prototype cosine similarity. When surprise exceeds the Page--Hinkley/CUSUM drift threshold without matching any existing compartment prototype, a change-point is declared autonomously (\texttt{CP-F1} $= 1.00$ across $4, 10, 100, 200$ tasks).
+  \item \textbf{Frozen-Base \textsf{Auto-Supermask-16}:} Rather than cloning full dense matrices per task ($134$\,KB/task in \textsf{Auto-Sparse-K100}) or overwriting a fixed pool of 16 compartments (which saturates at $33.57\%$ on 100 tasks), \textsf{Auto-Supermask-16} trains and freezes at most $K_{\text{base}} = 16$ diverse orthogonal dendritic bases ($358.6$\,KB total). Every subsequent task $t \in \{1,\dots,200\}$ allocates only an $O(1)$ lightweight slot ($1.36\text{--}1.56$\,KB/task) containing a compact sparse binary supermask over the frozen bases, a learned prototype signature, and a local readout head. Because frozen bases are never overwritten once consolidated, backward transfer is mathematically locked at $\text{BWT} = 0.0$ while memory scales as $358.6\text{\,KB} + 1.46\text{\,KB}\cdot T$.
+  \item \textbf{Shunting Inhibition Veto for Contradictory Interference:} When a new stream shares inputs with a consolidated task $A$ (high prototype match) yet exhibits high local error on a contradictory subset (contradictory labels on overlapping regions), the shunting veto freezes the shared branch ($0.17$\,pp worst dip) and spawns a dedicated conflict slot rather than corrupting $A$.
+\end{enumerate}
+
+\begin{algorithm}[t]
+\caption{Context-Free \textsf{Auto-Supermask-16} with Shunting Veto (\texttt{v5.2}, Zero Replay, Zero Task ID)}
+\label{alg:supermask}
+\small
+\begin{algorithmic}[1]
+\Require Stream $\{(x_t, y_t)\}$, max frozen bases $K_{\text{base}}{=}16$, drift threshold $\tau_{\text{cp}}$, veto threshold $\tau_{\text{veto}}$
+\Ensure Frozen base bank $\mathcal{B}$ ($|\mathcal{B}| \le 16$), compact task slots $\mathcal{S} = \{s_1, \dots, s_T\}$ ($1.46$\,KB/slot)
+\For{each incoming mini-batch $(x_t, y_t)$}
+  \State Compute unsupervised prototype similarity $c^* = \max_{j \in \mathcal{S}} \text{sim}(x_t, \mu_j)$ and local surprise $e_t$
+  \If{drift detected ($c^* < \tau_{\text{sim}}$ or CUSUM$(e_t) > \tau_{\text{cp}}$)}
+    \State Freeze current active slot $s_{\text{cur}}$ (if any) and lock its base if $|\mathcal{B}| < K_{\text{base}}$
+    \If{$|\mathcal{B}| < K_{\text{base}}$}
+      \State Initialize new dendritic base $B_{\text{new}} \in \mathcal{B}$ + slot $s_{\text{new}}$
+    \Else
+      \State Select top matching frozen base $b^* \in \mathcal{B}$ (positive transfer!) and spawn compact mask slot $s_{\text{new}}$ ($1.46$\,KB)
+    \EndIf
+  \ElsIf{high prototype match $c^* \ge \tau_{\text{sim}}$ \textbf{and} persistent contradiction error $e_t > \tau_{\text{veto}}$}
+    \State Activate \textbf{Shunting Veto}: freeze shared branch $s^*$, split contradictory subspace into new guarded slot
+  \EndIf
+  \State Update \emph{only} active slot mask / readout via local 3-factor Burstprop rule ($\eta{=}0.024$, $0\,W^\top$, $0$ backprop)
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Physical \textsf{E-Stitch}, \textsf{VOI} Adaptive Router, and Epigenetic Macros}
+\label{sec:method_voi}
+
+To eliminate the $3.8\times$--$16\times$ inference cost of running $\mu$PC everywhere, \texttt{v5.2} introduces a two-tier adaptive runtime (Algorithm~\ref{alg:voi}):
+(i)~\textbf{Physical \textsf{E-Stitch} Shortcuts:} During training, skip projections learn to stitch blocks of 4 dendritic layers directly into 2--4 physical hops at inference time, delivering exact $5.65\times$--$12.66\times$ wall-clock speedups without pruning accuracy;
+(ii)~\textbf{Epistemic/Aleatoric \textsf{VOI} Router:} Instead of escalating every low-confidence sample (which wastes $\mu$PC sweeps on irreducible aleatoric noise), the router decomposes uncertainty into \emph{epistemic} variance $U_{\text{epi}}$ across fast dendritic ensembles and \emph{aleatoric} entropy $U_{\text{ale}}$, escalating to warm-started monotone line-search $\mu$PC (with adaptive early stopping and a hard quota cap $q_{\max}=0.28$) only when $\text{VOI}(x) = U_{\text{epi}}(x) - \kappa\, U_{\text{ale}}(x) > \tau_{\text{VOI}}$;
+(iii)~\textbf{Epigenetic Methylation for Program Macros:} When guiding discrete symbolic program search (EvoCausal DSL), candidate library macros receive a dynamic methylation tag $m_k \in [0,1]$ that silences unproductive macros under budget constraints, preventing combinatorial branching explosion while enabling sub-millisecond Out-Of-Grammar (OOG) Sleep Library lookup.
+
+\begin{algorithm}[t]
+\caption{Physical \textsf{E-Stitch} + Epistemic/Aleatoric \textsf{VOI} Adaptive Router (\texttt{v5.2})}
+\label{alg:voi}
+\small
+\begin{algorithmic}[1]
+\Require Input $x$, fast \textsf{E-Stitch} graph $\mathcal{E}$ (2--4 hops), monotone $\mu$PC refiner $\mathcal{M}$, quota cap $q_{\max}$
+\Ensure Prediction $\hat{y}$ with guaranteed monotone energy descent $\mathcal{F}^{(k+1)} \le \mathcal{F}^{(k)}$
+\State Run fast physical \textsf{E-Stitch} pass: $(p_{\text{fast}}, U_{\text{epi}}, U_{\text{ale}}) \leftarrow \mathcal{E}(x)$
+\If{$\text{VOI}(x) = U_{\text{epi}} - \kappa\,U_{\text{ale}} > \tau_{\text{VOI}}$ \textbf{and} rolling escalation rate $< q_{\max}$}
+  \State Warm-start $\mathcal{M}$ from $\mathcal{E}(x)$ hidden states; run $\le 6$ monotone line-search $\mu$PC sweeps with early stop
+  \State \Return $\arg\max \mathcal{M}(x)$
+\Else
+  \State \Return $\arg\max p_{\text{fast}}$ \Comment{Fast path: $0.08\times$--$0.18\times$ full-forward cost}
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+% =============================================================================
+% 4. Experimental Setup & Zero-Dependency Rust Engines
+% =============================================================================
+\section{Experimental Protocol and Pure-Rust Implementation}
+\label{sec:setup}
+
+All benchmarks execute natively on consumer CPU hardware via six self-contained, zero-external-dependency Rust crates (\texttt{dendron\_core\_rs}, \texttt{dendron\_deep\_rs}, \texttt{continuo\_rs}, \texttt{supermask\_rs}, \texttt{voi\_router\_rs}, \texttt{macros\_rs}), emitting deterministic JSON telemetry under \texttt{results/}.
+Every multi-seed comparison uses fixed explicit seed schedules (3, 5, or 10 seeds), linear/perceptron lower baselines, matched-width \textsf{Backprop MLP} / \textsf{ResNet-BP} comparators, and explicit negative controls (unfiltered sprouting, unmethylated macros, no-shunting ablations, poisoned data at $25\%$, and out-of-scope trap worlds).
+Atomic binary persistence (\texttt{supermask\_rs/src/persist.rs}) verifies write-rename crash safety, SHA-256 checksums, backup recovery, and zero-residue \texttt{/forget} purging across both RAM and disk.
+
+% =============================================================================
+% 5. Results: Core Expressivity, Noise Defense & Sublinear Scaling
+% =============================================================================
+\section{Core Expressivity, Metabolic Noise Defense, and Sublinear Scaling}
+\label{sec:res_core}
+
+Table~\ref{tab:exp_d1}, Table~\ref{tab:exp_d2}, and Figure~\ref{fig:core} summarize the single-neuron biophysical core benchmarks (\texttt{EXP-D1/D2/D3}, 5 seeds).
+
+\begin{table}[t]
+\centering
+\caption{\texttt{EXP-D1}: Single-neuron \gd{} vs.\ Perceptron and Backprop MLP across eight non-linear Boolean and structural benchmarks (5 seeds, native Rust CPU).}
+\label{tab:exp_d1}
+\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l r rrr rrr r@{}}
+\toprule
+& & \multicolumn{3}{c}{\textbf{\gd{} (Single Unit)}} & \multicolumn{3}{c}{\textbf{Backprop MLP}} & \textbf{Perceptron} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(l){9-9}
+Task & $d_{\text{in}}$ & Acc (\%) & Params & Time (ms) & Acc (\%) & Params & Time (ms) & Acc (\%) \\
+\midrule
+XOR             &  2 & \textbf{100.00} & \textbf{5}  & \textbf{0.7}  & 100.00 &   202 &    82.4 & 45.00 \\
+\rowcolor{rowtint}
+Parity-6        &  6 & \textbf{100.00} & \textbf{13} & \textbf{17.2} & 100.00 & 1,562 & 1,253.3 & 50.00 \\
+Parity-8        &  8 & \textbf{100.00} & \textbf{17} & \textbf{26.0} &  98.91 & 2,722 & 4,167.1 & 50.23 \\
+\rowcolor{rowtint}
+Parity-10       & 10 &  99.02 & \textbf{17} & \textbf{72.2} &  99.12 & 2,850 & 7,789.8 & 49.84 \\
+Avisos-$k2$     &  8 & \textbf{100.00} & \textbf{5}  & \textbf{1.9}  &  99.22 &   850 &   483.7 & 95.47 \\
+\rowcolor{rowtint}
+Avisos-$k3$     &  8 & \textbf{100.00} & \textbf{5}  & \textbf{5.2}  & 100.00 &   850 &   515.5 & 71.95 \\
+Avisos-$k4$     &  8 & \textbf{100.00} & \textbf{5}  & \textbf{9.5}  & 100.00 &   850 &   470.2 & 47.66 \\
+\rowcolor{rowtint}
+Order-AB (PL05) &  6 & \textbf{100.00} & \textbf{8}  & \textbf{19.0} & 100.00 & 1,362 &   342.6 & 85.83 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{\texttt{EXP-D2}: Label-noise robustness sweep ($\eta \in \{0, 0.15, 0.30, 0.50\}$, 5 seeds, $d_{\text{in}}{=}12$). Safety invariants across 2,200 stress trials: 0/1,000 apical hallucinations, 0/1,000 shunting veto violations, 0/200 thymic regressions.}
+\label{tab:exp_d2}
+\small
+\begin{tabular}{@{}c rrr rrr rr@{}}
+\toprule
+Noise & \multicolumn{3}{c}{\textbf{\gd{} + ATP/MDL}} & \multicolumn{2}{c}{\textbf{Backprop MLP}} & \multicolumn{2}{c}{\textbf{Unfiltered Dendron}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6} \cmidrule(l){7-8}
+$\eta$ & Test (\%) & Cons.\ Br. & Pruned & Test (\%) & Overfit Gap & Test (\%) & Cons.\ Br. \\
+\midrule
+0.00 & 99.40 & \textbf{1.8} &   262.6 & 100.00 &  0.00\,pp & 66.05 & 1,132.2 \\
+\rowcolor{rowtint}
+0.15 & \textbf{97.75} & \textbf{1.2} & 2,439.6 &  90.05 & +1.88\,pp & 50.50 & 1,031.4 \\
+0.30 & \textbf{96.80} & \textbf{1.0} & 3,430.0 &  78.45 & +6.42\,pp & 47.60 &   990.8 \\
+\rowcolor{rowtint}
+0.50 ($H_\perp$) & 52.90 & \textbf{0.0} & 4,036.4 & 49.25 & \textbf{+31.88\,pp} & 46.90 & 1,003.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Key Takeaways.}
+(1)~On 8-bit parity, a single formal Dendron reaches $100.0\%$ with $17$ parameters in $26.0$\,ms---$160\times$ fewer parameters and $160\times$ faster than a 2,722-parameter Backprop MLP ($98.91\%$).
+(2)~Without ATP/MDL pruning, constructive sprouting explodes to $>1{,}000$ branches even at $\eta{=}0$; with ATP/MDL double-gating, it holds $96.80\%$ clean test accuracy at $30\%$ label corruption ($+18.35$\,pp over MLP) and consolidates strictly \textbf{$0.0$ branches} under pure random noise ($\eta{=}0.50$).
+(3)~In \texttt{EXP-D3} across 10 sequential tasks at $d_{\text{in}} \in \{256, 1024, 4096\}$, Dendron sustains $100.0\%$ final accuracy and $100\%$ Task-0 retention with empirical train-step scaling exponent $\beta_{\text{train}}{=}0.456$ and inference exponent $\beta_{\text{infer}}{=}0.073$ ($0.0133$\,ms/step and $1{,}217$ params at $d{=}4096$), whereas Backprop MLP collapses to $10.25\%$ ($0\%$ retention, $131{,}764$ params) and $O(d^2)$ orthogonal projection (CPEC) scales at $\beta_{\text{mem}}{=}1.992$ ($128.07$\,MB projector, $679.1$\,MB RSS, $512.7$\,ms/step---$38{,}500\times$ slower).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig2_core_expressivity_noise_scaling.pdf}
+  \caption{Core biophysical validation (\texttt{EXP-D1/D2/D3}): (a)~$40\times$--$170\times$ parameter compression on XOR, parity, and structural tasks; (b)~ATP/MDL double-gate immunity to up to $50\%$ label noise ($0.0$ consolidated branches under $H_\perp$); (c)~sublinear scaling ($\beta_{\text{train}}{=}0.456$) vs.\ MLP and $O(d^2)$ orthogonal projectors up to $d_{\text{in}}{=}4096$.}
+  \label{fig:core}
+\end{figure}
+
+% =============================================================================
+% 6. Results: Deep 4-16 Layer Local Credit & Continual Learning Victory
+% =============================================================================
+\section{Deep 4--16 Layer Local Credit and Zero-Forgetting Continual Learning}
+\label{sec:res_deep}
+
+Table~\ref{tab:exp_d4} and Figure~\ref{fig:deep} report the full 5-architecture $\times$ 4-depth matrix (\texttt{EXP-D4}, 5 seeds) across hierarchical parity (\texttt{d4a}), deep nonlinear chains (\texttt{d4b}), and 4-task replay-free continual learning (\texttt{d4c}).
+
+\begin{table}[t]
+\centering
+\caption{\texttt{EXP-D4}: Deep local credit across $L \in \{4, 8, 12, 16\}$ layers (5 seeds, native Rust). At $L{=}16$ continual learning without replay, 0-BP \textsf{Hybrid-Dendron} beats \textsf{ResNet-BP} by \textbf{$+57.00$\,pp} with $0\%$ forgetting and faster wall-clock time ($8.66$\,s vs.\ $9.75$\,s).}
+\label{tab:exp_d4}
+\footnotesize\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}l rrrr r rrr@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{Continual 4-Task Final Acc (\%)}} & \textbf{Ret.\ (\%)} & \textbf{Hier.\ Par.} & \textbf{Deep Chain} & \textbf{Time (s)} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-6} \cmidrule(lr){7-9}
+Architecture & $L{=}4$ & $L{=}8$ & $L{=}12$ & $L{=}16$ & $L{=}16$ & $L{=}16$ & $L{=}16$ & Cont.\ $L{=}16$ \\
+\midrule
+\textsf{PCN-Classic}        & 39.67 & 31.22 & 24.69 & 25.64 & 115.4$^*$ & 24.62 & 29.25 & 258.62 \\
+\textsf{$\mu$PC-Dendron}    & 39.69 & 43.06 & 40.19 & 38.56 & 18.3  & 99.38 & 65.81 & 215.22 \\
+\textsf{Burstprop-Dendron}  & 41.42 & 38.33 & 40.47 & 38.28 & 17.7  & \textbf{99.63} & 69.19 &  31.23 \\
+\textsf{ResNet Backprop}    & 42.42 & 43.89 & 43.69 & 41.36 & 23.6  & 98.44 & \textbf{69.37} &   9.75 \\
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Dendron} (0-BP)} & \textbf{94.97} & \textbf{95.97} & \textbf{97.83} & \textbf{98.36} & \textbf{100.0} & \textbf{99.63} & 68.38 & \textbf{8.66} \\
+\bottomrule
+\multicolumn{9}{@{}l}{\footnotesize $^*$PCN retention $>100\%$ is an artifact of near-chance initial accuracy ($\sim 25\%$).}
+\end{tabular}
+\end{table}
+
+\paragraph{Audit Findings (\texttt{M2-R23}).}
+Independent code and multi-seed auditing (\texttt{resultados\_m2\_r23.json}) established two refinements adopted directly into \texttt{v5.1--v5.2}: (i)~unmodified fixed-step $\mu$PC experienced non-monotone free-energy increases after training ($84$--$170$ violations across $L{=}4$--$12$), motivating our backtracking monotone line-search $\mu$PC (\S\ref{sec:res_voi}, $0$ violations); and (ii)~tuning \textsf{Hybrid-Dendron} to $\eta{=}0.024$ improved 12-layer stability across 10 seeds and 4 contexts without degrading zero forgetting.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig3_deep_credit_4_to_16_layers.pdf}
+  \caption{\texttt{EXP-D4} depth scaling ($L \in \{4, 8, 12, 16\}$, 5 seeds): (a)~0-BP \textsf{Hybrid-Dendron} and \textsf{Burstprop} achieve $99.63\%$ hierarchical parity at 16 layers while \textsf{PCN-Classic} collapses; (b)~comparable accuracy to \textsf{ResNet-BP} on deep nonlinear chains; (c)~monotonically rising $94.97\% \to \mathbf{98.36\%}$ ($100\%$ retention) on 4-task continual learning vs.\ \textsf{ResNet-BP}'s collapse to $41.36\%$ ($+57.00$\,pp).}
+  \label{fig:deep}
+\end{figure}
+
+% =============================================================================
+% 7. Results: Context-Free Continual Learning to 200 Distinct Tasks
+% =============================================================================
+\section{Context-Free Continual Learning from 4 to 200 Distinct Tasks}
+\label{sec:res_continual}
+
+Removing task identifiers completely (\texttt{v5.1--v5.2}) tests whether active dendritic compartmentalization survives real autonomous deployment when the system must detect every shift itself and operate under bounded memory (Table~\ref{tab:continual_200}, Figure~\ref{fig:continual}).
+
+\begin{table}[t]
+\centering
+\caption{Context-free, replay-free continual learning from 4 to 200 distinct sequential tasks (\texttt{resultados\_continuo.json} \& \texttt{resultados\_supermask.json}, $\eta{=}0.024$, linear baseline $= 29.69\%$).}
+\label{tab:continual_200}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l r r r r r r r@{}}
+\toprule
+Variant & Tasks & Seeds & Final Acc (\%) & Ret.\ (\%) & BWT (\%) & CP-F1 & Footprint / RSS \\
+\midrule
+\textsf{ResNet Backprop} ($L{=}12$)      &   4 & 5 & 57.37 $\pm$ 4.27 &  48.1 & $-47.8$ & 0.00 & --- \\
+\textsf{Hybrid No-Router} ($L{=}12$)     &   4 & 5 & 56.58 $\pm$ 4.43 &  44.3 & $-55.5$ & 0.00 & --- \\
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Auto}} ($L{=}12$) &   4 & 5 & \textbf{99.08 $\pm$ 1.04} & \textbf{100.0} & \textbf{0.0} & \textbf{1.00} & 4 comps \\
+\midrule
+\textsf{ResNet Backprop}                 &  10 & 5 & 40.40 $\pm$ 3.36 &  37.9 & $-58.1$ & 0.00 & --- \\
+\textsf{Hybrid-Fixed4} (saturated)       &  10 & 5 & 48.26 $\pm$ 5.38 &  65.5 & $-29.1$ & 0.13 & 4 comps \\
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Auto-K10}}        &  10 & 5 & \textbf{99.26 $\pm$ 0.50} & \textbf{100.0} & \textbf{0.0} & \textbf{1.00} & 10 comps \\
+\midrule
+\textsf{Auto-K16} (fixed-cap saturation) & 100 & 3 & 33.57 $\pm$ 0.82 &  78.4 & $-14.1$ & 0.15 & 2,611\,KB / 22.7\,MB \\
+\textsf{Auto-Sparse-K100}                & 100 & 3 & 90.01 $\pm$ 2.09 & 100.0 &  0.0 & 1.00 & 13,119\,KB / 55.7\,MB \\
+\rowcolor{rowtint}
+\textbf{\textsf{Auto-Supermask-16}}      & 100 & 3 & \textbf{96.36 $\pm$ 1.21} & \textbf{100.0} & \textbf{0.0} & \textbf{1.00} & \textbf{544\,KB / 16.8\,MB} \\
+\rowcolor{rowtint}
+\textbf{\textsf{Auto-Supermask-16}}      & \textbf{200} & 3 & \textbf{98.11 $\pm$ 0.63} & \textbf{100.0} & \textbf{0.0} & \textbf{1.00} & \textbf{748\,KB / 27.0\,MB} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Honest Saturation Diagnosis \& Supermask Resolution.}
+When 100 strictly distinct tasks are forced into 16 mutable compartments (\textsf{Auto-K16}), accuracy honestly collapses to $33.57\%$ (barely above the $29.69\%$ linear baseline).
+On recurring streams (100 episodes drawn from 16 families, \texttt{Test~3a}), \textsf{Auto-K16-Reuse} achieves $98.93\%$ ($93.7$ reuse events, $99.71\%$ retention).
+On 100 and 200 strictly distinct tasks, freezing 16 orthogonal dendritic bases and allocating $1.36\text{--}1.56$\,KB sparse supermask slots (\textsf{Auto-Supermask-16}) simultaneously beats \textsf{Auto-Sparse-K100} in accuracy ($96.36\%$ vs.\ $90.01\%$ at 100 tasks; \textbf{$98.11\%$} at 200 tasks) while slashing model size by \textbf{$24.1\times$} ($544$\,KB vs.\ $13{,}119$\,KB) and Rust peak RSS by $3.3\times$ ($16.8$ vs.\ $55.7$\,MB).
+Production serving telemetry confirms $p_{50}{=}0.122$\,ms, $p_{95}{=}0.146$\,ms, $p_{99}{=}0.164$\,ms latency at $4.58$\,MB RSS, exact prediction recovery after simulated crash/backup reload (SHA-256 verified), and $0$ RAM / $0$ disk residues after \texttt{/forget}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig4_autonomous_continual_10_to_200.pdf}
+  \caption{Context-free continual scaling without Task IDs or replay: (a)~4-task and 10-task autonomy (\texttt{CP-F1}$=1.0$); (b)~100-task and 200-task scaling exposing \textsf{Auto-K16} saturation ($33.57\%$) and \textsf{Auto-Supermask-16}'s breakthrough to $96.36\%$ (100 tasks) and $98.11\%$ (200 tasks); (c)~accuracy vs.\ memory Pareto ($24\times$ smaller than \textsf{Sparse-K100}).}
+  \label{fig:continual}
+\end{figure}
+
+% =============================================================================
+% 8. Contradictory Interference & Few-Shot Positive Transfer
+% =============================================================================
+\section{Partial Contradictory Interference and Positive Transfer}
+\label{sec:res_interf}
+
+Continual isolation alone is trivial if a system cannot handle conflicting updates on shared inputs or transfer knowledge to related tasks.
+\texttt{Test~4} (partial contradictory interference, 5 seeds) and \texttt{Test~5} (few-shot positive transfer, 10 seeds, paired bootstrap) test both opposing requirements directly (Table~\ref{tab:interf}, Figure~\ref{fig:interf}).
+
+\begin{table}[t]
+\centering
+\caption{\texttt{Test~4} (Partial Contradictory Interference, 5 seeds) and \texttt{Test~5} (Few-Shot Positive Transfer on 96 Task-B examples, 10 seeds, label agreement $A/B{=}25\%$).}
+\label{tab:interf}
+\footnotesize\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}l rrrr r@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{Panel A --- Test 4: Partial Contradictory Interference (5 Seeds)}} \\
+\midrule
+Variant & Shared (\%) & Conflict (\%) & Joint (\%) & Worst Dip (pp) & Veto Splits \\
+\midrule
+\rowcolor{rowtint}
+\textbf{\textsf{Hybrid-Auto + Shunting Veto}} & 97.33 & \textbf{100.00} & \textbf{98.67} & \textbf{0.17} & 1.0 \\
+\textsf{Hybrid (No Meta / No Shunt)}          & 99.33 &  90.50 & 94.92 & 19.83 & 0.0 \\
+\textsf{Hybrid (No Shunting)}                 & 98.00 &   1.17 & 49.58 &  1.67 & 0.0 \\
+\textsf{ResNet Backprop}                      & 96.83 &  78.50 & 87.67 &  4.50 & 0.0 \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel B --- Test 5: Few-Shot Positive Transfer ($N{=}10$ Seeds, Paired Bootstrap)}} \\
+\midrule
+System & Pretrained $B$ (\%) & Scratch $B$ (\%) & $\Delta$ (pp) & $\text{LCB}_{95}$ (pp) & Win Rate / Ret.\ $A$ \\
+\midrule
+\textsf{v5.1 Hybrid-Auto} & 56.33 $\pm$ 5.03 & 39.08 $\pm$ 4.55 & $+17.25$ & $+13.71$ & 10/10 / 100\% \\
+\rowcolor{rowtint}
+\textbf{\textsf{v5.2 Supermask-16}} & \textbf{59.54 $\pm$ 7.00} & 39.21 $\pm$ 2.65 & \textbf{$+20.33$} & \textbf{$+16.71$} & \textbf{10/10 / 100\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Removing shunting inhibition (\textsf{Hybrid No Shunting}) causes total failure on the contradictory subset ($1.17\%$, joint $49.58\%$); removing both meta-protection and shunting triggers a $19.83$\,pp transient collapse on shared knowledge.
+With shunting veto active, shared knowledge drops by only $0.17$\,pp while the contradictory rule reaches $100.0\%$ ($98.92\%$ joint in \texttt{v5.2} regression).
+Simultaneously, on \texttt{Test~5} (where Task $A$ and Task $B$ share hidden compositional features with only $25\%$ raw label agreement), \textsf{v5.2 Supermask-16} transfers $+20.33$\,pp ($\text{CI}_{95}\,[+16.17, +25.50]$\,pp, $\text{LCB}_{95}{=}{+}16.71$\,pp, 10/10 seeds won) with $100.0\%$ Task-$A$ retention.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig5_interference_and_positive_transfer.pdf}
+  \caption{(a)~\texttt{Test~4} ablation proving shunting veto is causally required to resolve partial contradictory interference ($98.67\%$ joint, $0.17$\,pp dip vs.\ $49.58\%$ without veto); (b)~\texttt{Test~5} positive few-shot transfer ($+17.25$\,pp in \texttt{v5.1}, $+20.33$\,pp in \texttt{v5.2}, 10/10 seeds won, $100\%$ Task-$A$ retention).}
+  \label{fig:interf}
+\end{figure}
+
+% =============================================================================
+% 9. VOI Adaptive Routing, Physical E-Stitch & Epigenetic Sleep Macros
+% =============================================================================
+\section{VOI Adaptive Compute Routing, Physical E-Stitch, and Epigenetic Macros}
+\label{sec:res_voi}
+
+Table~\ref{tab:voi} and Figure~\ref{fig:voi} evaluate physical \textsf{E-Stitch} (10,000 inferences, 5 seeds) and the 5-arm \textsf{VOI} Router across clean, distribution-mismatch, and high-noise regimes at depths $L \in \{4, 8, 12, 16\}$.
+
+\begin{table}[t]
+\centering
+\caption{\texttt{v5.2} Physical \textsf{E-Stitch} (10k inferences) and \textsf{VOI} Adaptive Router vs.\ \textsf{Router v5.1} and \textsf{Always-$\mu$PC} (5 seeds; 0 monotone energy violations across all 100\% runs).}
+\label{tab:voi}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l c rr rrrr r@{}}
+\toprule
+& & \multicolumn{2}{c}{\textbf{E-Stitch (10k inf)}} & \multicolumn{2}{c}{\textbf{Router v5.1}} & \multicolumn{2}{c}{\textbf{VOI Router v5.2}} & \textbf{Speedup} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(l){9-9}
+Benchmark / Regime & $L$ & Acc (\%) & Speedup & Acc (\%) & Cost ($\times$) & Acc (\%) & Cost ($\times$) & vs.\ v5.1 \\
+\midrule
+Hier.\ Parity (Clean)    &  4 & 99.94 &  5.65$\times$ & 99.94 & 0.27 & \textbf{99.94} & \textbf{0.24} & 1.12$\times$ \\
+Hier.\ Parity (Clean)    & 16 & 99.94 & \textbf{12.66$\times$} & 99.94 & 0.18 & \textbf{100.00} & \textbf{0.12} & 1.50$\times$ \\
+\rowcolor{rowtint}
+Hier.\ Parity (Mismatch) & 16 & 87.25 & --- & 87.25 & 3.29 & 86.44 & \textbf{0.94} & \textbf{4.04$\times$} \\
+Hier.\ Parity (Noise)    & 16 & 80.69 & --- & 82.06 & 3.78 & 81.19 & \textbf{1.03} & \textbf{4.32$\times$} \\
+\midrule
+Deep Chain (Clean)       &  8 & 73.62 & --- & 74.25 & 4.01 & \textbf{74.81} & \textbf{0.98} & \textbf{4.87$\times$} \\
+\rowcolor{rowtint}
+Deep Chain (Clean)       & 12 & 72.63 & --- & 74.06 & 4.65 & 73.19 & \textbf{1.06} & \textbf{5.32$\times$} \\
+Deep Chain (Clean)       & 16 & 72.06 & --- & 75.31 & 5.00 & 74.31 & \textbf{1.20} & \textbf{4.38$\times$} \\
+Deep Chain (Noise)       & 16 & 56.94 & --- & 58.62 & 4.51 & 58.44 & \textbf{1.19} & \textbf{4.20$\times$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On 16-layer clean inference, physical \textsf{E-Stitch} accelerates execution by \textbf{$12.66\times$} ($39.26 \to 3.12\,\mu\text{s}$/inf) with only $-0.06$\,pp accuracy delta, while \textsf{VOI Router v5.2} reaches $100.00\%$ at $0.12\times$ full-forward cost.
+Under heavy structural uncertainty (\texttt{deep\_chain} and noise), \textsf{v5.1} confidence routing wasted $3.29\times$--$5.00\times$ full-forward compute; \textsf{VOI Router v5.2} filters aleatoric noise cleanly, slashing compute \textbf{$3.0\times$--$5.32\times$} ($0.94\times$--$1.32\times$ full pass, $10.9\times$--$15.2\times$ faster than always-$\mu$PC) with \textbf{zero monotone energy violations}.
+
+\paragraph{Epigenetic Macros and OOG Sleep Relay (Figure~\ref{fig:macros}).}
+Across 100 Avisos worlds and 100 AST depth-23 worlds (\texttt{resultados\_macros.json}, 5 seeds), methylated \textsf{v5.1/v5.0+ Epigenetic-200} reaches $72.8\%$ ($0.00\%$ selective error) on Avisos and $64.6\%$ ($0.31\%$ error) on AST depth-23 at $B{=}1000$, outperforming \textsf{EvoCausal GFlowNet} ($56.6\%$ / $54.2\%$) across every budget.
+Crucially, disabling methylation (\textsf{Unmethylated-200} negative control) collapses $B{=}90$ solve rate from $56.4\% \to 9.8\%$ ($4.6\times$ worse), proving that epigenetic silencing is causally essential to prevent macro branching explosion.
+Finally, in \texttt{v5.2}, the consolidated Out-Of-Grammar (OOG) Sleep Library resolves \textbf{$12/12$} unseen isomorphic worlds with $0$ $L^*$ calls, \textbf{$0/240$ errors}, $0.461$\,ms median lookup ($0.629$\,ms max), and \textbf{$100\%$ abstention ($0$ errors)} on out-of-scope trap worlds (\texttt{coupled\_product\_56}, \texttt{combination\_lock\_d8}) and $25\%$-poisoned inputs.
+Complementarily, the open-lexicon role-inversion verifier (\texttt{resultados\_pl05\_abierto.json}) retains $300/300$ Hito-2 regression, generalizes to $60$ unseen transitive verbs, and achieves $20/20$ one-shot thymic updates with $0$ regressions.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig6_voi_router_and_estitch.pdf}
+  \caption{Adaptive compute routing (\texttt{v5.2}): (a)~physical \textsf{E-Stitch} $5.65\times$--$12.66\times$ wall-clock speedups over 10k inferences; (b)~deep-chain compute cost reduction ($4.38\times$--$5.32\times$ faster than \texttt{v5.1} router, $11\times$--$15\times$ faster than always-$\mu$PC); (c)~bounded $0.94\times$--$1.32\times$ compute across clean, mismatch, and noise regimes at $L{=}16$ with $0$ monotone energy violations.}
+  \label{fig:voi}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig7_epigenetic_macros_and_oof.pdf}
+  \caption{(a)~Epigenetic program-search macros outperform \textsf{EvoCausal GFlowNet} and prove methylation is causally necessary ($56.4\%$ vs.\ $9.8\%$ unmethylated negative control at $B{=}90$); (b)~OOG Sleep Library relay achieves $12/12$ unseen isomorphic solves ($0/240$ errors, $0.461$\,ms median) and $100\%$ abstention on trap and $25\%$-poisoned worlds.}
+  \label{fig:macros}
+\end{figure}
+
+% =============================================================================
+% 10. Machine-Checked Formal Verification in Standalone Lean 4.36.0
+% =============================================================================
+\section{Machine-Checked Formal Verification in Standalone Lean~4.36.0}
+\label{sec:lean}
+
+Every mathematical invariant underlying \gd{} (\texttt{v5.0--v5.2}) has been independently mechanized in bare Lean~4.36.0 \citep{demoura2021lean4} with \textbf{zero Mathlib dependencies}, \textbf{zero \texttt{sorryAx}}, \textbf{zero \texttt{native\_decide}}, and \textbf{zero compiler warnings}, verified freshly by \texttt{scripts/verify\_lean.py} (Table~\ref{tab:lean}, Figure~\ref{fig:lean}).
+In addition, \textbf{17 intentionally falsified negative-control files} (\texttt{NegControl\_*.lean})---asserting false claims such as zero-forgetting without isolation, monotone energy without line search, or unmethylated budget safety---are verified to be strictly rejected (\texttt{exit} $\neq 0$) by the Lean~4.36.0 kernel, eliminating tautological proof artifacts.
+
+\begin{table}[t]
+\centering
+\caption{Freshly machine-checked Lean~4.36.0 verification ledger (\texttt{scripts/verify\_lean.py}; bare kernel, 0 Mathlib, 0 \texttt{sorryAx}, 0 \texttt{native\_decide}, 0 warnings).}
+\label{tab:lean}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l r r l@{}}
+\toprule
+Module & Proofs & Neg.\ Rejected & Verified Mathematical Scope \\
+\midrule
+\texttt{Dendron50.lean}   & 71 & 5 / 5 & $\dcaap$ non-monotonicity, ATP/MDL double-gate, shunting veto, EVPE \\
+\rowcolor{rowtint}
+\texttt{Continuo51.lean}  & 26 & ---   & Drift routing, zero-forgetting isolation, shunting conflict split \\
+\texttt{Enrutado51.lean}  & 22 & 3 / 3 & Monotone $\mu$PC Lyapunov descent, E-Stitch shortcuts, OOG safety \\
+\rowcolor{rowtint}
+\texttt{Macros51.lean}    & 23 & 3 / 3 & Epigenetic methylation silencing, anti-explosion, double-gate bounds \\
+\texttt{Supermask52.lean} & 30 & 2 / 2 & Frozen-base Supermask-16 isolation, $O(1)$ slot bytes, 0-residue \texttt{/forget} \\
+\rowcolor{rowtint}
+\texttt{VoiRouter52.lean} & 20 & 2 / 2 & Epistemic/aleatoric VOI gating, quota cap, warm-start $\mu$PC descent \\
+\texttt{OpenPL05\_52.lean}& 21 & 2 / 2 & Open-lexicon role-inversion soundness, negation/exception, thymic 1-shot \\
+\midrule
+\textbf{Total} & \textbf{213} & \textbf{17 / 17} & \textbf{100\% Kernel Verified (0 Mathlib, 0 \texttt{sorryAx}, 0 warnings)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig8_lean4_verification_ledger.pdf}
+  \caption{Standalone Lean~4.36.0 formal verification ledger parsed directly from fresh kernel logs in \texttt{lean/}: 213 verified theorems and lemmas across 7 modules with 17/17 falsified negative controls rejected.}
+  \label{fig:lean}
+\end{figure}
+
+% =============================================================================
+% 11. Candid Limitations & Roadmap to Paper II
+% =============================================================================
+\section{Candid Limitations and Open Frontiers}
+\label{sec:limitations}
+
+Scientific integrity requires stating explicitly what this monograph does \emph{not} prove:
+\begin{enumerate}[leftmargin=1.4em,itemsep=2pt]
+  \item \textbf{Domain Scope (Structured Vectorial Tasks vs.\ Natural Images \& Autoregressive LLMs):} The 200-task $98.11\%$ continual-learning milestone is demonstrated on high-dimensional structured/compositional vectorial benchmarks ($d \le 4096$), not yet on raw ImageNet-scale photography or open-domain conversational language generation. Extending active dendritic compartments into a Dual-Phase Autoregressive Language Model (Phase~1 $O(1)$ Gated-DeltaNet DendronM2 pre-training + Phase~2 0-BP continual learning over Spanish Wikipedia and specialized domains) is the dedicated subject of our companion Paper~II (\emph{Glypton Dual-Dendron / Dendron-LM}).
+  \item \textbf{Fixed-Capacity Saturation:} Without supermask or sparse slot expansion, fixed mutable compartments (\textsf{Auto-K16}) genuinely saturate on 100 distinct tasks ($33.57\%$). Zero-forgetting capacity scaling requires allocating lightweight per-task slots ($1.46$\,KB/task in \textsf{Auto-Supermask-16}), which grows linearly in total task count $T$ ($O(T)$ bytes, though with a $24\times$ smaller constant than weight cloning).
+  \item \textbf{Hard-Regime Inference Overhead:} While physical \textsf{E-Stitch} accelerates clean inference $12.66\times$ and \textsf{VOI} cuts \texttt{v5.1} routing overhead up to $5.32\times$, heavily corrupted \texttt{deep\_chain} stress inputs still incur $1.04\times$--$1.32\times$ full-forward compute due to legitimate epistemic $\mu$PC escalation.
+  \item \textbf{Formal-to-Empirical Boundary:} The 213 Lean~4 theorems certify exact algebraic, Lyapunov, isolation, and complexity invariants of the discrete mathematical specification; they do not substitute for empirical out-of-distribution generalization testing.
+\end{enumerate}
+
+% =============================================================================
+% 12. Conclusion & Reproducibility
+% =============================================================================
+\section{Conclusion and Reproducibility}
+\label{sec:conclusion}
+
+We introduced \gd{} (\texttt{v5.0--v5.2}), demonstrating that restoring active dendritic computation---non-monotonic $\dcaap$ basal branches, ATP/MDL metabolic pruning, apical burst credit without $W^\top$, shunting-inhibition veto, frozen-base \textsf{Auto-Supermask-16}, and epistemic \textsf{VOI} routing---resolves the classical stability--plasticity dilemma on deep networks up to 16 layers and 200 distinct context-free, replay-free sequential tasks ($98.11\%$ accuracy, $100\%$ retention, $748$\,KB footprint, $+20.33$\,pp positive transfer), verified end-to-end by six zero-dependency Rust engines and 213 standalone Lean~4.36.0 proofs.
+
+\paragraph{Reproducibility.}
+All six Rust crates, ten raw JSON benchmark logs, seven Lean~4.36.0 proof modules, 17 negative controls, deterministic figure generator (\texttt{paper/generate\_figures.py}), bilingual PDFs, and SHA-256 checksums (\texttt{SHA256SUMS.txt}) are publicly archived at \url{https://github.com/luisagreda-aidev/glypton-dendron} and in the companion Zenodo release bundle. Executing \texttt{python scripts/verify\_all.py} re-verifies Lean~4 logs, JSON schema integrity, all 8 figures, and Rust crate test suites.
+
+\FloatBarrier
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,12 @@
+[package]
+name = "voi_router_rs"
+version = "0.2.0"
+edition = "2021"
+description = "Glypton 5.2 Pista 2: VoI Epistemic/Aleatoric Router with E-Stitch Warm-Start, Monotone Early-Stop muPC, and Hard CPU Quota Controller (0 external deps)"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,20 @@
+[package]
+name = "dendron_core_rs"
+version = "0.1.0"
+edition = "2021"
+description = "Glypton 5.0 Sub-system 1: Pure Mathematical Formal Dendron + Wall 1 anti-noise filters + fair baselines (0 external deps)"
+
+[lib]
+name = "dendron_core_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dendron_core_rs"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

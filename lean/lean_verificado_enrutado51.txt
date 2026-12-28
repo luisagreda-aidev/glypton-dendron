@@ -1,0 +1,36 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: Enrutado51.lean
+ExitCode: 0
+DeclaredTheorems: 22
+PrintedAxiomAudits: 22
+NegativeControlsRejected: 3/3
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'Enrutado51.backtrackFrom_never_increases_energy' depends on axioms: [propext]
+'Enrutado51.monotone_backtracking_never_increases_energy' depends on axioms: [propext]
+'Enrutado51.monotone_backtracking_strict_first_hit' depends on axioms: [propext]
+'Enrutado51.backtrackFrom_strict_at_first_witness' depends on axioms: [propext, Quot.sound]
+'Enrutado51.monotone_backtracking_strict_if_first_witness' depends on axioms: [propext, Quot.sound]
+'Enrutado51.monotone_relaxation_iterated_never_increases_energy' depends on axioms: [propext]
+'Enrutado51.local_layer_monotone_implies_global_energy_monotone' depends on axioms: [propext, Quot.sound]
+'Enrutado51.adaptive_omega_halving_monotone' depends on axioms: [propext, Quot.sound]
+'Enrutado51.escalatedCount_le_length' depends on axioms: [propext, Quot.sound]
+'Enrutado51.adaptive_router_total_cost_eq' depends on axioms: [propext, Quot.sound]
+'Enrutado51.adaptive_router_cost_bound' depends on axioms: [propext, Quot.sound]
+'Enrutado51.adaptive_router_glypton51_below_2_5x' depends on axioms: [propext, Quot.sound]
+'Enrutado51.adaptive_router_unit_scale_below_2_5x' depends on axioms: [propext, Quot.sound]
+'Enrutado51.adaptive_router_strictly_cheaper_than_always_reflective' depends on axioms: [propext, Quot.sound]
+'Enrutado51.estitch_hop_compression_strict_speedup' depends on axioms: [propext]
+'Enrutado51.renaming_iso_preserves_runState' does not depend on any axioms
+'Enrutado51.sleep_consolidated_rule_exact_on_renamed_world' does not depend on any axioms
+'Enrutado51.oog_handoff_preserves_zero_error' does not depend on any axioms
+'Enrutado51.oog_handoff_bypasses_lsharp_when_sleep_resolves' does not depend on any axioms
+'Enrutado51.oog_extreme_trap_full_abstention' does not depend on any axioms
+'Enrutado51.consensus_guard_preserves_zero_error' depends on axioms: [propext]
+'Enrutado51.oog_end_to_end_renamed_sleep_zero_error' does not depend on any axioms
+
+--- NEGATIVE CONTROLS ---
+[REJECTED exit=1] NegControl_Enrutado51_1.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Enrutado51_1.lean:8:2: error: omega could not prove the goal:
+[REJECTED exit=1] NegControl_Enrutado51_2.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Enrutado51_2.lean:7:2: error: Tactic `decide` proved that the proposition
+[REJECTED exit=1] NegControl_Enrutado51_3.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Enrutado51_3.lean:7:2: error: omega could not prove the goal:

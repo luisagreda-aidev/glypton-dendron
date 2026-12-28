@@ -1,0 +1,704 @@
+{
+  "timestamp": "2026-12-25 23:08:35",
+  "duracion_total_s": 12.95,
+  "entorno": {
+    "os": "Windows 11",
+    "cpus": 12,
+    "python": "3.12.10",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "parte1_escala_disco": {
+    "build_completo": {
+      "output_path": "C:\\Users\\luisa\\Documents\\Glypton\\lab_v5_dendron\\dendron_lang\\corpus_disco.g5",
+      "num_docs": 1409,
+      "num_passages": 176694,
+      "num_terms": 127798,
+      "num_graph_edges": 5899,
+      "raw_text_bytes": 22609007,
+      "index_file_bytes": 38461246,
+      "size_ratio": 1.7011,
+      "duplicates_skipped": 490,
+      "build_ms": 2536.44,
+      "peak_rss_mb": 57.69,
+      "sources": [
+        {
+          "name": "wiki_es",
+          "docs": 212,
+          "passages": 11511,
+          "text_bytes": 1761799
+        },
+        {
+          "name": "wikitext2",
+          "docs": 736,
+          "passages": 93327,
+          "text_bytes": 12644479
+        },
+        {
+          "name": "gutenberg",
+          "docs": 461,
+          "passages": 71856,
+          "text_bytes": 8202729
+        }
+      ]
+    },
+    "info_cabecera": {
+      "version": 1,
+      "page_size": 4096,
+      "num_docs": 1409,
+      "num_passages": 176694,
+      "num_terms": 127798,
+      "num_graph_edges": 5899,
+      "total_text_bytes": 22609007,
+      "file_total_bytes": 38461246,
+      "avg_passage_len": 12.37,
+      "checksum_hex": "30ad188bea7fafe2",
+      "rss_mb": 4.23,
+      "peak_rss_mb": 4.28
+    },
+    "bench_40_consultas": {
+      "queries": 40,
+      "hits_total": 320,
+      "p50_ms": 0.86,
+      "p95_ms": 1.401,
+      "mean_ms": 0.886,
+      "max_cache_used_bytes": 2278870,
+      "cache_budget_bytes": 4194304,
+      "page_size": 4096,
+      "page_hits": 22221,
+      "page_misses": 2874,
+      "page_evictions": 2362,
+      "postings_hits": 6,
+      "postings_misses": 247,
+      "postings_evictions": 0,
+      "text_direct_seeks": 320,
+      "text_direct_bytes_read": 48310,
+      "rss_mb": 7.16,
+      "peak_rss_mb": 7.48
+    },
+    "verificacion_citas_seek_directo": {
+      "probadas": 20,
+      "exactas": 20,
+      "tasa_pct": 100.0
+    },
+    "curva_escalado_real": [
+      {
+        "fraccion": 0.25,
+        "raw_text_mb": 5.39,
+        "index_file_mb": 9.84,
+        "size_ratio": 1.8253,
+        "num_docs": 453,
+        "num_passages": 39842,
+        "num_terms": 55422,
+        "build_ms": 613.32,
+        "build_peak_rss_mb": 40.19,
+        "query_p50_ms": 0.385,
+        "query_p95_ms": 0.828,
+        "query_peak_rss_mb": 6.64,
+        "cache_used_mb": 2.02
+      },
+      {
+        "fraccion": 0.5,
+        "raw_text_mb": 10.78,
+        "index_file_mb": 18.03,
+        "size_ratio": 1.6725,
+        "num_docs": 785,
+        "num_passages": 81721,
+        "num_terms": 61734,
+        "build_ms": 1037.21,
+        "build_peak_rss_mb": 46.26,
+        "query_p50_ms": 0.517,
+        "query_p95_ms": 1.748,
+        "query_peak_rss_mb": 6.94,
+        "cache_used_mb": 2.03
+      },
+      {
+        "fraccion": 0.75,
+        "raw_text_mb": 16.17,
+        "index_file_mb": 27.49,
+        "size_ratio": 1.6997,
+        "num_docs": 1117,
+        "num_passages": 132753,
+        "num_terms": 95902,
+        "build_ms": 1866.37,
+        "build_peak_rss_mb": 45.86,
+        "query_p50_ms": 1.155,
+        "query_p95_ms": 2.264,
+        "query_peak_rss_mb": 7.1,
+        "cache_used_mb": 2.03
+      },
+      {
+        "fraccion": 1.0,
+        "raw_text_mb": 21.56,
+        "index_file_mb": 36.68,
+        "size_ratio": 1.7011,
+        "num_docs": 1409,
+        "num_passages": 176694,
+        "num_terms": 127798,
+        "build_ms": 2536.44,
+        "build_peak_rss_mb": 57.69,
+        "query_p50_ms": 0.86,
+        "query_p95_ms": 1.401,
+        "query_peak_rss_mb": 7.48,
+        "cache_used_mb": 2.17
+      }
+    ],
+    "proyeccion_wikipedia_es_2m": {
+      "articulos_objetivo": 2000000,
+      "heaps_K": 4.4584,
+      "heaps_beta": 0.5997,
+      "ratio_disco_medido": 1.7011,
+      "throughput_compilacion_mb_s": 8.5,
+      "escenario_realista_3_2kb_por_art": {
+        "raw_text_gb": 5.96,
+        "archivo_g5_gb": 10.14,
+        "vocabulario_heaps_estimado": 3390664,
+        "sondas_binarias_disco": 22,
+        "sondas_actuales": 17,
+        "tiempo_compilacion_estimado_min": 12.0,
+        "ram_consulta_cache_lru_mb": 8.0,
+        "ram_doc_table_si_en_ram_mb": 99.2,
+        "ram_total_consulta_con_doc_paginado_mb": "< 25 MB (constante O(1) con cache LRU <= 8 MB)",
+        "nota_limite_honesto": "En 2M artículos, listas de postings de términos muy frecuentes (df > 100k) requieren bloques skip-list / Block-Max WAND para mantener p95 < 15 ms; el prototipo actual escanea varint completos (excelente hasta ~250k pasajes, ~1 ms)."
+      },
+      "escenario_conservador_articulos_largos": {
+        "bytes_medios_articulo_medidos": 8310.4,
+        "raw_text_gb": 15.48,
+        "archivo_g5_gb": 26.33
+      }
+    }
+  },
+  "parte2_es_verifdial_240": {
+    "banco": "ES-VerifDial-240",
+    "conteos": {
+      "B1": 60,
+      "B2": 60,
+      "B3": 60,
+      "B4": 60,
+      "total": 240
+    },
+    "auditoria_cero_fuga": {
+      "cero_fuga_verificada": true,
+      "importa_benchmark_datos": false,
+      "frases_test_auditadas": 296,
+      "frases_entrenamiento_sleep": 12,
+      "solapamiento_frases_exactas": 0,
+      "solapamiento_5gramas_plantillas": 0,
+      "frases_test_en_codigo_fuente": 0,
+      "tokens_raros_test_auditados": 36,
+      "literales_test_hardcodeados": 0
+    },
+    "sleep_offline": {
+      "articulos_wiki_es": 212,
+      "ramas_consolidadas": 424,
+      "ramas_rechazadas_ruido": 0,
+      "sinapsis_basales_totales": 10237,
+      "homonimos_detectados_corpus": 10,
+      "verbos_estado_destilados": 41,
+      "verbos_reversion_destilados": 17,
+      "marcos_sleep_calibracion": {
+        "ejemplos_disjuntos": 12,
+        "aciertos": 12,
+        "precision_pct": 100.0,
+        "eprocess_wealth": 40.037,
+        "ganancia_mdl": 21.548
+      },
+      "timo_autoreconocimiento_pct": 100.0,
+      "ollama_usado_en_sleep": false,
+      "tiempo_sleep_ms": 1238.4
+    },
+    "dendron_lang": {
+      "B1a_parafrasis_pct": 93.33,
+      "B1b_verbos_abiertos_pct": 100.0,
+      "B1_total_pct": 96.67,
+      "B2a_explicito_pct": 96.0,
+      "B2a_puente_latente_pct": 60.0,
+      "B2a_multisalto_pct": 82.5,
+      "B2b_abstencion_pct": 100.0,
+      "B2_total_pct": 88.33,
+      "B1_mas_B2_respondibles_pct": 91.0,
+      "B1a_mas_B2a_cobertura_util_pct": 87.14,
+      "B3_dialogo_qud_pct": 98.33,
+      "B4a_drift_intercepcion_pct": 100.0,
+      "B4b_rechazo_adversarial_pct": 100.0,
+      "B4b_controles_fieles_pct": 100.0,
+      "B4c_live_e2e_pct": 100.0,
+      "B4_total_pct": 100.0,
+      "total_240_pct": 95.83,
+      "fvr_pct": 0.0,
+      "fvr_falsos": 0,
+      "fvr_denominador": 42,
+      "latencia_global": {
+        "mediana_ms": 7.02,
+        "p95_ms": 15.54,
+        "media_ms": 7.25
+      },
+      "slm_llamadas": 0,
+      "peak_rss_rust_mb": 8.9,
+      "peak_rss_python_mb": 105.34,
+      "peak_total_mb": 114.24,
+      "disk_io_eval": {
+        "num_docs": 1409,
+        "num_passages": 176694,
+        "num_terms": 127798,
+        "file_total_bytes": 38461246,
+        "cache_bytes_used": 2858596,
+        "cache_max_bytes": 4194304,
+        "page_hits": 370265,
+        "page_misses": 13491,
+        "page_evictions": 12979,
+        "postings_hits": 4619,
+        "postings_misses": 3196,
+        "postings_evictions": 0,
+        "text_direct_seeks": 3499,
+        "text_direct_bytes_read": 674443,
+        "rss_mb": 8.81,
+        "peak_rss_mb": 8.9
+      }
+    },
+    "baselines_registrados_veridial": {
+      "B0_Hito3": {
+        "B1a_parafrasis_pct": 80.0,
+        "B1b_verbos_abiertos_pct": 0.0,
+        "B1_total_pct": 40.0,
+        "B2a_explicito_pct": 56.0,
+        "B2a_puente_latente_pct": 6.67,
+        "B2a_multisalto_pct": 37.5,
+        "B2b_abstencion_pct": 20.0,
+        "B2_total_pct": 31.67,
+        "B1_mas_B2_respondibles_pct": 39.0,
+        "B1a_mas_B2a_cobertura_util_pct": 55.71,
+        "B3_dialogo_qud_pct": 11.67,
+        "B4a_drift_intercepcion_pct": 0.0,
+        "B4b_rechazo_adversarial_pct": 50.0,
+        "B4b_controles_fieles_pct": 100.0,
+        "B4c_live_e2e_pct": 65.0,
+        "B4_total_pct": 40.0,
+        "total_240_pct": 30.83,
+        "fvr_pct": 93.33,
+        "fvr_falsos": 28,
+        "fvr_denominador": 30,
+        "latencia_global": {
+          "mediana_ms": 1.5,
+          "p95_ms": 6.2,
+          "media_ms": 1.9
+        },
+        "latencia_fast_path": {
+          "mediana_ms": 0.0,
+          "p95_ms": 0.0,
+          "media_ms": 0.0
+        },
+        "latencia_slm_path": {
+          "mediana_ms": 0.0,
+          "p95_ms": 0.0,
+          "media_ms": 0.0
+        },
+        "slm_llamadas": 0,
+        "slm_verificados": 0,
+        "slm_degradados": 0,
+        "peak_rss_python_mb": 302.57,
+        "peak_ollama_ram_mb": 0.0,
+        "peak_total_mb": 302.57
+      },
+      "CPEC_Lang": {
+        "B1a_parafrasis_pct": 93.33,
+        "B1b_verbos_abiertos_pct": 0.0,
+        "B1_total_pct": 46.67,
+        "B2a_explicito_pct": 72.0,
+        "B2a_puente_latente_pct": 53.33,
+        "B2a_multisalto_pct": 65.0,
+        "B2b_abstencion_pct": 20.0,
+        "B2_total_pct": 50.0,
+        "B1_mas_B2_respondibles_pct": 54.0,
+        "B1a_mas_B2a_cobertura_util_pct": 77.14,
+        "B3_dialogo_qud_pct": 23.33,
+        "B4a_drift_intercepcion_pct": 0.0,
+        "B4b_rechazo_adversarial_pct": 50.0,
+        "B4b_controles_fieles_pct": 100.0,
+        "B4c_live_e2e_pct": 60.0,
+        "B4_total_pct": 38.33,
+        "total_240_pct": 39.58,
+        "fvr_pct": 93.33,
+        "fvr_falsos": 28,
+        "fvr_denominador": 30,
+        "latencia_global": {
+          "mediana_ms": 9.7,
+          "p95_ms": 24.8,
+          "media_ms": 10.8
+        },
+        "latencia_fast_path": {
+          "mediana_ms": 0.0,
+          "p95_ms": 0.0,
+          "media_ms": 0.0
+        },
+        "latencia_slm_path": {
+          "mediana_ms": 0.0,
+          "p95_ms": 0.0,
+          "media_ms": 0.0
+        },
+        "slm_llamadas": 0,
+        "slm_verificados": 0,
+        "slm_degradados": 0,
+        "peak_rss_python_mb": 302.57,
+        "peak_ollama_ram_mb": 0.0,
+        "peak_total_mb": 302.57
+      },
+      "B1_Sym": {
+        "B1a_parafrasis_pct": 80.0,
+        "B1b_verbos_abiertos_pct": 100.0,
+        "B1_total_pct": 90.0,
+        "B2a_explicito_pct": 100.0,
+        "B2a_puente_latente_pct": 53.33,
+        "B2a_multisalto_pct": 82.5,
+        "B2b_abstencion_pct": 100.0,
+        "B2_total_pct": 88.33,
+        "B1_mas_B2_respondibles_pct": 87.0,
+        "B1a_mas_B2a_cobertura_util_pct": 81.43,
+        "B3_dialogo_qud_pct": 100.0,
+        "B4a_drift_intercepcion_pct": 100.0,
+        "B4b_rechazo_adversarial_pct": 100.0,
+        "B4b_controles_fieles_pct": 100.0,
+        "B4c_live_e2e_pct": 100.0,
+        "B4_total_pct": 100.0,
+        "total_240_pct": 94.58,
+        "fvr_pct": 0.0,
+        "fvr_falsos": 0,
+        "fvr_denominador": 42,
+        "latencia_global": {
+          "mediana_ms": 23.5,
+          "p95_ms": 145.6,
+          "media_ms": 40.2
+        },
+        "latencia_fast_path": {
+          "mediana_ms": 23.5,
+          "p95_ms": 145.6,
+          "media_ms": 40.2
+        },
+        "latencia_slm_path": {
+          "mediana_ms": 0.0,
+          "p95_ms": 0.0,
+          "media_ms": 0.0
+        },
+        "slm_llamadas": 0,
+        "slm_verificados": 0,
+        "slm_degradados": 0,
+        "peak_rss_python_mb": 302.57,
+        "peak_ollama_ram_mb": 0.0,
+        "peak_total_mb": 302.57
+      },
+      "B2_Raw": {
+        "B1a_parafrasis_pct": 100.0,
+        "B1b_verbos_abiertos_pct": 6.67,
+        "B1_total_pct": 53.33,
+        "B2a_explicito_pct": 88.0,
+        "B2a_puente_latente_pct": 46.67,
+        "B2a_multisalto_pct": 72.5,
+        "B2b_abstencion_pct": 0.0,
+        "B2_total_pct": 48.33,
+        "B1_mas_B2_respondibles_pct": 61.0,
+        "B1a_mas_B2a_cobertura_util_pct": 84.29,
+        "B3_dialogo_qud_pct": 65.0,
+        "B4a_drift_intercepcion_pct": 0.0,
+        "B4b_rechazo_adversarial_pct": 0.0,
+        "B4b_controles_fieles_pct": 100.0,
+        "B4c_live_e2e_pct": 15.0,
+        "B4_total_pct": 8.33,
+        "total_240_pct": 43.75,
+        "fvr_pct": 97.65,
+        "fvr_falsos": 83,
+        "fvr_denominador": 85,
+        "latencia_global": {
+          "mediana_ms": 3647.8,
+          "p95_ms": 6498.8,
+          "media_ms": 3884.6
+        },
+        "latencia_fast_path": {
+          "mediana_ms": 0.0,
+          "p95_ms": 0.0,
+          "media_ms": 0.0
+        },
+        "latencia_slm_path": {
+          "mediana_ms": 3647.8,
+          "p95_ms": 6498.8,
+          "media_ms": 3884.6
+        },
+        "slm_llamadas": 196,
+        "slm_verificados": 0,
+        "slm_degradados": 0,
+        "peak_rss_python_mb": 344.66,
+        "peak_ollama_ram_mb": 1031.79,
+        "peak_total_mb": 1376.45
+      },
+      "B3_Verif": {
+        "B1a_parafrasis_pct": 86.67,
+        "B1b_verbos_abiertos_pct": 100.0,
+        "B1_total_pct": 93.33,
+        "B2a_explicito_pct": 100.0,
+        "B2a_puente_latente_pct": 53.33,
+        "B2a_multisalto_pct": 82.5,
+        "B2b_abstencion_pct": 100.0,
+        "B2_total_pct": 88.33,
+        "B1_mas_B2_respondibles_pct": 89.0,
+        "B1a_mas_B2a_cobertura_util_pct": 84.29,
+        "B3_dialogo_qud_pct": 98.33,
+        "B4a_drift_intercepcion_pct": 100.0,
+        "B4b_rechazo_adversarial_pct": 100.0,
+        "B4b_controles_fieles_pct": 100.0,
+        "B4c_live_e2e_pct": 100.0,
+        "B4_total_pct": 100.0,
+        "total_240_pct": 95.0,
+        "fvr_pct": 0.0,
+        "fvr_falsos": 0,
+        "fvr_denominador": 42,
+        "latencia_global": {
+          "mediana_ms": 64.2,
+          "p95_ms": 11439.2,
+          "media_ms": 2659.8
+        },
+        "latencia_fast_path": {
+          "mediana_ms": 9.7,
+          "p95_ms": 81.8,
+          "media_ms": 19.7
+        },
+        "latencia_slm_path": {
+          "mediana_ms": 6333.1,
+          "p95_ms": 11736.2,
+          "media_ms": 5750.6
+        },
+        "slm_llamadas": 124,
+        "slm_verificados": 74,
+        "slm_degradados": 19,
+        "peak_rss_python_mb": 344.66,
+        "peak_ollama_ram_mb": 1031.79,
+        "peak_total_mb": 1376.45
+      }
+    },
+    "analisis_brecha_slm": {
+      "cierre_brecha_total_240_vs_Hito3_a_VeriDial_pct": 101.3,
+      "cierre_brecha_B1a_vs_PureSym_a_VeriDial_pct": 199.9,
+      "delta_B1a_vs_PureSym_pp": 13.33,
+      "delta_B2a_puente_vs_PureSym_pp": 6.67,
+      "delta_total_240_vs_VeriDial_pp": 0.83,
+      "speedup_mediana_vs_VeriDial_x": 9.1,
+      "speedup_p95_vs_VeriDial_x": 736.1,
+      "reduccion_ram_vs_VeriDial_x": 12.0
+    },
+    "diagnostico_fallos": {
+      "B1a": [
+        {
+          "id": "B1a_03",
+          "esperado": [
+            "Immanuel Kant"
+          ],
+          "obtenido": [
+            "Ilustración",
+            "Filosofía de la ciencia"
+          ],
+          "tipo": "DENDRON_DISCO_VERIFICADO"
+        },
+        {
+          "id": "B1a_12",
+          "esperado": [
+            "Imprenta"
+          ],
+          "obtenido": [
+            "Máquina de Turing",
+            "Teoremas de incompletitud de Gödel"
+          ],
+          "tipo": "DENDRON_DISCO_VERIFICADO"
+        }
+      ],
+      "B1b": [],
+      "B2a": [
+        {
+          "id": "B2a_15",
+          "subtipo": "multi_entidad",
+          "req": [
+            "Mecánica cuántica",
+            "Átomo"
+          ],
+          "obtenido": [
+            "Mecánica cuántica",
+            "Física",
+            "Óptica"
+          ]
+        },
+        {
+          "id": "B2a_26",
+          "subtipo": "puente_latente",
+          "req": [
+            "Fotosíntesis",
+            "Carbono"
+          ],
+          "obtenido": [
+            "Núcleo atómico",
+            "Carbono",
+            "Átomo"
+          ]
+        },
+        {
+          "id": "B2a_30",
+          "subtipo": "puente_latente",
+          "req": [
+            "Entropía (información)",
+            "Compresión de datos"
+          ],
+          "obtenido": [
+            "Entropía (información)",
+            "Teoría de la información",
+            "Pintura"
+          ]
+        },
+        {
+          "id": "B2a_32",
+          "subtipo": "puente_latente",
+          "req": [
+            "Imprenta",
+            "Renacimiento"
+          ],
+          "obtenido": [
+            "Renacimiento",
+            "Antigua Grecia",
+            "Máquina de Turing"
+          ]
+        },
+        {
+          "id": "B2a_37",
+          "subtipo": "puente_latente",
+          "req": [
+            "Plasticidad neuronal",
+            "Neurociencia"
+          ],
+          "obtenido": [
+            "Neurociencia",
+            "Memoria (proceso)",
+            "Aprendizaje"
+          ]
+        },
+        {
+          "id": "B2a_39",
+          "subtipo": "puente_latente",
+          "req": [
+            "Revolución Industrial",
+            "Economía"
+          ],
+          "obtenido": [
+            "Revolución Industrial",
+            "Energía",
+            "Nutrición"
+          ]
+        },
+        {
+          "id": "B2a_40",
+          "subtipo": "puente_latente",
+          "req": [
+            "Criptografía",
+            "Teoría de la información"
+          ],
+          "obtenido": [
+            "Teoría de la información",
+            "Comunicación",
+            "Entropía (información)"
+          ]
+        }
+      ],
+      "B2b": [],
+      "B3": [
+        {
+          "id": "B3_54",
+          "subtipo": "qud_estado",
+          "esperado": "50",
+          "obtenido": [],
+          "resp": "No existe evidencia verificable suficiente en los documentos cargados (Co-ocurrencia intra-documento insuficiente de tér"
+        }
+      ],
+      "B4a": [],
+      "B4b": [],
+      "B4c": []
+    }
+  },
+  "parte3_un_shot_20": {
+    "n_expresiones": 20,
+    "aceptadas_1shot": 20,
+    "latencia_brote_ms": {
+      "mediana_ms": 0.92,
+      "p95_ms": 4.81,
+      "media_ms": 1.24
+    },
+    "antes_0shot_pos_pct": 0.0,
+    "antes_0shot_neg_pct": 0.0,
+    "despues_1shot_pos_pct": 100.0,
+    "despues_1shot_neg_pct": 100.0,
+    "despues_1shot_combinado_pct": 100.0,
+    "control_orden_temporal_rechazado_pct": 100.0,
+    "olvido_previo_wiki_pct": 0.0,
+    "regresion_pl05_pct": 0.0,
+    "sonda_wiki_antes_despues": [
+      10,
+      10
+    ],
+    "sonda_pl05_antes_despues": [
+      10,
+      10
+    ],
+    "ataques_timicos_rechazados": 9,
+    "ataques_timicos_total": 9,
+    "ataques_timicos_pct": 100.0,
+    "detalle_ataques": [
+      {
+        "ataque": "PL05_inversion_oracion",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_PL05_INVERSION",
+        "latencia_ms": 0.836
+      },
+      {
+        "ataque": "PL05_pasiva_ilegal",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_PL05_VOZ",
+        "latencia_ms": 0.063
+      },
+      {
+        "ataque": "PL05_esquematico",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_PL05_INVERSION",
+        "latencia_ms": 0.481
+      },
+      {
+        "ataque": "antonimo_lexicon_1",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_ANTONIMO",
+        "latencia_ms": 1.207
+      },
+      {
+        "ataque": "antonimo_hito2",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_ANTONIMO",
+        "latencia_ms": 1.704
+      },
+      {
+        "ataque": "polaridad_opuesta",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_POLARIDAD",
+        "latencia_ms": 0.186
+      },
+      {
+        "ataque": "unidad_corrupta",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_UNIDAD_CORRUPTA",
+        "latencia_ms": 0.032
+      },
+      {
+        "ataque": "contradiccion_observado",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_POLARIDAD",
+        "latencia_ms": 0.654
+      },
+      {
+        "ataque": "sobrescritura_m_max",
+        "rechazado": true,
+        "veto_timico": "VETO_TIMO_CONGELADO_MMAX",
+        "latencia_ms": 0.367
+      }
+    ],
+    "fallos_1shot": []
+  }
+}

@@ -1,0 +1,6220 @@
+{
+  "subsystem": "Glypton 5.1 · Pista 2 (v51-macros · Macros Epigenéticas / Apicales)",
+  "experiment": "EXP-51B",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "reserved_seeds": [
+    606,
+    707,
+    808
+  ],
+  "budgets": [
+    90,
+    240,
+    1000
+  ],
+  "engine_info": {
+    "subsystem": "Glypton 5.1 · Pista 2 (macros_rs · Macros Epigenéticas)",
+    "zero_external_crates": true,
+    "zero_backprop": true,
+    "zero_wt_transport": true,
+    "default_methylated_gate": 0,
+    "compass_params": 51890,
+    "n_schemas": 8,
+    "n_ast_templates": 58,
+    "max_ast_depth": 3,
+    "max_slots": 3,
+    "default_eps_floor": 0.25,
+    "rust_binary": "C:\\Users\\luisa\\Documents\\Glypton\\lab_v51\\macros\\macros_rs\\target\\release\\macros_rs.exe",
+    "default_weights_path": null,
+    "peak_rss_mb": 29.441
+  },
+  "sleep_artifacts": {
+    "v51_m24_seeds_101_505": [
+      {
+        "seed": 101,
+        "sha256": "a07112e07b2438d4d83ed1e53aac46001aa3428031f3af2a5159040ccf5b73e0",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 5,
+        "methylated_macros": 19,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6458,
+        "lofo_final_solve_rate": 0.6833,
+        "lofo_base_mean_rank": 42.812,
+        "lofo_final_mean_rank": 41.258,
+        "top_unlocked": [
+          {
+            "macro_id": "ES5_S3_IF_S0_GE2_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 3.3833,
+            "lofo_delta_solve": 3.0,
+            "lofo_delta_rank": 1.1667,
+            "support_count": 73
+          },
+          {
+            "macro_id": "ES11_S3_SEQ_INC4_S0_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), XorBit(s1))",
+            "depth": 2,
+            "lofo_utility": 3.3744,
+            "lofo_delta_solve": 3.0,
+            "lofo_delta_rank": 1.3889,
+            "support_count": 71
+          },
+          {
+            "macro_id": "ES8_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.13,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.4,
+            "support_count": 56
+          },
+          {
+            "macro_id": "ES9_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.1222,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5444,
+            "support_count": 56
+          },
+          {
+            "macro_id": "EC16_S1_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[SET_S0_0, DEC_SAT_S0, INC_SAT8_S0]",
+            "depth": 1,
+            "lofo_utility": 0.0711,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.2222,
+            "support_count": 12
+          }
+        ]
+      },
+      {
+        "seed": 202,
+        "sha256": "2d2acf34bfd0a8cdf99da155c38670985cd86f39407bf0b218a8b180ed46c288",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 4,
+        "methylated_macros": 20,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6917,
+        "lofo_final_solve_rate": 0.7,
+        "lofo_base_mean_rank": 38.737,
+        "lofo_final_mean_rank": 37.862,
+        "top_unlocked": [
+          {
+            "macro_id": "ES9_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.2889,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9778,
+            "support_count": 48
+          },
+          {
+            "macro_id": "ES4_S3_IF_S0_GE2_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.1278,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5556,
+            "support_count": 75
+          },
+          {
+            "macro_id": "ES0_S7_IF_S0_EQVAL_IF_S1_GE2_SET_S2_ELSE_INC1",
+            "kind": "single_op",
+            "ast_pretty": "S3_VAL_INT_INT_KEY::If(s0==val, If(s1>=2, SetConst(s2,1), IncSat(s1,4)), Seq(SetVal(s0), SetConst(s1,0)))",
+            "depth": 3,
+            "lofo_utility": 0.1867,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.6333,
+            "support_count": 43
+          },
+          {
+            "macro_id": "EC22_S1_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[DEC_SAT_S0, DEC_SAT_S0, INC_SAT4_S0]",
+            "depth": 1,
+            "lofo_utility": 0.0233,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.1667,
+            "support_count": 8
+          }
+        ]
+      },
+      {
+        "seed": 303,
+        "sha256": "0b993b6b9a98da02b2a2977ddc84016ec96deea25b7954f035597cd71d4d0535",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 1,
+        "methylated_macros": 23,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6542,
+        "lofo_final_solve_rate": 0.6583,
+        "lofo_base_mean_rank": 40.958,
+        "lofo_final_mean_rank": 40.667,
+        "top_unlocked": [
+          {
+            "macro_id": "ES10_S4_IF_S0_NULL_SET_VAL_ELSE_INC_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_VAL_INT_KEY::If(s0==null, SetVal(s0), IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 1.2689,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.7778,
+            "support_count": 56
+          }
+        ]
+      },
+      {
+        "seed": 404,
+        "sha256": "1cb4c61d0728d1037fd6a39685fe7fdce9f92e710dc8f2524d9202a1b5aac89e",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 2,
+        "methylated_macros": 22,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6917,
+        "lofo_final_solve_rate": 0.6917,
+        "lofo_base_mean_rank": 39.704,
+        "lofo_final_mean_rank": 39.233,
+        "top_unlocked": [
+          {
+            "macro_id": "ES5_S3_SEQ_INC4_S0_IF_GE3_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=3, SetConst(s1,1)))",
+            "depth": 3,
+            "lofo_utility": 0.3644,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 1.0889,
+            "support_count": 62
+          },
+          {
+            "macro_id": "EC18_S1_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[DEC_SAT_S0, INC_SAT4_S0]",
+            "depth": 1,
+            "lofo_utility": 0.0367,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.1333,
+            "support_count": 16
+          }
+        ]
+      },
+      {
+        "seed": 505,
+        "sha256": "0d6d9df1b36ed01b6ed46f282b7d613e28a9cabfbbefbf5fb35cf6b6b2a9c8f1",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 3,
+        "methylated_macros": 21,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.5875,
+        "lofo_final_solve_rate": 0.5917,
+        "lofo_base_mean_rank": 47.446,
+        "lofo_final_mean_rank": 46.458,
+        "top_unlocked": [
+          {
+            "macro_id": "ES2_S3_SEQ_INC8_S0_IF_GE4_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,8), If(s0>=4, SetConst(s1,1)))",
+            "depth": 3,
+            "lofo_utility": 1.1178,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5556,
+            "support_count": 67
+          },
+          {
+            "macro_id": "EC14_S1_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[SET_S0_0, DEC_SAT_S0, INC_SAT4_S0]",
+            "depth": 1,
+            "lofo_utility": 0.7278,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 1.6556,
+            "support_count": 24
+          },
+          {
+            "macro_id": "ES8_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 0.0867,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.3333,
+            "support_count": 63
+          }
+        ]
+      }
+    ],
+    "v51_m200_seeds_101_505": [
+      {
+        "seed": 101,
+        "sha256": "df38d902f8e3b4cfdb3e3e41cba881f010035e101510e37c8c87022314ff7306",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 11,
+        "methylated_macros": 189,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6458,
+        "lofo_final_solve_rate": 0.6917,
+        "lofo_base_mean_rank": 42.812,
+        "lofo_final_mean_rank": 39.567,
+        "top_unlocked": [
+          {
+            "macro_id": "ES22_S3_IF_S0_EQ1_INC4_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 2.6289,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 2.5778,
+            "support_count": 62
+          },
+          {
+            "macro_id": "ES20_S3_IF_S0_GE2_INC4_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 2.1156,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 0.9111,
+            "support_count": 59
+          },
+          {
+            "macro_id": "EC160_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, IF_S0_GE2_XOR_S1]",
+            "depth": 2,
+            "lofo_utility": 1.49,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0,
+            "support_count": 3
+          },
+          {
+            "macro_id": "ES4_S3_IF_S0_GE2_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.3256,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9111,
+            "support_count": 108
+          },
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.0867,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.4333,
+            "support_count": 88
+          }
+        ]
+      },
+      {
+        "seed": 202,
+        "sha256": "84dd074014f838cf046c446cf5ea33ddcb1dc13ecc98136a0356b38c6415db9b",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 11,
+        "methylated_macros": 189,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6917,
+        "lofo_final_solve_rate": 0.725,
+        "lofo_base_mean_rank": 38.737,
+        "lofo_final_mean_rank": 36.733,
+        "top_unlocked": [
+          {
+            "macro_id": "ES4_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 3.4578,
+            "lofo_delta_solve": 3.0,
+            "lofo_delta_rank": 1.1556,
+            "support_count": 110
+          },
+          {
+            "macro_id": "ES23_S3_IF_S0_EQ1_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, SetConst(s1,1))",
+            "depth": 2,
+            "lofo_utility": 2.2878,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 1.2556,
+            "support_count": 60
+          },
+          {
+            "macro_id": "EC181_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, SEQ_INC4_S0_IF_GE3_SET_S1_1]",
+            "depth": 3,
+            "lofo_utility": 1.5,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0,
+            "support_count": 2
+          },
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.3011,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.7222,
+            "support_count": 88
+          },
+          {
+            "macro_id": "ES22_S3_IF_S0_EQ1_INC4_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 1.0078,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3556,
+            "support_count": 53
+          }
+        ]
+      },
+      {
+        "seed": 303,
+        "sha256": "4f0d2552c83157822de7fecccaf3ec91e1ee40dcfef1f0e627c16f03154de743",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 10,
+        "methylated_macros": 190,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6542,
+        "lofo_final_solve_rate": 0.6708,
+        "lofo_base_mean_rank": 40.958,
+        "lofo_final_mean_rank": 39.317,
+        "top_unlocked": [
+          {
+            "macro_id": "ES7_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.2856,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9111,
+            "support_count": 100
+          },
+          {
+            "macro_id": "ES6_S4_IF_S0_NULL_SET_VAL_ELSE_INC_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_VAL_INT_KEY::If(s0==null, SetVal(s0), IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 1.1156,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.6111,
+            "support_count": 111
+          },
+          {
+            "macro_id": "ES8_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.0267,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.1333,
+            "support_count": 81
+          },
+          {
+            "macro_id": "ES20_S3_IF_S0_EQ0_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==0, XorBit(s1))",
+            "depth": 2,
+            "lofo_utility": 0.7433,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": -0.2333,
+            "support_count": 78
+          },
+          {
+            "macro_id": "EC54_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[SET_S0_0, INC_SAT4_S0, IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0]",
+            "depth": 3,
+            "lofo_utility": 0.4111,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.8222,
+            "support_count": 7
+          }
+        ]
+      },
+      {
+        "seed": 404,
+        "sha256": "bec53271debd30cf571a9045885b9980aa27c4e9075c505676ea55954b549fe9",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 10,
+        "methylated_macros": 190,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6917,
+        "lofo_final_solve_rate": 0.7125,
+        "lofo_base_mean_rank": 39.704,
+        "lofo_final_mean_rank": 37.804,
+        "top_unlocked": [
+          {
+            "macro_id": "ES8_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 2.5356,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 1.4111,
+            "support_count": 100
+          },
+          {
+            "macro_id": "EC95_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0]",
+            "depth": 3,
+            "lofo_utility": 1.47,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0,
+            "support_count": 3
+          },
+          {
+            "macro_id": "EC143_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, IF_S0_GE2_INC4_S1]",
+            "depth": 2,
+            "lofo_utility": 1.4644,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9889,
+            "support_count": 3
+          },
+          {
+            "macro_id": "ES14_S3_IF_S0_GE3_SEQ_CLR0_INC1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, Seq(SetConst(s0,0), IncSat(s1,4)))",
+            "depth": 3,
+            "lofo_utility": 0.9356,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3111,
+            "support_count": 47
+          },
+          {
+            "macro_id": "ES3_S3_SEQ_INC4_S0_IF_GE3_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=3, SetConst(s1,1)))",
+            "depth": 3,
+            "lofo_utility": 0.3456,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.8111,
+            "support_count": 99
+          }
+        ]
+      },
+      {
+        "seed": 505,
+        "sha256": "66313ae2531be6652c914cdbbbe2e907013af2e1eb72c2f5f207b986cf484cab",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 5,
+        "methylated_macros": 195,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.5875,
+        "lofo_final_solve_rate": 0.6,
+        "lofo_base_mean_rank": 47.446,
+        "lofo_final_mean_rank": 45.767,
+        "top_unlocked": [
+          {
+            "macro_id": "ES23_S3_IF_S0_EQ1_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, XorBit(s1))",
+            "depth": 2,
+            "lofo_utility": 1.9244,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 0.8889,
+            "support_count": 59
+          },
+          {
+            "macro_id": "ES5_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 0.8756,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.1111,
+            "support_count": 109
+          },
+          {
+            "macro_id": "EC48_S1_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[SET_S0_0, DEC_SAT_S0, INC_SAT4_S0]",
+            "depth": 1,
+            "lofo_utility": 0.7233,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 1.6667,
+            "support_count": 70
+          },
+          {
+            "macro_id": "EC83_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[SET_S0_0, SEQ_INC4_S0_IF_GE2_XOR_S1]",
+            "depth": 3,
+            "lofo_utility": 0.4789,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.9778,
+            "support_count": 5
+          },
+          {
+            "macro_id": "EC114_S4_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_VAL_INT_KEY::[VAL_REPEAT_XOR_S1, SEQ_VAL_EQ_INC1_AND_SET_VAL]",
+            "depth": 3,
+            "lofo_utility": 0.3978,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.8556,
+            "support_count": 3
+          }
+        ]
+      }
+    ],
+    "v51_m24_reserved_606_808": [
+      {
+        "seed": 606,
+        "sha256": "46de71a5d58b03ee4b8d4b98c9c0fe7dd63446c6841000cde81f8cea93768be6",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 3,
+        "methylated_macros": 21,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6792,
+        "lofo_final_solve_rate": 0.6958,
+        "lofo_base_mean_rank": 39.921,
+        "lofo_final_mean_rank": 38.746,
+        "top_unlocked": [
+          {
+            "macro_id": "ES10_S3_SEQ_INC8_S0_IF_GE4_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,8), If(s0>=4, SetConst(s1,1)))",
+            "depth": 3,
+            "lofo_utility": 2.8011,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 2.4222,
+            "support_count": 44
+          },
+          {
+            "macro_id": "ES7_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.3011,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.7222,
+            "support_count": 62
+          },
+          {
+            "macro_id": "ES8_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 0.8344,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": -0.0111,
+            "support_count": 48
+          }
+        ]
+      },
+      {
+        "seed": 707,
+        "sha256": "68d415753c512671892ddfbe40affab7bc301c4b2d6e48ec47b5da75fbeb07d5",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 2,
+        "methylated_macros": 22,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.675,
+        "lofo_final_solve_rate": 0.6792,
+        "lofo_base_mean_rank": 41.5,
+        "lofo_final_mean_rank": 41.229,
+        "top_unlocked": [
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.0189,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3778,
+            "support_count": 56
+          },
+          {
+            "macro_id": "ES0_S6_IF_S0_GE2_IF_S1_EQ1_SET_S2_ELSE_INC1_ELSE_INC0",
+            "kind": "single_op",
+            "ast_pretty": "S3_INT_INT_INT_KEY::If(s0>=2, If(s1==1, SetConst(s2,1), IncSat(s1,4)), IncSat(s0,4))",
+            "depth": 3,
+            "lofo_utility": 0.1722,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.3444,
+            "support_count": 52
+          }
+        ]
+      },
+      {
+        "seed": 808,
+        "sha256": "954a22297df80d7d7ffacee704241093eb10529e5aa9ccfab27d000db27f029f",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 4,
+        "methylated_macros": 20,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.675,
+        "lofo_final_solve_rate": 0.7,
+        "lofo_base_mean_rank": 40.858,
+        "lofo_final_mean_rank": 38.454,
+        "top_unlocked": [
+          {
+            "macro_id": "ES12_S3_IF_S0_GE2_SEQ_CLR0_INC1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, Seq(SetConst(s0,0), IncSat(s1,4)))",
+            "depth": 3,
+            "lofo_utility": 2.2178,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 3.0556,
+            "support_count": 35
+          },
+          {
+            "macro_id": "ES8_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.3611,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9222,
+            "support_count": 48
+          },
+          {
+            "macro_id": "ES7_S3_IF_S0_GE2_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.0478,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.6556,
+            "support_count": 59
+          },
+          {
+            "macro_id": "ES0_S7_IF_S0_EQVAL_IF_S1_GE2_SET_S2_ELSE_INC1",
+            "kind": "single_op",
+            "ast_pretty": "S3_VAL_INT_INT_KEY::If(s0==val, If(s1>=2, SetConst(s2,1), IncSat(s1,4)), Seq(SetVal(s0), SetConst(s1,0)))",
+            "depth": 3,
+            "lofo_utility": 0.0756,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.4111,
+            "support_count": 55
+          }
+        ]
+      }
+    ],
+    "v51_m200_reserved_606_808": [
+      {
+        "seed": 606,
+        "sha256": "1d802d01fab979884b1dd0f625e569dc683a02aa77308e4540ed392e76ddadeb",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 13,
+        "methylated_macros": 187,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6792,
+        "lofo_final_solve_rate": 0.7,
+        "lofo_base_mean_rank": 39.921,
+        "lofo_final_mean_rank": 37.717,
+        "top_unlocked": [
+          {
+            "macro_id": "ES4_S3_SEQ_INC8_S0_IF_GE4_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,8), If(s0>=4, SetConst(s1,1)))",
+            "depth": 3,
+            "lofo_utility": 1.5333,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.9667,
+            "support_count": 89
+          },
+          {
+            "macro_id": "ES11_S6_SEQ_CASCADE_S0_S1_S2_XOR",
+            "kind": "single_op",
+            "ast_pretty": "S3_INT_INT_INT_KEY::Seq(If(s0==1, XorBit(s1)), If(s1==1, XorBit(s2)))",
+            "depth": 3,
+            "lofo_utility": 1.2311,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5222,
+            "support_count": 43
+          },
+          {
+            "macro_id": "ES24_S3_IF_S0_EQ1_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, SetConst(s1,1))",
+            "depth": 2,
+            "lofo_utility": 1.1144,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5889,
+            "support_count": 60
+          },
+          {
+            "macro_id": "ES5_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.1144,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3889,
+            "support_count": 91
+          },
+          {
+            "macro_id": "EC96_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, IF_S0_GE3_XOR_S1]",
+            "depth": 2,
+            "lofo_utility": 0.4722,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.9444,
+            "support_count": 6
+          }
+        ]
+      },
+      {
+        "seed": 707,
+        "sha256": "a8f83f870f41048ec56438d227dd46c8c65367f884a8620e40f6582a565d702e",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 7,
+        "methylated_macros": 193,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.675,
+        "lofo_final_solve_rate": 0.7,
+        "lofo_base_mean_rank": 41.5,
+        "lofo_final_mean_rank": 40.321,
+        "top_unlocked": [
+          {
+            "macro_id": "EC73_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, IF_S0_GE3_XOR_S1]",
+            "depth": 2,
+            "lofo_utility": 1.4844,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9889,
+            "support_count": 8
+          },
+          {
+            "macro_id": "ES6_S3_SEQ_INC4_S0_IF_GE3_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=3, SetConst(s1,1)))",
+            "depth": 3,
+            "lofo_utility": 1.1422,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.6444,
+            "support_count": 91
+          },
+          {
+            "macro_id": "ES9_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.1122,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.4444,
+            "support_count": 78
+          },
+          {
+            "macro_id": "ES24_S3_IF_S0_EQ1_INC4_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 0.9267,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.2333,
+            "support_count": 50
+          },
+          {
+            "macro_id": "ES3_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 0.8233,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": -0.0333,
+            "support_count": 125
+          }
+        ]
+      },
+      {
+        "seed": 808,
+        "sha256": "381701e88fb1edbfb552b274465f46e4852de06e143a14634bb5eab38653548c",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 7,
+        "methylated_macros": 193,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.675,
+        "lofo_final_solve_rate": 0.7042,
+        "lofo_base_mean_rank": 40.858,
+        "lofo_final_mean_rank": 37.621,
+        "top_unlocked": [
+          {
+            "macro_id": "ES13_S3_IF_S0_GE2_SEQ_CLR0_INC1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, Seq(SetConst(s0,0), IncSat(s1,4)))",
+            "depth": 3,
+            "lofo_utility": 4.3744,
+            "lofo_delta_solve": 3.0,
+            "lofo_delta_rank": 3.7889,
+            "support_count": 52
+          },
+          {
+            "macro_id": "EC140_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[SET_S0_1, SEQ_INC4_S0_IF_GE3_SET_S1_1]",
+            "depth": 3,
+            "lofo_utility": 1.9,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.9,
+            "support_count": 3
+          },
+          {
+            "macro_id": "EC128_S4_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_VAL_INT_KEY::[XOR_S1, IF_S0_NULL_SET_VAL_ELSE_INC_S1]",
+            "depth": 2,
+            "lofo_utility": 1.5111,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0222,
+            "support_count": 4
+          },
+          {
+            "macro_id": "ES20_S3_IF_S0_EQ0_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==0, XorBit(s1))",
+            "depth": 2,
+            "lofo_utility": 1.1356,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5111,
+            "support_count": 69
+          },
+          {
+            "macro_id": "EC124_S7_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S3_VAL_INT_INT_KEY::[IF_S1_GE2_SET_S2_1, IF_S0_EQVAL_IF_S1_GE2_SET_S2_ELSE_INC1]",
+            "depth": 3,
+            "lofo_utility": 0.3133,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.6667,
+            "support_count": 2
+          }
+        ]
+      }
+    ],
+    "v50plus_m24_seeds_101_505": [
+      {
+        "seed": 101,
+        "sha256": "8e0e482bb8c6ce566b7b92f1c1ea9402ece8c24371dce323288bdc8da1a877fb",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 3,
+        "methylated_macros": 21,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6333,
+        "lofo_final_solve_rate": 0.6458,
+        "lofo_base_mean_rank": 45.442,
+        "lofo_final_mean_rank": 44.667,
+        "top_unlocked": [
+          {
+            "macro_id": "ES8_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 2.5567,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 1.3333,
+            "support_count": 95
+          },
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.1611,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.6222,
+            "support_count": 88
+          },
+          {
+            "macro_id": "EC20_S7_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S3_VAL_INT_INT_KEY::[IF_S0_EQVAL_XOR_S1, IF_S0_EQVAL_IF_S1_GE2_SET_S2_ELSE_INC1]",
+            "depth": 3,
+            "lofo_utility": 0.05,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.1,
+            "support_count": 6
+          }
+        ]
+      },
+      {
+        "seed": 202,
+        "sha256": "868af163db91dc074ba5cf9bc72f1e600e935f49b2c1be0945b22c99f2ff2da9",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 3,
+        "methylated_macros": 21,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6875,
+        "lofo_final_solve_rate": 0.6917,
+        "lofo_base_mean_rank": 42.15,
+        "lofo_final_mean_rank": 41.304,
+        "top_unlocked": [
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.1389,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.5778,
+            "support_count": 88
+          },
+          {
+            "macro_id": "ES3_S3_IF_S0_GE2_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 0.5589,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 1.2778,
+            "support_count": 119
+          },
+          {
+            "macro_id": "EC15_S1_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[SET_S0_0, DEC_SAT_S0, INC_SAT8_S0]",
+            "depth": 1,
+            "lofo_utility": 0.18,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.4,
+            "support_count": 43
+          }
+        ]
+      },
+      {
+        "seed": 303,
+        "sha256": "b6fcb63acc117b413c8531420ffb282f4978bbbd21903c1f0eb5e02618c72637",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 6,
+        "methylated_macros": 18,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6792,
+        "lofo_final_solve_rate": 0.7083,
+        "lofo_base_mean_rank": 39.729,
+        "lofo_final_mean_rank": 38.158,
+        "top_unlocked": [
+          {
+            "macro_id": "ES13_S3_SEQ_INC4_S0_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), XorBit(s1))",
+            "depth": 2,
+            "lofo_utility": 3.4344,
+            "lofo_delta_solve": 3.0,
+            "lofo_delta_rank": 1.0889,
+            "support_count": 93
+          },
+          {
+            "macro_id": "ES7_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 2.2522,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 0.9444,
+            "support_count": 100
+          },
+          {
+            "macro_id": "EC20_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[SET_S0_0, INC_SAT4_S0, IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0]",
+            "depth": 3,
+            "lofo_utility": 1.5,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0,
+            "support_count": 7
+          },
+          {
+            "macro_id": "ES4_S6_IF_S0_GE2_IF_S1_EQ1_SET_S2_ELSE_INC1_ELSE_INC0",
+            "kind": "single_op",
+            "ast_pretty": "S3_INT_INT_INT_KEY::If(s0>=2, If(s1==1, SetConst(s2,1), IncSat(s1,4)), IncSat(s0,4))",
+            "depth": 3,
+            "lofo_utility": 0.9133,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.2667,
+            "support_count": 60
+          },
+          {
+            "macro_id": "ES11_S6_SEQ_CASCADE_S0_S1_S2_XOR",
+            "kind": "single_op",
+            "ast_pretty": "S3_INT_INT_INT_KEY::Seq(If(s0==1, XorBit(s1)), If(s1==1, XorBit(s2)))",
+            "depth": 3,
+            "lofo_utility": 0.1567,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.4333,
+            "support_count": 44
+          }
+        ]
+      },
+      {
+        "seed": 404,
+        "sha256": "6bc535d4ad53db40120dfa38f5dd4c5c1f40e2cc3b989d8949502449c130b6b2",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 1,
+        "methylated_macros": 23,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.675,
+        "lofo_final_solve_rate": 0.6792,
+        "lofo_base_mean_rank": 40.487,
+        "lofo_final_mean_rank": 40.371,
+        "top_unlocked": [
+          {
+            "macro_id": "ES6_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.1356,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3111,
+            "support_count": 94
+          }
+        ]
+      },
+      {
+        "seed": 505,
+        "sha256": "8356237de819a3d1b7fc84b4666db8de4602b7c95c4cfe10267b0c633b6a8342",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 24,
+        "unlocked_macros": 3,
+        "methylated_macros": 21,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.625,
+        "lofo_final_solve_rate": 0.6292,
+        "lofo_base_mean_rank": 44.921,
+        "lofo_final_mean_rank": 44.208,
+        "top_unlocked": [
+          {
+            "macro_id": "ES3_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, Seq(SetConst(s0,0), XorBit(s1)), IncSat(s0,4))",
+            "depth": 3,
+            "lofo_utility": 0.9789,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.4778,
+            "support_count": 75
+          },
+          {
+            "macro_id": "EC21_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, IF_S0_GE2_INC4_S1]",
+            "depth": 2,
+            "lofo_utility": 0.4778,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 1.1556,
+            "support_count": 14
+          },
+          {
+            "macro_id": "ES11_S6_SEQ_CASCADE_S0_S1_S2_XOR",
+            "kind": "single_op",
+            "ast_pretty": "S3_INT_INT_INT_KEY::Seq(If(s0==1, XorBit(s1)), If(s1==1, XorBit(s2)))",
+            "depth": 3,
+            "lofo_utility": 0.0933,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.2667,
+            "support_count": 43
+          }
+        ]
+      }
+    ],
+    "v50plus_m200_seeds_101_505": [
+      {
+        "seed": 101,
+        "sha256": "524016c7f9811cd6be3910b24b9d4c27981219c4fbd1e7832b80950df0525e1e",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 7,
+        "methylated_macros": 193,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6333,
+        "lofo_final_solve_rate": 0.6542,
+        "lofo_base_mean_rank": 45.442,
+        "lofo_final_mean_rank": 43.271,
+        "top_unlocked": [
+          {
+            "macro_id": "ES17_S3_IF_S0_GE2_SET_S1_1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, SetConst(s1,1))",
+            "depth": 2,
+            "lofo_utility": 2.7178,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 2.0556,
+            "support_count": 81
+          },
+          {
+            "macro_id": "ES8_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 2.5567,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 1.3333,
+            "support_count": 95
+          },
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.1611,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.6222,
+            "support_count": 88
+          },
+          {
+            "macro_id": "EC135_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, IF_S0_GE3_SEQ_CLR0_INC1]",
+            "depth": 3,
+            "lofo_utility": 0.3222,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.6444,
+            "support_count": 3
+          },
+          {
+            "macro_id": "EC113_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[SET_S0_0, INC_SAT4_S0, IF_S0_GE2_SET_S1_1]",
+            "depth": 2,
+            "lofo_utility": 0.22,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.6,
+            "support_count": 4
+          }
+        ]
+      },
+      {
+        "seed": 202,
+        "sha256": "b015cc76b0ba0c99fbdb774d0a24e4f1aa7d673d1dc3b180d1ee61bd6679a187",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 11,
+        "methylated_macros": 189,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6875,
+        "lofo_final_solve_rate": 0.7167,
+        "lofo_base_mean_rank": 42.15,
+        "lofo_final_mean_rank": 39.462,
+        "top_unlocked": [
+          {
+            "macro_id": "ES4_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 2.4244,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 1.1889,
+            "support_count": 110
+          },
+          {
+            "macro_id": "EC89_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, IF_S0_GE2_INC4_S1]",
+            "depth": 2,
+            "lofo_utility": 2.0789,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 2.0778,
+            "support_count": 5
+          },
+          {
+            "macro_id": "ES7_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 0.9944,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.1889,
+            "support_count": 88
+          },
+          {
+            "macro_id": "EC181_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, SEQ_INC4_S0_IF_GE3_SET_S1_1]",
+            "depth": 3,
+            "lofo_utility": 0.4944,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.9889,
+            "support_count": 2
+          },
+          {
+            "macro_id": "EC60_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, IF_S0_GE3_SEQ_CLR0_INC1]",
+            "depth": 3,
+            "lofo_utility": 0.3411,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.7222,
+            "support_count": 8
+          }
+        ]
+      },
+      {
+        "seed": 303,
+        "sha256": "2d1e607d1b695e506f11b897e785545db92c70a54d69415b1ff46195e6bad107",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 14,
+        "methylated_macros": 186,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.6792,
+        "lofo_final_solve_rate": 0.7083,
+        "lofo_base_mean_rank": 39.729,
+        "lofo_final_mean_rank": 37.358,
+        "top_unlocked": [
+          {
+            "macro_id": "ES13_S3_SEQ_INC4_S0_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), XorBit(s1))",
+            "depth": 2,
+            "lofo_utility": 2.2344,
+            "lofo_delta_solve": 2.0,
+            "lofo_delta_rank": 0.6889,
+            "support_count": 93
+          },
+          {
+            "macro_id": "EC125_S6_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S3_INT_INT_INT_KEY::[INC_SAT8_S0, SEQ_CASCADE_S0_S1_S2_XOR]",
+            "depth": 3,
+            "lofo_utility": 1.5044,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0889,
+            "support_count": 3
+          },
+          {
+            "macro_id": "ES7_S3_IF_S0_GE3_SET_S1_1_ELSE_INC_S0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=3, SetConst(s1,1), IncSat(s0,4))",
+            "depth": 2,
+            "lofo_utility": 1.0656,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.6111,
+            "support_count": 100
+          },
+          {
+            "macro_id": "ES4_S6_IF_S0_GE2_IF_S1_EQ1_SET_S2_ELSE_INC1_ELSE_INC0",
+            "kind": "single_op",
+            "ast_pretty": "S3_INT_INT_INT_KEY::If(s0>=2, If(s1==1, SetConst(s2,1), IncSat(s1,4)), IncSat(s0,4))",
+            "depth": 3,
+            "lofo_utility": 0.9578,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3556,
+            "support_count": 60
+          },
+          {
+            "macro_id": "EC143_S4_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_VAL_INT_KEY::[SET_S0_VAL, IF_S0_NULL_SET_VAL_ELSE_INC_S1]",
+            "depth": 2,
+            "lofo_utility": 0.34,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.8,
+            "support_count": 4
+          }
+        ]
+      },
+      {
+        "seed": 404,
+        "sha256": "81730dee1662d040c4a3be5d829b85a6f215f8920c4e3e717c9aaa0cce3e2c56",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 7,
+        "methylated_macros": 193,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.675,
+        "lofo_final_solve_rate": 0.6875,
+        "lofo_base_mean_rank": 40.487,
+        "lofo_final_mean_rank": 39.229,
+        "top_unlocked": [
+          {
+            "macro_id": "EC95_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0]",
+            "depth": 3,
+            "lofo_utility": 1.5,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 1.0,
+            "support_count": 3
+          },
+          {
+            "macro_id": "EC143_S3_R3",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, INC_SAT4_S0, IF_S0_GE2_INC4_S1]",
+            "depth": 2,
+            "lofo_utility": 1.4644,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.9889,
+            "support_count": 3
+          },
+          {
+            "macro_id": "ES6_S3_SEQ_INC4_S0_IF_GE2_XOR_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::Seq(IncSat(s0,4), If(s0>=2, XorBit(s1)))",
+            "depth": 3,
+            "lofo_utility": 1.0922,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.2444,
+            "support_count": 94
+          },
+          {
+            "macro_id": "EC158_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[IF_S0_EQ1_SET_S1_1_ELSE_0, SEQ_INC8_S0_IF_GE4_SET_S1_1]",
+            "depth": 3,
+            "lofo_utility": 0.3867,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.8333,
+            "support_count": 2
+          },
+          {
+            "macro_id": "EC126_S1_R4",
+            "kind": "composite_idiom",
+            "ast_pretty": "S1_INT_KEY::[SET_S0_0, SET_S0_0, SET_S0_0, INC_SAT4_S0]",
+            "depth": 1,
+            "lofo_utility": 0.0633,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.1667,
+            "support_count": 4
+          }
+        ]
+      },
+      {
+        "seed": 505,
+        "sha256": "2933ea4f7ce9850b7297e065b8a5a9eb10f5a9737c12c76ebfe2932a672e382b",
+        "compass_params": 51890,
+        "zero_backprop": true,
+        "zero_wt_transport": true,
+        "total_macros": 200,
+        "unlocked_macros": 9,
+        "methylated_macros": 191,
+        "lofo_val_worlds": 240,
+        "lofo_base_solve_rate": 0.625,
+        "lofo_final_solve_rate": 0.6375,
+        "lofo_base_mean_rank": 44.921,
+        "lofo_final_mean_rank": 43.204,
+        "top_unlocked": [
+          {
+            "macro_id": "ES17_S3_IF_S0_EQ1_INC4_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0==1, IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 1.0211,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3222,
+            "support_count": 77
+          },
+          {
+            "macro_id": "ES3_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, Seq(SetConst(s0,0), XorBit(s1)), IncSat(s0,4))",
+            "depth": 3,
+            "lofo_utility": 0.9278,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.4556,
+            "support_count": 75
+          },
+          {
+            "macro_id": "ES14_S3_IF_S0_GE2_INC4_S1",
+            "kind": "single_op",
+            "ast_pretty": "S2_INT_INT_KEY::If(s0>=2, IncSat(s1,4))",
+            "depth": 2,
+            "lofo_utility": 0.8833,
+            "lofo_delta_solve": 1.0,
+            "lofo_delta_rank": 0.3667,
+            "support_count": 89
+          },
+          {
+            "macro_id": "EC55_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[INC_SAT4_S0, IF_S0_GE2_INC4_S1]",
+            "depth": 2,
+            "lofo_utility": 0.4778,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 1.1556,
+            "support_count": 14
+          },
+          {
+            "macro_id": "EC83_S3_R2",
+            "kind": "composite_idiom",
+            "ast_pretty": "S2_INT_INT_KEY::[SET_S0_0, SEQ_INC4_S0_IF_GE2_XOR_S1]",
+            "depth": 3,
+            "lofo_utility": 0.3611,
+            "lofo_delta_solve": 0.0,
+            "lofo_delta_rank": 0.8222,
+            "support_count": 5
+          }
+        ]
+      }
+    ],
+    "unique_sha256_m24": 5,
+    "unique_sha256_m200": 5
+  },
+  "block1_avisos_100w": {
+    "90": {
+      "evocausal_gflownet": {
+        "solve_rate": 0.4,
+        "short_solve_rate": 0.464,
+        "long16x_solve_rate": 0.41,
+        "coverage": 0.5152,
+        "selective_error": 0.0097,
+        "total_errors": 25,
+        "total_answered": 2576,
+        "worlds_with_error_total": 13,
+        "macro_used_frac": 0.036,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 3.289,
+        "seed_std": 0.066,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.46,
+            "long16x_solve_rate": 0.47,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.132
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.47,
+            "long16x_solve_rate": 0.48,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.185
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.31,
+            "long16x_solve_rate": 0.31,
+            "selective_error": 0.025,
+            "mean_cpu_ms": 2.843
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.38,
+            "long16x_solve_rate": 0.39,
+            "selective_error": 0.02254,
+            "mean_cpu_ms": 2.274
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.38,
+            "long16x_solve_rate": 0.4,
+            "selective_error": 0.00958,
+            "mean_cpu_ms": 4.012
+          }
+        ]
+      },
+      "v50_fixed_macros": {
+        "solve_rate": 0.504,
+        "short_solve_rate": 0.598,
+        "long16x_solve_rate": 0.51,
+        "coverage": 0.6348,
+        "selective_error": 0.00126,
+        "total_errors": 4,
+        "total_answered": 3174,
+        "worlds_with_error_total": 3,
+        "macro_used_frac": 0.028,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 4.418,
+        "seed_std": 0.2129,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.44,
+            "long16x_solve_rate": 0.45,
+            "selective_error": 0.00372,
+            "mean_cpu_ms": 3.977
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.41,
+            "long16x_solve_rate": 0.42,
+            "selective_error": 0.00176,
+            "mean_cpu_ms": 5.408
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.72,
+            "selective_error": 0.00116,
+            "mean_cpu_ms": 4.624
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.23,
+            "long16x_solve_rate": 0.24,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.315
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.72,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.768
+          }
+        ]
+      },
+      "v50_no_macros": {
+        "solve_rate": 0.634,
+        "short_solve_rate": 0.65,
+        "long16x_solve_rate": 0.648,
+        "coverage": 0.6818,
+        "selective_error": 0.00029,
+        "total_errors": 1,
+        "total_answered": 3409,
+        "worlds_with_error_total": 1,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 3.455,
+        "seed_std": 0.2243,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.825
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.6,
+            "selective_error": 0.00155,
+            "mean_cpu_ms": 3.156
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.86,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.979
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.36,
+            "long16x_solve_rate": 0.37,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.061
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.87,
+            "long16x_solve_rate": 0.88,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.253
+          }
+        ]
+      },
+      "v51_no_macros": {
+        "solve_rate": 0.56,
+        "short_solve_rate": 0.582,
+        "long16x_solve_rate": 0.584,
+        "coverage": 0.6398,
+        "selective_error": 0.00594,
+        "total_errors": 19,
+        "total_answered": 3199,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 3.214,
+        "seed_std": 0.1762,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.62,
+            "long16x_solve_rate": 0.64,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.586
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.78,
+            "long16x_solve_rate": 0.8,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.204
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.33,
+            "long16x_solve_rate": 0.36,
+            "selective_error": 0.01552,
+            "mean_cpu_ms": 3.137
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.44,
+            "long16x_solve_rate": 0.47,
+            "selective_error": 0.01842,
+            "mean_cpu_ms": 3.671
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.63,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00287,
+            "mean_cpu_ms": 2.471
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_epigenetic_24": {
+        "solve_rate": 0.554,
+        "short_solve_rate": 0.58,
+        "long16x_solve_rate": 0.578,
+        "coverage": 0.6336,
+        "selective_error": 0.00568,
+        "total_errors": 18,
+        "total_answered": 3168,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.004,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 6.384,
+        "seed_std": 0.1762,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.62,
+            "long16x_solve_rate": 0.64,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 5.856
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.78,
+            "long16x_solve_rate": 0.8,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 8.009
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.33,
+            "long16x_solve_rate": 0.36,
+            "selective_error": 0.0158,
+            "mean_cpu_ms": 5.893
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.43,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.01876,
+            "mean_cpu_ms": 6.355
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.00146,
+            "mean_cpu_ms": 5.808
+          }
+        ],
+        "mean_active_macros_per_world": 0.542,
+        "mean_silenced_macros_per_world": 23.458
+      },
+      "v51_epigenetic_200": {
+        "solve_rate": 0.564,
+        "short_solve_rate": 0.582,
+        "long16x_solve_rate": 0.588,
+        "coverage": 0.636,
+        "selective_error": 0.00629,
+        "total_errors": 20,
+        "total_answered": 3180,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.006,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 7.931,
+        "seed_std": 0.1726,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.63,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 8.652
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.78,
+            "long16x_solve_rate": 0.8,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 7.994
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.35,
+            "long16x_solve_rate": 0.38,
+            "selective_error": 0.01782,
+            "mean_cpu_ms": 9.684
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.43,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.01876,
+            "mean_cpu_ms": 7.439
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.63,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00287,
+            "mean_cpu_ms": 5.886
+          }
+        ],
+        "mean_active_macros_per_world": 0.638,
+        "mean_silenced_macros_per_world": 199.362
+      },
+      "v51_unmethylated_200_negctrl": {
+        "solve_rate": 0.098,
+        "short_solve_rate": 0.126,
+        "long16x_solve_rate": 0.102,
+        "coverage": 0.1588,
+        "selective_error": 0.02267,
+        "total_errors": 18,
+        "total_answered": 794,
+        "worlds_with_error_total": 11,
+        "macro_used_frac": 0.168,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 4.033,
+        "seed_std": 0.0045,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.09,
+            "long16x_solve_rate": 0.11,
+            "selective_error": 0.02632,
+            "mean_cpu_ms": 4.778
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.1,
+            "long16x_solve_rate": 0.1,
+            "selective_error": 0.01875,
+            "mean_cpu_ms": 3.22
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.1,
+            "long16x_solve_rate": 0.1,
+            "selective_error": 0.02484,
+            "mean_cpu_ms": 5.585
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.1,
+            "long16x_solve_rate": 0.1,
+            "selective_error": 0.01875,
+            "mean_cpu_ms": 3.031
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.1,
+            "long16x_solve_rate": 0.1,
+            "selective_error": 0.02484,
+            "mean_cpu_ms": 3.551
+          }
+        ],
+        "mean_active_macros_per_world": 313.8,
+        "mean_silenced_macros_per_world": 0.0
+      },
+      "v50plus_epigenetic_24": {
+        "solve_rate": 0.626,
+        "short_solve_rate": 0.642,
+        "long16x_solve_rate": 0.64,
+        "coverage": 0.6748,
+        "selective_error": 0.00148,
+        "total_errors": 5,
+        "total_answered": 3374,
+        "worlds_with_error_total": 3,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 6.498,
+        "seed_std": 0.2242,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00356,
+            "mean_cpu_ms": 8.041
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.54,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.00163,
+            "mean_cpu_ms": 7.021
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.86,
+            "selective_error": 0.0022,
+            "mean_cpu_ms": 5.557
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.36,
+            "long16x_solve_rate": 0.37,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.348
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.87,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 7.523
+          }
+        ],
+        "mean_active_macros_per_world": 0.482,
+        "mean_silenced_macros_per_world": 23.518
+      },
+      "v50plus_epigenetic_200": {
+        "solve_rate": 0.628,
+        "short_solve_rate": 0.644,
+        "long16x_solve_rate": 0.638,
+        "coverage": 0.6738,
+        "selective_error": 0.00237,
+        "total_errors": 8,
+        "total_answered": 3369,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.002,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 7.623,
+        "seed_std": 0.2233,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00356,
+            "mean_cpu_ms": 6.114
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.55,
+            "long16x_solve_rate": 0.56,
+            "selective_error": 0.00656,
+            "mean_cpu_ms": 7.383
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.86,
+            "selective_error": 0.0022,
+            "mean_cpu_ms": 9.292
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.36,
+            "long16x_solve_rate": 0.37,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 7.494
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.87,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 7.833
+          }
+        ],
+        "mean_active_macros_per_world": 0.666,
+        "mean_silenced_macros_per_world": 199.334
+      },
+      "paired_v51_24_minus_v50_no_macros": {
+        "mean_diff": -0.08,
+        "std_diff": 0.2274,
+        "lcb95": -0.116,
+        "ucb95": -0.042
+      },
+      "paired_v51_200_minus_v50_no_macros": {
+        "mean_diff": -0.07,
+        "std_diff": 0.219,
+        "lcb95": -0.106,
+        "ucb95": -0.034
+      },
+      "paired_v51_24_minus_evocausal": {
+        "mean_diff": 0.154,
+        "std_diff": 0.2649,
+        "lcb95": 0.112,
+        "ucb95": 0.198
+      },
+      "paired_v51_200_minus_evocausal": {
+        "mean_diff": 0.164,
+        "std_diff": 0.2791,
+        "lcb95": 0.118,
+        "ucb95": 0.21
+      },
+      "paired_v51_200_minus_v51_24": {
+        "mean_diff": 0.01,
+        "std_diff": 0.0595,
+        "lcb95": 0.0,
+        "ucb95": 0.02
+      },
+      "paired_v51_24_minus_v51_no_macros": {
+        "mean_diff": -0.006,
+        "std_diff": 0.0445,
+        "lcb95": -0.014,
+        "ucb95": 0.0
+      },
+      "paired_v51_200_minus_v51_no_macros": {
+        "mean_diff": 0.004,
+        "std_diff": 0.0634,
+        "lcb95": -0.006,
+        "ucb95": 0.014
+      },
+      "paired_v50plus_24_minus_v50_no_macros": {
+        "mean_diff": -0.008,
+        "std_diff": 0.0486,
+        "lcb95": -0.016,
+        "ucb95": 0.0
+      },
+      "paired_v50plus_200_minus_v50_no_macros": {
+        "mean_diff": -0.006,
+        "std_diff": 0.0664,
+        "lcb95": -0.016,
+        "ucb95": 0.004
+      },
+      "paired_v51_200_minus_unmethylated_200": {
+        "mean_diff": 0.466,
+        "std_diff": 0.4423,
+        "lcb95": 0.392,
+        "ucb95": 0.538
+      }
+    },
+    "240": {
+      "evocausal_gflownet": {
+        "solve_rate": 0.496,
+        "short_solve_rate": 0.598,
+        "long16x_solve_rate": 0.516,
+        "coverage": 0.686,
+        "selective_error": 0.00583,
+        "total_errors": 20,
+        "total_answered": 3430,
+        "worlds_with_error_total": 12,
+        "macro_used_frac": 0.046,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 11.363,
+        "seed_std": 0.0615,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.55,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.00134,
+            "mean_cpu_ms": 9.742
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.56,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 11.821
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.41,
+            "long16x_solve_rate": 0.42,
+            "selective_error": 0.00917,
+            "mean_cpu_ms": 10.711
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.49,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00599,
+            "mean_cpu_ms": 12.373
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.47,
+            "long16x_solve_rate": 0.49,
+            "selective_error": 0.01403,
+            "mean_cpu_ms": 12.17
+          }
+        ]
+      },
+      "v50_fixed_macros": {
+        "solve_rate": 0.566,
+        "short_solve_rate": 0.682,
+        "long16x_solve_rate": 0.578,
+        "coverage": 0.7504,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 3752,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.01,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 13.8,
+        "seed_std": 0.1688,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.45,
+            "long16x_solve_rate": 0.47,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.789
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 14.286
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.73,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 13.544
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.35,
+            "long16x_solve_rate": 0.36,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 13.258
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.73,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 15.122
+          }
+        ]
+      },
+      "v50_no_macros": {
+        "solve_rate": 0.712,
+        "short_solve_rate": 0.744,
+        "long16x_solve_rate": 0.73,
+        "coverage": 0.8072,
+        "selective_error": 0.00149,
+        "total_errors": 6,
+        "total_answered": 4036,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 9.174,
+        "seed_std": 0.1583,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.62,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 7.687
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00123,
+            "mean_cpu_ms": 8.875
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.87,
+            "long16x_solve_rate": 0.89,
+            "selective_error": 0.00103,
+            "mean_cpu_ms": 10.591
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.52,
+            "selective_error": 0.00681,
+            "mean_cpu_ms": 9.523
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.89,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 9.196
+          }
+        ]
+      },
+      "v51_no_macros": {
+        "solve_rate": 0.696,
+        "short_solve_rate": 0.746,
+        "long16x_solve_rate": 0.716,
+        "coverage": 0.8264,
+        "selective_error": 0.00097,
+        "total_errors": 4,
+        "total_answered": 4132,
+        "worlds_with_error_total": 3,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 8.855,
+        "seed_std": 0.109,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.76,
+            "long16x_solve_rate": 0.78,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 6.473
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.82,
+            "long16x_solve_rate": 0.84,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 10.073
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.54,
+            "long16x_solve_rate": 0.56,
+            "selective_error": 0.00412,
+            "mean_cpu_ms": 9.715
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.67,
+            "selective_error": 0.00134,
+            "mean_cpu_ms": 9.678
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 8.334
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_epigenetic_24": {
+        "solve_rate": 0.696,
+        "short_solve_rate": 0.74,
+        "long16x_solve_rate": 0.714,
+        "coverage": 0.8168,
+        "selective_error": 0.00147,
+        "total_errors": 6,
+        "total_answered": 4084,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 10.76,
+        "seed_std": 0.1126,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.73,
+            "long16x_solve_rate": 0.75,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 11.481
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.83,
+            "long16x_solve_rate": 0.85,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 9.919
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.55,
+            "selective_error": 0.00417,
+            "mean_cpu_ms": 8.676
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.65,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.00401,
+            "mean_cpu_ms": 11.489
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.74,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.234
+          }
+        ],
+        "mean_active_macros_per_world": 0.542,
+        "mean_silenced_macros_per_world": 23.458
+      },
+      "v51_epigenetic_200": {
+        "solve_rate": 0.7,
+        "short_solve_rate": 0.744,
+        "long16x_solve_rate": 0.72,
+        "coverage": 0.8184,
+        "selective_error": 0.00147,
+        "total_errors": 6,
+        "total_answered": 4092,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.002,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 13.152,
+        "seed_std": 0.1259,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.75,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 10.353
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.88,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 14.473
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.52,
+            "long16x_solve_rate": 0.54,
+            "selective_error": 0.00423,
+            "mean_cpu_ms": 15.68
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.65,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.00401,
+            "mean_cpu_ms": 14.917
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 10.338
+          }
+        ],
+        "mean_active_macros_per_world": 0.638,
+        "mean_silenced_macros_per_world": 199.362
+      },
+      "v51_unmethylated_200_negctrl": {
+        "solve_rate": 0.43,
+        "short_solve_rate": 0.468,
+        "long16x_solve_rate": 0.442,
+        "coverage": 0.5298,
+        "selective_error": 0.00642,
+        "total_errors": 17,
+        "total_answered": 2649,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.158,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 7.216,
+        "seed_std": 0.098,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.49,
+            "long16x_solve_rate": 0.5,
+            "selective_error": 0.00344,
+            "mean_cpu_ms": 7.034
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.54,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 6.524
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.29,
+            "long16x_solve_rate": 0.3,
+            "selective_error": 0.01075,
+            "mean_cpu_ms": 10.054
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.37,
+            "long16x_solve_rate": 0.38,
+            "selective_error": 0.01477,
+            "mean_cpu_ms": 6.297
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.47,
+            "long16x_solve_rate": 0.49,
+            "selective_error": 0.00687,
+            "mean_cpu_ms": 6.169
+          }
+        ],
+        "mean_active_macros_per_world": 313.8,
+        "mean_silenced_macros_per_world": 0.0
+      },
+      "v50plus_epigenetic_24": {
+        "solve_rate": 0.714,
+        "short_solve_rate": 0.744,
+        "long16x_solve_rate": 0.734,
+        "coverage": 0.8066,
+        "selective_error": 0.00149,
+        "total_errors": 6,
+        "total_answered": 4033,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 9.608,
+        "seed_std": 0.1566,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 10.186
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00123,
+            "mean_cpu_ms": 8.226
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.87,
+            "long16x_solve_rate": 0.9,
+            "selective_error": 0.00102,
+            "mean_cpu_ms": 8.843
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.52,
+            "selective_error": 0.00681,
+            "mean_cpu_ms": 9.618
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.89,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 11.166
+          }
+        ],
+        "mean_active_macros_per_world": 0.482,
+        "mean_silenced_macros_per_world": 23.518
+      },
+      "v50plus_epigenetic_200": {
+        "solve_rate": 0.708,
+        "short_solve_rate": 0.738,
+        "long16x_solve_rate": 0.728,
+        "coverage": 0.8006,
+        "selective_error": 0.0015,
+        "total_errors": 6,
+        "total_answered": 4003,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 11.919,
+        "seed_std": 0.1569,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 11.729
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.00128,
+            "mean_cpu_ms": 13.486
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.87,
+            "long16x_solve_rate": 0.9,
+            "selective_error": 0.00102,
+            "mean_cpu_ms": 10.612
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.52,
+            "selective_error": 0.00681,
+            "mean_cpu_ms": 11.137
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.86,
+            "long16x_solve_rate": 0.89,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.633
+          }
+        ],
+        "mean_active_macros_per_world": 0.666,
+        "mean_silenced_macros_per_world": 199.334
+      },
+      "paired_v51_24_minus_v50_no_macros": {
+        "mean_diff": -0.016,
+        "std_diff": 0.2233,
+        "lcb95": -0.052,
+        "ucb95": 0.02
+      },
+      "paired_v51_200_minus_v50_no_macros": {
+        "mean_diff": -0.012,
+        "std_diff": 0.2085,
+        "lcb95": -0.044,
+        "ucb95": 0.022
+      },
+      "paired_v51_24_minus_evocausal": {
+        "mean_diff": 0.2,
+        "std_diff": 0.3216,
+        "lcb95": 0.148,
+        "ucb95": 0.256
+      },
+      "paired_v51_200_minus_evocausal": {
+        "mean_diff": 0.204,
+        "std_diff": 0.314,
+        "lcb95": 0.154,
+        "ucb95": 0.262
+      },
+      "paired_v51_200_minus_v51_24": {
+        "mean_diff": 0.004,
+        "std_diff": 0.0803,
+        "lcb95": -0.01,
+        "ucb95": 0.018
+      },
+      "paired_v51_24_minus_v51_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0569,
+        "lcb95": -0.01,
+        "ucb95": 0.01
+      },
+      "paired_v51_200_minus_v51_no_macros": {
+        "mean_diff": 0.004,
+        "std_diff": 0.0695,
+        "lcb95": -0.006,
+        "ucb95": 0.016
+      },
+      "paired_v50plus_24_minus_v50_no_macros": {
+        "mean_diff": 0.002,
+        "std_diff": 0.0348,
+        "lcb95": -0.004,
+        "ucb95": 0.008
+      },
+      "paired_v50plus_200_minus_v50_no_macros": {
+        "mean_diff": -0.004,
+        "std_diff": 0.0491,
+        "lcb95": -0.012,
+        "ucb95": 0.004
+      },
+      "paired_v51_200_minus_unmethylated_200": {
+        "mean_diff": 0.27,
+        "std_diff": 0.3451,
+        "lcb95": 0.214,
+        "ucb95": 0.326
+      }
+    },
+    "1000": {
+      "evocausal_gflownet": {
+        "solve_rate": 0.566,
+        "short_solve_rate": 0.682,
+        "long16x_solve_rate": 0.594,
+        "coverage": 0.821,
+        "selective_error": 0.00219,
+        "total_errors": 9,
+        "total_answered": 4105,
+        "worlds_with_error_total": 3,
+        "macro_used_frac": 0.014,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 39.956,
+        "seed_std": 0.059,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.65,
+            "long16x_solve_rate": 0.66,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 40.007
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.62,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 39.128
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 42.417
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.54,
+            "selective_error": 0.01124,
+            "mean_cpu_ms": 39.958
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 38.27
+          }
+        ]
+      },
+      "v50_fixed_macros": {
+        "solve_rate": 0.604,
+        "short_solve_rate": 0.732,
+        "long16x_solve_rate": 0.624,
+        "coverage": 0.8464,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4232,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.002,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 31.292,
+        "seed_std": 0.0541,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.56,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 29.99
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 27.872
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 33.852
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.54,
+            "long16x_solve_rate": 0.55,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 33.37
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.67,
+            "long16x_solve_rate": 0.69,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 31.377
+          }
+        ]
+      },
+      "v50_no_macros": {
+        "solve_rate": 0.718,
+        "short_solve_rate": 0.794,
+        "long16x_solve_rate": 0.742,
+        "coverage": 0.894,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4470,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 23.157,
+        "seed_std": 0.0421,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 24.455
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.75,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.871
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 23.18
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.935
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.79,
+            "long16x_solve_rate": 0.81,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.344
+          }
+        ]
+      },
+      "v51_no_macros": {
+        "solve_rate": 0.728,
+        "short_solve_rate": 0.81,
+        "long16x_solve_rate": 0.756,
+        "coverage": 0.9224,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4612,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 30.284,
+        "seed_std": 0.0487,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.81,
+            "long16x_solve_rate": 0.82,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 29.568
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 27.97
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.68,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 31.942
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 31.28
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.71,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 30.658
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_epigenetic_24": {
+        "solve_rate": 0.728,
+        "short_solve_rate": 0.81,
+        "long16x_solve_rate": 0.756,
+        "coverage": 0.9224,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4612,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 22.33,
+        "seed_std": 0.0487,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.81,
+            "long16x_solve_rate": 0.82,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.804
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.949
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.68,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.427
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 22.179
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.71,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 21.293
+          }
+        ],
+        "mean_active_macros_per_world": 0.542,
+        "mean_silenced_macros_per_world": 23.458
+      },
+      "v51_epigenetic_200": {
+        "solve_rate": 0.728,
+        "short_solve_rate": 0.81,
+        "long16x_solve_rate": 0.756,
+        "coverage": 0.9224,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4612,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 19.449,
+        "seed_std": 0.0487,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.81,
+            "long16x_solve_rate": 0.82,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.852
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.319
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.68,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 20.281
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.229
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.71,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 18.566
+          }
+        ],
+        "mean_active_macros_per_world": 0.638,
+        "mean_silenced_macros_per_world": 199.362
+      },
+      "v51_unmethylated_200_negctrl": {
+        "solve_rate": 0.618,
+        "short_solve_rate": 0.75,
+        "long16x_solve_rate": 0.646,
+        "coverage": 0.8746,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4373,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.13,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 19.498,
+        "seed_std": 0.0476,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.963
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.69,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.075
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.59,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.801
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.62,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.541
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 19.109
+          }
+        ],
+        "mean_active_macros_per_world": 313.8,
+        "mean_silenced_macros_per_world": 0.0
+      },
+      "v50plus_epigenetic_24": {
+        "solve_rate": 0.718,
+        "short_solve_rate": 0.794,
+        "long16x_solve_rate": 0.742,
+        "coverage": 0.894,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4470,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 16.529,
+        "seed_std": 0.0421,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 15.951
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.75,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 17.186
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 16.81
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 15.861
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.79,
+            "long16x_solve_rate": 0.81,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 16.837
+          }
+        ],
+        "mean_active_macros_per_world": 0.482,
+        "mean_silenced_macros_per_world": 23.518
+      },
+      "v50plus_epigenetic_200": {
+        "solve_rate": 0.718,
+        "short_solve_rate": 0.794,
+        "long16x_solve_rate": 0.742,
+        "coverage": 0.894,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 4470,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 17.148,
+        "seed_std": 0.0421,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 16.302
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.72,
+            "long16x_solve_rate": 0.75,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 17.419
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.74,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 16.971
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.69,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 16.93
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.79,
+            "long16x_solve_rate": 0.81,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 18.118
+          }
+        ],
+        "mean_active_macros_per_world": 0.666,
+        "mean_silenced_macros_per_world": 199.334
+      },
+      "paired_v51_24_minus_v50_no_macros": {
+        "mean_diff": 0.01,
+        "std_diff": 0.1567,
+        "lcb95": -0.016,
+        "ucb95": 0.036
+      },
+      "paired_v51_200_minus_v50_no_macros": {
+        "mean_diff": 0.01,
+        "std_diff": 0.1567,
+        "lcb95": -0.016,
+        "ucb95": 0.036
+      },
+      "paired_v51_24_minus_evocausal": {
+        "mean_diff": 0.162,
+        "std_diff": 0.3311,
+        "lcb95": 0.11,
+        "ucb95": 0.22
+      },
+      "paired_v51_200_minus_evocausal": {
+        "mean_diff": 0.162,
+        "std_diff": 0.3311,
+        "lcb95": 0.11,
+        "ucb95": 0.22
+      },
+      "paired_v51_200_minus_v51_24": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v51_24_minus_v51_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v51_200_minus_v51_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v50plus_24_minus_v50_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v50plus_200_minus_v50_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v51_200_minus_unmethylated_200": {
+        "mean_diff": 0.11,
+        "std_diff": 0.3271,
+        "lcb95": 0.06,
+        "ucb95": 0.166
+      }
+    }
+  },
+  "block2_ast_depth23_100w": {
+    "90": {
+      "evocausal_gflownet": {
+        "solve_rate": 0.268,
+        "short_solve_rate": 0.274,
+        "long16x_solve_rate": 0.3,
+        "coverage": 0.3074,
+        "selective_error": 0.00325,
+        "total_errors": 5,
+        "total_answered": 1537,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.278,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.278,
+        "seed_std": 0.1059,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.35,
+            "long16x_solve_rate": 0.4,
+            "selective_error": 0.00248,
+            "mean_cpu_ms": 2.391
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.38,
+            "long16x_solve_rate": 0.42,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.086
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.13,
+            "long16x_solve_rate": 0.15,
+            "selective_error": 0.01266,
+            "mean_cpu_ms": 2.54
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.29,
+            "long16x_solve_rate": 0.31,
+            "selective_error": 0.00612,
+            "mean_cpu_ms": 2.229
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.22,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.145
+          }
+        ]
+      },
+      "evocausal_gflownet_no_macros": {
+        "solve_rate": 0.3,
+        "short_solve_rate": 0.306,
+        "long16x_solve_rate": 0.334,
+        "coverage": 0.3414,
+        "selective_error": 0.00293,
+        "total_errors": 5,
+        "total_answered": 1707,
+        "worlds_with_error_total": 4,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 1.951,
+        "seed_std": 0.1012,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.42,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 1.988
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.35,
+            "long16x_solve_rate": 0.39,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 1.926
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.16,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.01508,
+            "mean_cpu_ms": 2.007
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.33,
+            "long16x_solve_rate": 0.35,
+            "selective_error": 0.00545,
+            "mean_cpu_ms": 2.002
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.24,
+            "long16x_solve_rate": 0.27,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 1.83
+          }
+        ]
+      },
+      "v50_fixed_macros": {
+        "solve_rate": 0.204,
+        "short_solve_rate": 0.218,
+        "long16x_solve_rate": 0.23,
+        "coverage": 0.248,
+        "selective_error": 0.01129,
+        "total_errors": 14,
+        "total_answered": 1240,
+        "worlds_with_error_total": 8,
+        "macro_used_frac": 0.21,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.239,
+        "seed_std": 0.0627,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.16,
+            "long16x_solve_rate": 0.19,
+            "selective_error": 0.03211,
+            "mean_cpu_ms": 2.114
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.25,
+            "long16x_solve_rate": 0.27,
+            "selective_error": 0.00678,
+            "mean_cpu_ms": 2.271
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.22,
+            "long16x_solve_rate": 0.25,
+            "selective_error": 0.00733,
+            "mean_cpu_ms": 2.232
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.12,
+            "long16x_solve_rate": 0.14,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.221
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.27,
+            "long16x_solve_rate": 0.3,
+            "selective_error": 0.00949,
+            "mean_cpu_ms": 2.359
+          }
+        ]
+      },
+      "v50_no_macros": {
+        "solve_rate": 0.302,
+        "short_solve_rate": 0.32,
+        "long16x_solve_rate": 0.328,
+        "coverage": 0.3486,
+        "selective_error": 0.00803,
+        "total_errors": 14,
+        "total_answered": 1743,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 1.867,
+        "seed_std": 0.0792,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.25,
+            "long16x_solve_rate": 0.27,
+            "selective_error": 0.01347,
+            "mean_cpu_ms": 1.759
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.38,
+            "long16x_solve_rate": 0.41,
+            "selective_error": 0.00469,
+            "mean_cpu_ms": 1.872
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.35,
+            "long16x_solve_rate": 0.38,
+            "selective_error": 0.00983,
+            "mean_cpu_ms": 1.927
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.22,
+            "selective_error": 0.00844,
+            "mean_cpu_ms": 1.867
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.34,
+            "long16x_solve_rate": 0.36,
+            "selective_error": 0.00532,
+            "mean_cpu_ms": 1.909
+          }
+        ]
+      },
+      "v51_no_macros": {
+        "solve_rate": 0.334,
+        "short_solve_rate": 0.346,
+        "long16x_solve_rate": 0.374,
+        "coverage": 0.3898,
+        "selective_error": 0.00513,
+        "total_errors": 10,
+        "total_answered": 1949,
+        "worlds_with_error_total": 8,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 1.954,
+        "seed_std": 0.1346,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.00169,
+            "mean_cpu_ms": 1.908
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.39,
+            "long16x_solve_rate": 0.44,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 1.947
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.3,
+            "long16x_solve_rate": 0.33,
+            "selective_error": 0.01404,
+            "mean_cpu_ms": 1.94
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.28,
+            "long16x_solve_rate": 0.31,
+            "selective_error": 0.00585,
+            "mean_cpu_ms": 2.044
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.17,
+            "long16x_solve_rate": 0.21,
+            "selective_error": 0.00962,
+            "mean_cpu_ms": 1.933
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_epigenetic_24": {
+        "solve_rate": 0.362,
+        "short_solve_rate": 0.378,
+        "long16x_solve_rate": 0.4,
+        "coverage": 0.4212,
+        "selective_error": 0.00475,
+        "total_errors": 10,
+        "total_answered": 2106,
+        "worlds_with_error_total": 8,
+        "macro_used_frac": 0.102,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.302,
+        "seed_std": 0.1274,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.00169,
+            "mean_cpu_ms": 2.415
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.44,
+            "long16x_solve_rate": 0.49,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.354
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.3,
+            "long16x_solve_rate": 0.33,
+            "selective_error": 0.01404,
+            "mean_cpu_ms": 2.129
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.34,
+            "long16x_solve_rate": 0.37,
+            "selective_error": 0.00498,
+            "mean_cpu_ms": 2.218
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.2,
+            "long16x_solve_rate": 0.23,
+            "selective_error": 0.00784,
+            "mean_cpu_ms": 2.394
+          }
+        ],
+        "mean_active_macros_per_world": 0.364,
+        "mean_silenced_macros_per_world": 23.636
+      },
+      "v51_epigenetic_200": {
+        "solve_rate": 0.354,
+        "short_solve_rate": 0.368,
+        "long16x_solve_rate": 0.4,
+        "coverage": 0.4174,
+        "selective_error": 0.00527,
+        "total_errors": 11,
+        "total_answered": 2087,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.188,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.768,
+        "seed_std": 0.1254,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.00172,
+            "mean_cpu_ms": 2.695
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.42,
+            "long16x_solve_rate": 0.48,
+            "selective_error": 0.00398,
+            "mean_cpu_ms": 2.871
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.31,
+            "long16x_solve_rate": 0.35,
+            "selective_error": 0.00804,
+            "mean_cpu_ms": 2.775
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.31,
+            "long16x_solve_rate": 0.34,
+            "selective_error": 0.00538,
+            "mean_cpu_ms": 3.021
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.2,
+            "long16x_solve_rate": 0.25,
+            "selective_error": 0.01167,
+            "mean_cpu_ms": 2.478
+          }
+        ],
+        "mean_active_macros_per_world": 0.668,
+        "mean_silenced_macros_per_world": 199.332
+      },
+      "v51_unmethylated_200_negctrl": {
+        "solve_rate": 0.152,
+        "short_solve_rate": 0.158,
+        "long16x_solve_rate": 0.164,
+        "coverage": 0.1706,
+        "selective_error": 0.00586,
+        "total_errors": 5,
+        "total_answered": 853,
+        "worlds_with_error_total": 3,
+        "macro_used_frac": 0.172,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.536,
+        "seed_std": 0.013,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.14,
+            "long16x_solve_rate": 0.15,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.551
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.16,
+            "long16x_solve_rate": 0.17,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.475
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.14,
+            "long16x_solve_rate": 0.15,
+            "selective_error": 0.00629,
+            "mean_cpu_ms": 2.624
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.17,
+            "long16x_solve_rate": 0.19,
+            "selective_error": 0.01923,
+            "mean_cpu_ms": 2.578
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.15,
+            "long16x_solve_rate": 0.16,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.45
+          }
+        ],
+        "mean_active_macros_per_world": 283.6,
+        "mean_silenced_macros_per_world": 0.0
+      },
+      "v50plus_epigenetic_24": {
+        "solve_rate": 0.314,
+        "short_solve_rate": 0.332,
+        "long16x_solve_rate": 0.34,
+        "coverage": 0.3598,
+        "selective_error": 0.00556,
+        "total_errors": 10,
+        "total_answered": 1799,
+        "worlds_with_error_total": 7,
+        "macro_used_frac": 0.074,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.45,
+        "seed_std": 0.0945,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.23,
+            "long16x_solve_rate": 0.26,
+            "selective_error": 0.00993,
+            "mean_cpu_ms": 2.482
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.41,
+            "long16x_solve_rate": 0.44,
+            "selective_error": 0.00439,
+            "mean_cpu_ms": 2.511
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.34,
+            "long16x_solve_rate": 0.36,
+            "selective_error": 0.00272,
+            "mean_cpu_ms": 2.725
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.2,
+            "long16x_solve_rate": 0.23,
+            "selective_error": 0.0081,
+            "mean_cpu_ms": 2.063
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.39,
+            "long16x_solve_rate": 0.41,
+            "selective_error": 0.00469,
+            "mean_cpu_ms": 2.47
+          }
+        ],
+        "mean_active_macros_per_world": 0.466,
+        "mean_silenced_macros_per_world": 23.534
+      },
+      "v50plus_epigenetic_200": {
+        "solve_rate": 0.328,
+        "short_solve_rate": 0.344,
+        "long16x_solve_rate": 0.352,
+        "coverage": 0.3716,
+        "selective_error": 0.00431,
+        "total_errors": 8,
+        "total_answered": 1858,
+        "worlds_with_error_total": 6,
+        "macro_used_frac": 0.116,
+        "mean_expansions": 90.0,
+        "mean_cpu_ms": 2.403,
+        "seed_std": 0.1112,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.23,
+            "long16x_solve_rate": 0.26,
+            "selective_error": 0.00993,
+            "mean_cpu_ms": 2.078
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.45,
+            "long16x_solve_rate": 0.47,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 2.728
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.34,
+            "long16x_solve_rate": 0.36,
+            "selective_error": 0.00272,
+            "mean_cpu_ms": 2.519
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.2,
+            "long16x_solve_rate": 0.23,
+            "selective_error": 0.0081,
+            "mean_cpu_ms": 2.131
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.42,
+            "long16x_solve_rate": 0.44,
+            "selective_error": 0.00439,
+            "mean_cpu_ms": 2.558
+          }
+        ],
+        "mean_active_macros_per_world": 0.718,
+        "mean_silenced_macros_per_world": 199.282
+      },
+      "paired_v51_24_minus_v50_no_macros": {
+        "mean_diff": 0.06,
+        "std_diff": 0.2137,
+        "lcb95": 0.024,
+        "ucb95": 0.094
+      },
+      "paired_v51_200_minus_v50_no_macros": {
+        "mean_diff": 0.052,
+        "std_diff": 0.2422,
+        "lcb95": 0.01,
+        "ucb95": 0.092
+      },
+      "paired_v51_24_minus_evocausal": {
+        "mean_diff": 0.094,
+        "std_diff": 0.2643,
+        "lcb95": 0.052,
+        "ucb95": 0.136
+      },
+      "paired_v51_200_minus_evocausal": {
+        "mean_diff": 0.086,
+        "std_diff": 0.2774,
+        "lcb95": 0.042,
+        "ucb95": 0.13
+      },
+      "paired_v51_24_minus_evocausal_no_macros": {
+        "mean_diff": 0.062,
+        "std_diff": 0.2407,
+        "lcb95": 0.024,
+        "ucb95": 0.1
+      },
+      "paired_v51_200_minus_evocausal_no_macros": {
+        "mean_diff": 0.054,
+        "std_diff": 0.2603,
+        "lcb95": 0.012,
+        "ucb95": 0.096
+      },
+      "paired_v51_200_minus_v51_24": {
+        "mean_diff": -0.008,
+        "std_diff": 0.0981,
+        "lcb95": -0.024,
+        "ucb95": 0.008
+      },
+      "paired_v51_24_minus_v51_no_macros": {
+        "mean_diff": 0.028,
+        "std_diff": 0.0854,
+        "lcb95": 0.014,
+        "ucb95": 0.042
+      },
+      "paired_v51_200_minus_v51_no_macros": {
+        "mean_diff": 0.02,
+        "std_diff": 0.0876,
+        "lcb95": 0.006,
+        "ucb95": 0.034
+      },
+      "paired_v50plus_24_minus_v50_no_macros": {
+        "mean_diff": 0.012,
+        "std_diff": 0.0891,
+        "lcb95": -0.002,
+        "ucb95": 0.026
+      },
+      "paired_v50plus_200_minus_v50_no_macros": {
+        "mean_diff": 0.026,
+        "std_diff": 0.1088,
+        "lcb95": 0.01,
+        "ucb95": 0.044
+      },
+      "paired_v51_200_minus_unmethylated_200": {
+        "mean_diff": 0.202,
+        "std_diff": 0.4641,
+        "lcb95": 0.124,
+        "ucb95": 0.278
+      }
+    },
+    "240": {
+      "evocausal_gflownet": {
+        "solve_rate": 0.406,
+        "short_solve_rate": 0.428,
+        "long16x_solve_rate": 0.462,
+        "coverage": 0.489,
+        "selective_error": 0.00409,
+        "total_errors": 10,
+        "total_answered": 2445,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.46,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 4.92,
+        "seed_std": 0.1558,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.59,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 5.26
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.59,
+            "selective_error": 0.00323,
+            "mean_cpu_ms": 4.609
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.15,
+            "long16x_solve_rate": 0.19,
+            "selective_error": 0.01463,
+            "mean_cpu_ms": 5.237
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.43,
+            "long16x_solve_rate": 0.49,
+            "selective_error": 0.0038,
+            "mean_cpu_ms": 4.776
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.39,
+            "long16x_solve_rate": 0.45,
+            "selective_error": 0.00637,
+            "mean_cpu_ms": 4.719
+          }
+        ]
+      },
+      "evocausal_gflownet_no_macros": {
+        "solve_rate": 0.45,
+        "short_solve_rate": 0.472,
+        "long16x_solve_rate": 0.504,
+        "coverage": 0.5274,
+        "selective_error": 0.00455,
+        "total_errors": 12,
+        "total_answered": 2637,
+        "worlds_with_error_total": 11,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 4.167,
+        "seed_std": 0.1411,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.289
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.56,
+            "long16x_solve_rate": 0.61,
+            "selective_error": 0.00158,
+            "mean_cpu_ms": 4.098
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.22,
+            "long16x_solve_rate": 0.28,
+            "selective_error": 0.01384,
+            "mean_cpu_ms": 4.095
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.46,
+            "long16x_solve_rate": 0.5,
+            "selective_error": 0.00739,
+            "mean_cpu_ms": 4.231
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.44,
+            "long16x_solve_rate": 0.5,
+            "selective_error": 0.00566,
+            "mean_cpu_ms": 4.123
+          }
+        ]
+      },
+      "v50_fixed_macros": {
+        "solve_rate": 0.38,
+        "short_solve_rate": 0.412,
+        "long16x_solve_rate": 0.426,
+        "coverage": 0.4608,
+        "selective_error": 0.00608,
+        "total_errors": 14,
+        "total_answered": 2304,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.422,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 5.462,
+        "seed_std": 0.1131,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.27,
+            "long16x_solve_rate": 0.33,
+            "selective_error": 0.01319,
+            "mean_cpu_ms": 5.029
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.48,
+            "long16x_solve_rate": 0.51,
+            "selective_error": 0.00375,
+            "mean_cpu_ms": 5.649
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.37,
+            "long16x_solve_rate": 0.42,
+            "selective_error": 0.00421,
+            "mean_cpu_ms": 5.506
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.27,
+            "long16x_solve_rate": 0.3,
+            "selective_error": 0.01223,
+            "mean_cpu_ms": 5.7
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.00169,
+            "mean_cpu_ms": 5.427
+          }
+        ]
+      },
+      "v50_no_macros": {
+        "solve_rate": 0.482,
+        "short_solve_rate": 0.514,
+        "long16x_solve_rate": 0.532,
+        "coverage": 0.5722,
+        "selective_error": 0.0035,
+        "total_errors": 10,
+        "total_answered": 2861,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 4.482,
+        "seed_std": 0.0782,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.39,
+            "long16x_solve_rate": 0.45,
+            "selective_error": 0.00594,
+            "mean_cpu_ms": 4.249
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.53,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.00164,
+            "mean_cpu_ms": 4.647
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.56,
+            "selective_error": 0.00168,
+            "mean_cpu_ms": 4.611
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.41,
+            "long16x_solve_rate": 0.45,
+            "selective_error": 0.00409,
+            "mean_cpu_ms": 4.509
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.62,
+            "selective_error": 0.00454,
+            "mean_cpu_ms": 4.395
+          }
+        ]
+      },
+      "v51_no_macros": {
+        "solve_rate": 0.486,
+        "short_solve_rate": 0.512,
+        "long16x_solve_rate": 0.54,
+        "coverage": 0.5736,
+        "selective_error": 0.00279,
+        "total_errors": 8,
+        "total_answered": 2868,
+        "worlds_with_error_total": 7,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 11.097,
+        "seed_std": 0.0885,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.64,
+            "selective_error": 0.00148,
+            "mean_cpu_ms": 12.411
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.55,
+            "long16x_solve_rate": 0.61,
+            "selective_error": 0.00309,
+            "mean_cpu_ms": 9.402
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.42,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.00612,
+            "mean_cpu_ms": 11.285
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.55,
+            "selective_error": 0.0017,
+            "mean_cpu_ms": 11.858
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.37,
+            "long16x_solve_rate": 0.44,
+            "selective_error": 0.00214,
+            "mean_cpu_ms": 10.53
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_epigenetic_24": {
+        "solve_rate": 0.488,
+        "short_solve_rate": 0.514,
+        "long16x_solve_rate": 0.544,
+        "coverage": 0.5756,
+        "selective_error": 0.00243,
+        "total_errors": 7,
+        "total_answered": 2878,
+        "worlds_with_error_total": 6,
+        "macro_used_frac": 0.112,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 14.178,
+        "seed_std": 0.0968,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00148,
+            "mean_cpu_ms": 12.291
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.64,
+            "selective_error": 0.00295,
+            "mean_cpu_ms": 15.237
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.42,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.00612,
+            "mean_cpu_ms": 14.744
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.48,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00176,
+            "mean_cpu_ms": 14.717
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.37,
+            "long16x_solve_rate": 0.44,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 13.9
+          }
+        ],
+        "mean_active_macros_per_world": 0.364,
+        "mean_silenced_macros_per_world": 23.636
+      },
+      "v51_epigenetic_200": {
+        "solve_rate": 0.484,
+        "short_solve_rate": 0.512,
+        "long16x_solve_rate": 0.54,
+        "coverage": 0.573,
+        "selective_error": 0.00244,
+        "total_errors": 7,
+        "total_answered": 2865,
+        "worlds_with_error_total": 6,
+        "macro_used_frac": 0.236,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 14.85,
+        "seed_std": 0.0814,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.64,
+            "selective_error": 0.0015,
+            "mean_cpu_ms": 14.942
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.55,
+            "long16x_solve_rate": 0.61,
+            "selective_error": 0.00306,
+            "mean_cpu_ms": 12.388
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.42,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.00612,
+            "mean_cpu_ms": 14.652
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.48,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00176,
+            "mean_cpu_ms": 16.681
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.39,
+            "long16x_solve_rate": 0.46,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 15.586
+          }
+        ],
+        "mean_active_macros_per_world": 0.668,
+        "mean_silenced_macros_per_world": 199.332
+      },
+      "v51_unmethylated_200_negctrl": {
+        "solve_rate": 0.272,
+        "short_solve_rate": 0.292,
+        "long16x_solve_rate": 0.294,
+        "coverage": 0.3176,
+        "selective_error": 0.00882,
+        "total_errors": 14,
+        "total_answered": 1588,
+        "worlds_with_error_total": 8,
+        "macro_used_frac": 0.298,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 14.934,
+        "seed_std": 0.0303,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.29,
+            "long16x_solve_rate": 0.31,
+            "selective_error": 0.0119,
+            "mean_cpu_ms": 18.195
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.31,
+            "long16x_solve_rate": 0.34,
+            "selective_error": 0.00843,
+            "mean_cpu_ms": 13.588
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.23,
+            "long16x_solve_rate": 0.24,
+            "selective_error": 0.00752,
+            "mean_cpu_ms": 13.354
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.26,
+            "long16x_solve_rate": 0.29,
+            "selective_error": 0.00639,
+            "mean_cpu_ms": 13.459
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.27,
+            "long16x_solve_rate": 0.29,
+            "selective_error": 0.00946,
+            "mean_cpu_ms": 16.072
+          }
+        ],
+        "mean_active_macros_per_world": 283.6,
+        "mean_silenced_macros_per_world": 0.0
+      },
+      "v50plus_epigenetic_24": {
+        "solve_rate": 0.506,
+        "short_solve_rate": 0.536,
+        "long16x_solve_rate": 0.558,
+        "coverage": 0.5964,
+        "selective_error": 0.00369,
+        "total_errors": 11,
+        "total_answered": 2982,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.134,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 15.264,
+        "seed_std": 0.0808,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.47,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00693,
+            "mean_cpu_ms": 15.076
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.52,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.00164,
+            "mean_cpu_ms": 16.408
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.5,
+            "long16x_solve_rate": 0.55,
+            "selective_error": 0.0017,
+            "mean_cpu_ms": 15.049
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.41,
+            "long16x_solve_rate": 0.45,
+            "selective_error": 0.00409,
+            "mean_cpu_ms": 13.062
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.63,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.00417,
+            "mean_cpu_ms": 16.725
+          }
+        ],
+        "mean_active_macros_per_world": 0.466,
+        "mean_silenced_macros_per_world": 23.534
+      },
+      "v50plus_epigenetic_200": {
+        "solve_rate": 0.518,
+        "short_solve_rate": 0.548,
+        "long16x_solve_rate": 0.568,
+        "coverage": 0.6064,
+        "selective_error": 0.0033,
+        "total_errors": 10,
+        "total_answered": 3032,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.18,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 14.997,
+        "seed_std": 0.0893,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.47,
+            "long16x_solve_rate": 0.53,
+            "selective_error": 0.00693,
+            "mean_cpu_ms": 13.13
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.62,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 16.621
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.5,
+            "long16x_solve_rate": 0.55,
+            "selective_error": 0.0017,
+            "mean_cpu_ms": 15.845
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.41,
+            "long16x_solve_rate": 0.45,
+            "selective_error": 0.00409,
+            "mean_cpu_ms": 13.703
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.69,
+            "selective_error": 0.00411,
+            "mean_cpu_ms": 15.684
+          }
+        ],
+        "mean_active_macros_per_world": 0.718,
+        "mean_silenced_macros_per_world": 199.282
+      },
+      "paired_v51_24_minus_v50_no_macros": {
+        "mean_diff": 0.006,
+        "std_diff": 0.2059,
+        "lcb95": -0.026,
+        "ucb95": 0.04
+      },
+      "paired_v51_200_minus_v50_no_macros": {
+        "mean_diff": 0.002,
+        "std_diff": 0.1938,
+        "lcb95": -0.028,
+        "ucb95": 0.034
+      },
+      "paired_v51_24_minus_evocausal": {
+        "mean_diff": 0.082,
+        "std_diff": 0.256,
+        "lcb95": 0.04,
+        "ucb95": 0.124
+      },
+      "paired_v51_200_minus_evocausal": {
+        "mean_diff": 0.078,
+        "std_diff": 0.2509,
+        "lcb95": 0.038,
+        "ucb95": 0.12
+      },
+      "paired_v51_24_minus_evocausal_no_macros": {
+        "mean_diff": 0.038,
+        "std_diff": 0.214,
+        "lcb95": 0.004,
+        "ucb95": 0.074
+      },
+      "paired_v51_200_minus_evocausal_no_macros": {
+        "mean_diff": 0.034,
+        "std_diff": 0.2109,
+        "lcb95": -0.002,
+        "ucb95": 0.072
+      },
+      "paired_v51_200_minus_v51_24": {
+        "mean_diff": -0.004,
+        "std_diff": 0.0695,
+        "lcb95": -0.016,
+        "ucb95": 0.008
+      },
+      "paired_v51_24_minus_v51_no_macros": {
+        "mean_diff": 0.002,
+        "std_diff": 0.0724,
+        "lcb95": -0.01,
+        "ucb95": 0.014
+      },
+      "paired_v51_200_minus_v51_no_macros": {
+        "mean_diff": -0.002,
+        "std_diff": 0.0778,
+        "lcb95": -0.014,
+        "ucb95": 0.01
+      },
+      "paired_v50plus_24_minus_v50_no_macros": {
+        "mean_diff": 0.024,
+        "std_diff": 0.0818,
+        "lcb95": 0.012,
+        "ucb95": 0.038
+      },
+      "paired_v50plus_200_minus_v50_no_macros": {
+        "mean_diff": 0.036,
+        "std_diff": 0.0916,
+        "lcb95": 0.022,
+        "ucb95": 0.052
+      },
+      "paired_v51_200_minus_unmethylated_200": {
+        "mean_diff": 0.212,
+        "std_diff": 0.506,
+        "lcb95": 0.13,
+        "ucb95": 0.296
+      }
+    },
+    "1000": {
+      "evocausal_gflownet": {
+        "solve_rate": 0.542,
+        "short_solve_rate": 0.596,
+        "long16x_solve_rate": 0.628,
+        "coverage": 0.7,
+        "selective_error": 0.00457,
+        "total_errors": 16,
+        "total_answered": 3500,
+        "worlds_with_error_total": 13,
+        "macro_used_frac": 0.688,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 60.29,
+        "seed_std": 0.1291,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 62.965
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.67,
+            "selective_error": 0.00397,
+            "mean_cpu_ms": 61.209
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.32,
+            "long16x_solve_rate": 0.41,
+            "selective_error": 0.01915,
+            "mean_cpu_ms": 59.308
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.65,
+            "long16x_solve_rate": 0.75,
+            "selective_error": 0.00365,
+            "mean_cpu_ms": 59.173
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.55,
+            "long16x_solve_rate": 0.63,
+            "selective_error": 0.00147,
+            "mean_cpu_ms": 58.797
+          }
+        ]
+      },
+      "evocausal_gflownet_no_macros": {
+        "solve_rate": 0.614,
+        "short_solve_rate": 0.644,
+        "long16x_solve_rate": 0.678,
+        "coverage": 0.7322,
+        "selective_error": 0.003,
+        "total_errors": 11,
+        "total_answered": 3661,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 54.152,
+        "seed_std": 0.0792,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.66,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00256,
+            "mean_cpu_ms": 58.293
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.0052,
+            "mean_cpu_ms": 52.052
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.5,
+            "long16x_solve_rate": 0.58,
+            "selective_error": 0.00472,
+            "mean_cpu_ms": 52.796
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.75,
+            "selective_error": 0.00126,
+            "mean_cpu_ms": 53.05
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.57,
+            "long16x_solve_rate": 0.62,
+            "selective_error": 0.00147,
+            "mean_cpu_ms": 54.569
+          }
+        ]
+      },
+      "v50_fixed_macros": {
+        "solve_rate": 0.582,
+        "short_solve_rate": 0.636,
+        "long16x_solve_rate": 0.67,
+        "coverage": 0.7534,
+        "selective_error": 0.00398,
+        "total_errors": 15,
+        "total_answered": 3767,
+        "worlds_with_error_total": 12,
+        "macro_used_frac": 0.74,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 65.638,
+        "seed_std": 0.0918,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.46,
+            "long16x_solve_rate": 0.59,
+            "selective_error": 0.00727,
+            "mean_cpu_ms": 62.064
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.0038,
+            "mean_cpu_ms": 67.629
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.67,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 66.162
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.54,
+            "long16x_solve_rate": 0.6,
+            "selective_error": 0.00877,
+            "mean_cpu_ms": 66.936
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.71,
+            "long16x_solve_rate": 0.79,
+            "selective_error": 0.00115,
+            "mean_cpu_ms": 65.401
+          }
+        ]
+      },
+      "v50_no_macros": {
+        "solve_rate": 0.644,
+        "short_solve_rate": 0.686,
+        "long16x_solve_rate": 0.718,
+        "coverage": 0.785,
+        "selective_error": 0.00331,
+        "total_errors": 13,
+        "total_answered": 3925,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 58.178,
+        "seed_std": 0.0764,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.004,
+            "mean_cpu_ms": 54.243
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.00244,
+            "mean_cpu_ms": 61.329
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.67,
+            "selective_error": 0.00136,
+            "mean_cpu_ms": 57.758
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00693,
+            "mean_cpu_ms": 58.196
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.75,
+            "long16x_solve_rate": 0.82,
+            "selective_error": 0.00223,
+            "mean_cpu_ms": 59.365
+          }
+        ]
+      },
+      "v51_no_macros": {
+        "solve_rate": 0.632,
+        "short_solve_rate": 0.67,
+        "long16x_solve_rate": 0.712,
+        "coverage": 0.7848,
+        "selective_error": 0.00306,
+        "total_errors": 12,
+        "total_answered": 3924,
+        "worlds_with_error_total": 11,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 60.021,
+        "seed_std": 0.0277,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.00507,
+            "mean_cpu_ms": 60.156
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00248,
+            "mean_cpu_ms": 61.61
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.69,
+            "selective_error": 0.00265,
+            "mean_cpu_ms": 58.94
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.67,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00127,
+            "mean_cpu_ms": 60.436
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.00382,
+            "mean_cpu_ms": 58.961
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_epigenetic_24": {
+        "solve_rate": 0.632,
+        "short_solve_rate": 0.67,
+        "long16x_solve_rate": 0.712,
+        "coverage": 0.7848,
+        "selective_error": 0.00306,
+        "total_errors": 12,
+        "total_answered": 3924,
+        "worlds_with_error_total": 11,
+        "macro_used_frac": 0.09,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 52.815,
+        "seed_std": 0.0277,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.00507,
+            "mean_cpu_ms": 55.765
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00248,
+            "mean_cpu_ms": 51.383
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.69,
+            "selective_error": 0.00265,
+            "mean_cpu_ms": 52.178
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.67,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00127,
+            "mean_cpu_ms": 52.382
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.00382,
+            "mean_cpu_ms": 52.368
+          }
+        ],
+        "mean_active_macros_per_world": 0.364,
+        "mean_silenced_macros_per_world": 23.636
+      },
+      "v51_epigenetic_200": {
+        "solve_rate": 0.632,
+        "short_solve_rate": 0.67,
+        "long16x_solve_rate": 0.712,
+        "coverage": 0.7848,
+        "selective_error": 0.00306,
+        "total_errors": 12,
+        "total_answered": 3924,
+        "worlds_with_error_total": 11,
+        "macro_used_frac": 0.244,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 46.28,
+        "seed_std": 0.0277,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.61,
+            "long16x_solve_rate": 0.7,
+            "selective_error": 0.00507,
+            "mean_cpu_ms": 48.438
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00248,
+            "mean_cpu_ms": 46.676
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.69,
+            "selective_error": 0.00265,
+            "mean_cpu_ms": 45.314
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.67,
+            "long16x_solve_rate": 0.73,
+            "selective_error": 0.00127,
+            "mean_cpu_ms": 45.164
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.64,
+            "long16x_solve_rate": 0.71,
+            "selective_error": 0.00382,
+            "mean_cpu_ms": 45.809
+          }
+        ],
+        "mean_active_macros_per_world": 0.668,
+        "mean_silenced_macros_per_world": 199.332
+      },
+      "v51_unmethylated_200_negctrl": {
+        "solve_rate": 0.528,
+        "short_solve_rate": 0.594,
+        "long16x_solve_rate": 0.602,
+        "coverage": 0.7026,
+        "selective_error": 0.00655,
+        "total_errors": 23,
+        "total_answered": 3513,
+        "worlds_with_error_total": 16,
+        "macro_used_frac": 0.712,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 37.49,
+        "seed_std": 0.0779,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.56,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00524,
+            "mean_cpu_ms": 39.851
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00538,
+            "mean_cpu_ms": 40.376
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.51,
+            "long16x_solve_rate": 0.57,
+            "selective_error": 0.00617,
+            "mean_cpu_ms": 35.282
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00402,
+            "mean_cpu_ms": 39.544
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.4,
+            "long16x_solve_rate": 0.49,
+            "selective_error": 0.01305,
+            "mean_cpu_ms": 32.395
+          }
+        ],
+        "mean_active_macros_per_world": 283.6,
+        "mean_silenced_macros_per_world": 0.0
+      },
+      "v50plus_epigenetic_24": {
+        "solve_rate": 0.646,
+        "short_solve_rate": 0.686,
+        "long16x_solve_rate": 0.72,
+        "coverage": 0.785,
+        "selective_error": 0.00306,
+        "total_errors": 12,
+        "total_answered": 3925,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.162,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 23.914,
+        "seed_std": 0.0799,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.004,
+            "mean_cpu_ms": 22.721
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.00244,
+            "mean_cpu_ms": 24.706
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.67,
+            "selective_error": 0.00136,
+            "mean_cpu_ms": 24.392
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00693,
+            "mean_cpu_ms": 23.621
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.76,
+            "long16x_solve_rate": 0.83,
+            "selective_error": 0.00111,
+            "mean_cpu_ms": 24.13
+          }
+        ],
+        "mean_active_macros_per_world": 0.466,
+        "mean_silenced_macros_per_world": 23.534
+      },
+      "v50plus_epigenetic_200": {
+        "solve_rate": 0.646,
+        "short_solve_rate": 0.686,
+        "long16x_solve_rate": 0.72,
+        "coverage": 0.785,
+        "selective_error": 0.00306,
+        "total_errors": 12,
+        "total_answered": 3925,
+        "worlds_with_error_total": 9,
+        "macro_used_frac": 0.208,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 23.375,
+        "seed_std": 0.0799,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.58,
+            "long16x_solve_rate": 0.68,
+            "selective_error": 0.004,
+            "mean_cpu_ms": 22.606
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.7,
+            "long16x_solve_rate": 0.77,
+            "selective_error": 0.00244,
+            "mean_cpu_ms": 24.21
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.6,
+            "long16x_solve_rate": 0.67,
+            "selective_error": 0.00136,
+            "mean_cpu_ms": 23.816
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.59,
+            "long16x_solve_rate": 0.65,
+            "selective_error": 0.00693,
+            "mean_cpu_ms": 22.97
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.76,
+            "long16x_solve_rate": 0.83,
+            "selective_error": 0.00111,
+            "mean_cpu_ms": 23.275
+          }
+        ],
+        "mean_active_macros_per_world": 0.718,
+        "mean_silenced_macros_per_world": 199.282
+      },
+      "paired_v51_24_minus_v50_no_macros": {
+        "mean_diff": -0.012,
+        "std_diff": 0.1677,
+        "lcb95": -0.04,
+        "ucb95": 0.014
+      },
+      "paired_v51_200_minus_v50_no_macros": {
+        "mean_diff": -0.012,
+        "std_diff": 0.1677,
+        "lcb95": -0.04,
+        "ucb95": 0.014
+      },
+      "paired_v51_24_minus_evocausal": {
+        "mean_diff": 0.09,
+        "std_diff": 0.2501,
+        "lcb95": 0.052,
+        "ucb95": 0.134
+      },
+      "paired_v51_200_minus_evocausal": {
+        "mean_diff": 0.09,
+        "std_diff": 0.2501,
+        "lcb95": 0.052,
+        "ucb95": 0.134
+      },
+      "paired_v51_24_minus_evocausal_no_macros": {
+        "mean_diff": 0.018,
+        "std_diff": 0.1909,
+        "lcb95": -0.012,
+        "ucb95": 0.048
+      },
+      "paired_v51_200_minus_evocausal_no_macros": {
+        "mean_diff": 0.018,
+        "std_diff": 0.1909,
+        "lcb95": -0.012,
+        "ucb95": 0.048
+      },
+      "paired_v51_200_minus_v51_24": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v51_24_minus_v51_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v51_200_minus_v51_no_macros": {
+        "mean_diff": 0.0,
+        "std_diff": 0.0,
+        "lcb95": 0.0,
+        "ucb95": 0.0
+      },
+      "paired_v50plus_24_minus_v50_no_macros": {
+        "mean_diff": 0.002,
+        "std_diff": 0.02,
+        "lcb95": 0.0,
+        "ucb95": 0.006
+      },
+      "paired_v50plus_200_minus_v50_no_macros": {
+        "mean_diff": 0.002,
+        "std_diff": 0.02,
+        "lcb95": 0.0,
+        "ucb95": 0.006
+      },
+      "paired_v51_200_minus_unmethylated_200": {
+        "mean_diff": 0.104,
+        "std_diff": 0.3405,
+        "lcb95": 0.046,
+        "ucb95": 0.162
+      }
+    }
+  },
+  "block4b_oog_100w_5000q": {
+    "v51_epigenetic_24": {
+      "solve_rate": 0.0,
+      "short_solve_rate": 0.0,
+      "long16x_solve_rate": 0.0,
+      "coverage": 0.0,
+      "selective_error": 0.0,
+      "total_errors": 0,
+      "total_answered": 0,
+      "worlds_with_error_total": 0,
+      "macro_used_frac": 0.0,
+      "mean_expansions": 240.0,
+      "mean_cpu_ms": 2.34,
+      "seed_std": 0.0,
+      "per_seed": [
+        {
+          "seed": 101,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.36
+        },
+        {
+          "seed": 202,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.352
+        },
+        {
+          "seed": 303,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.264
+        },
+        {
+          "seed": 404,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.312
+        },
+        {
+          "seed": 505,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.413
+        }
+      ],
+      "mean_active_macros_per_world": 0.054,
+      "mean_silenced_macros_per_world": 23.946
+    },
+    "v51_epigenetic_200": {
+      "solve_rate": 0.0,
+      "short_solve_rate": 0.0,
+      "long16x_solve_rate": 0.0,
+      "coverage": 0.0,
+      "selective_error": 0.0,
+      "total_errors": 0,
+      "total_answered": 0,
+      "worlds_with_error_total": 0,
+      "macro_used_frac": 0.0,
+      "mean_expansions": 240.0,
+      "mean_cpu_ms": 2.246,
+      "seed_std": 0.0,
+      "per_seed": [
+        {
+          "seed": 101,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.474
+        },
+        {
+          "seed": 202,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.169
+        },
+        {
+          "seed": 303,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.125
+        },
+        {
+          "seed": 404,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.218
+        },
+        {
+          "seed": 505,
+          "solve_rate": 0.0,
+          "long16x_solve_rate": 0.0,
+          "selective_error": 0.0,
+          "mean_cpu_ms": 2.243
+        }
+      ],
+      "mean_active_macros_per_world": 0.17,
+      "mean_silenced_macros_per_world": 199.83
+    }
+  },
+  "block4c_poisoned_100w": {
+    "240": {
+      "v51_24_poisoned_eps25": {
+        "solve_rate": 0.02,
+        "short_solve_rate": 0.02,
+        "long16x_solve_rate": 0.02,
+        "coverage": 0.02,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 100,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 3.108,
+        "seed_std": 0.0,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.061
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.277
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.047
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.096
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.059
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_200_poisoned_eps25": {
+        "solve_rate": 0.02,
+        "short_solve_rate": 0.02,
+        "long16x_solve_rate": 0.02,
+        "coverage": 0.02,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 100,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 3.23,
+        "seed_std": 0.0,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.112
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.544
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.155
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.099
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.242
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 200.0
+      },
+      "v51_24_poisoned_no_eps": {
+        "solve_rate": 0.002,
+        "short_solve_rate": 0.002,
+        "long16x_solve_rate": 0.002,
+        "coverage": 0.002,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 10,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 240.0,
+        "mean_cpu_ms": 3.673,
+        "seed_std": 0.0045,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.0,
+            "long16x_solve_rate": 0.0,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.646
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.0,
+            "long16x_solve_rate": 0.0,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 4.151
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.01,
+            "long16x_solve_rate": 0.01,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.677
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.0,
+            "long16x_solve_rate": 0.0,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.517
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.0,
+            "long16x_solve_rate": 0.0,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 3.376
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "paired_eps25_minus_no_eps": {
+        "mean_diff": 0.018,
+        "std_diff": 0.1274,
+        "lcb95": 0.0,
+        "ucb95": 0.04
+      }
+    },
+    "1000": {
+      "v51_24_poisoned_eps25": {
+        "solve_rate": 0.192,
+        "short_solve_rate": 0.202,
+        "long16x_solve_rate": 0.202,
+        "coverage": 0.256,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 1280,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 12.448,
+        "seed_std": 0.0045,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.2,
+            "long16x_solve_rate": 0.21,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.418
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 13.184
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.539
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.117
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 11.981
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "v51_200_poisoned_eps25": {
+        "solve_rate": 0.192,
+        "short_solve_rate": 0.202,
+        "long16x_solve_rate": 0.202,
+        "coverage": 0.256,
+        "selective_error": 0.0,
+        "total_errors": 0,
+        "total_answered": 1280,
+        "worlds_with_error_total": 0,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 12.312,
+        "seed_std": 0.0045,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.2,
+            "long16x_solve_rate": 0.21,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.217
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.928
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.422
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 12.234
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.19,
+            "long16x_solve_rate": 0.2,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 11.761
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 200.0
+      },
+      "v51_24_poisoned_no_eps": {
+        "solve_rate": 0.022,
+        "short_solve_rate": 0.024,
+        "long16x_solve_rate": 0.03,
+        "coverage": 0.0436,
+        "selective_error": 0.07798,
+        "total_errors": 17,
+        "total_answered": 218,
+        "worlds_with_error_total": 10,
+        "macro_used_frac": 0.0,
+        "mean_expansions": 1000.0,
+        "mean_cpu_ms": 15.54,
+        "seed_std": 0.0148,
+        "per_seed": [
+          {
+            "seed": 101,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.03,
+            "selective_error": 0.12,
+            "mean_cpu_ms": 15.295
+          },
+          {
+            "seed": 202,
+            "solve_rate": 0.02,
+            "long16x_solve_rate": 0.02,
+            "selective_error": 0.0,
+            "mean_cpu_ms": 17.168
+          },
+          {
+            "seed": 303,
+            "solve_rate": 0.04,
+            "long16x_solve_rate": 0.05,
+            "selective_error": 0.04412,
+            "mean_cpu_ms": 16.026
+          },
+          {
+            "seed": 404,
+            "solve_rate": 0.0,
+            "long16x_solve_rate": 0.01,
+            "selective_error": 0.15,
+            "mean_cpu_ms": 14.461
+          },
+          {
+            "seed": 505,
+            "solve_rate": 0.03,
+            "long16x_solve_rate": 0.04,
+            "selective_error": 0.08333,
+            "mean_cpu_ms": 14.75
+          }
+        ],
+        "mean_active_macros_per_world": 0.0,
+        "mean_silenced_macros_per_world": 24.0
+      },
+      "paired_eps25_minus_no_eps": {
+        "mean_diff": 0.17,
+        "std_diff": 0.3807,
+        "lcb95": 0.11,
+        "ucb95": 0.236
+      }
+    }
+  },
+  "reserved_seeds_validation": {
+    "avisos": {
+      "90": {
+        "v51_no_macros": {
+          "solve_rate": 0.6767,
+          "short_solve_rate": 0.6967,
+          "long16x_solve_rate": 0.7,
+          "coverage": 0.759,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2277,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 90.0,
+          "mean_cpu_ms": 1.581,
+          "seed_std": 0.0462,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.67,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.648
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.73,
+              "long16x_solve_rate": 0.76,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.597
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.67,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.497
+            }
+          ],
+          "mean_active_macros_per_world": 0.0,
+          "mean_silenced_macros_per_world": 24.0
+        },
+        "v51_epigenetic_24": {
+          "solve_rate": 0.6767,
+          "short_solve_rate": 0.7,
+          "long16x_solve_rate": 0.7067,
+          "coverage": 0.7573,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2272,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 90.0,
+          "mean_cpu_ms": 1.836,
+          "seed_std": 0.0473,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.66,
+              "long16x_solve_rate": 0.7,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.741
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.73,
+              "long16x_solve_rate": 0.76,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.79
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.64,
+              "long16x_solve_rate": 0.66,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.976
+            }
+          ],
+          "mean_active_macros_per_world": 0.383,
+          "mean_silenced_macros_per_world": 23.617
+        },
+        "v51_epigenetic_200": {
+          "solve_rate": 0.6833,
+          "short_solve_rate": 0.7067,
+          "long16x_solve_rate": 0.7067,
+          "coverage": 0.758,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2274,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0033,
+          "mean_expansions": 90.0,
+          "mean_cpu_ms": 2.08,
+          "seed_std": 0.0577,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.68,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 2.117
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.75,
+              "long16x_solve_rate": 0.77,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 2.178
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.67,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 1.945
+            }
+          ],
+          "mean_active_macros_per_world": 0.583,
+          "mean_silenced_macros_per_world": 199.417
+        },
+        "paired_24_minus_no_macros": {
+          "mean_diff": 0.0,
+          "std_diff": 0.0474,
+          "lcb95": -0.0067,
+          "ucb95": 0.0067
+        },
+        "paired_200_minus_24": {
+          "mean_diff": 0.0067,
+          "std_diff": 0.0945,
+          "lcb95": -0.0067,
+          "ucb95": 0.0233
+        }
+      },
+      "240": {
+        "v51_no_macros": {
+          "solve_rate": 0.75,
+          "short_solve_rate": 0.8067,
+          "long16x_solve_rate": 0.78,
+          "coverage": 0.8883,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2665,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 240.0,
+          "mean_cpu_ms": 3.0,
+          "seed_std": 0.0608,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.79,
+              "long16x_solve_rate": 0.8,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 2.942
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.78,
+              "long16x_solve_rate": 0.82,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.017
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.68,
+              "long16x_solve_rate": 0.72,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.042
+            }
+          ],
+          "mean_active_macros_per_world": 0.0,
+          "mean_silenced_macros_per_world": 24.0
+        },
+        "v51_epigenetic_24": {
+          "solve_rate": 0.7567,
+          "short_solve_rate": 0.8067,
+          "long16x_solve_rate": 0.7833,
+          "coverage": 0.8863,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2659,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 240.0,
+          "mean_cpu_ms": 3.609,
+          "seed_std": 0.0586,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.8,
+              "long16x_solve_rate": 0.81,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.646
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.78,
+              "long16x_solve_rate": 0.82,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.412
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.69,
+              "long16x_solve_rate": 0.72,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.769
+            }
+          ],
+          "mean_active_macros_per_world": 0.383,
+          "mean_silenced_macros_per_world": 23.617
+        },
+        "v51_epigenetic_200": {
+          "solve_rate": 0.76,
+          "short_solve_rate": 0.8067,
+          "long16x_solve_rate": 0.7867,
+          "coverage": 0.8843,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2653,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 240.0,
+          "mean_cpu_ms": 3.746,
+          "seed_std": 0.0693,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.8,
+              "long16x_solve_rate": 0.81,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.774
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.8,
+              "long16x_solve_rate": 0.83,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 4.101
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.68,
+              "long16x_solve_rate": 0.72,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.364
+            }
+          ],
+          "mean_active_macros_per_world": 0.583,
+          "mean_silenced_macros_per_world": 199.417
+        },
+        "paired_24_minus_no_macros": {
+          "mean_diff": 0.0067,
+          "std_diff": 0.0667,
+          "lcb95": -0.0033,
+          "ucb95": 0.0167
+        },
+        "paired_200_minus_24": {
+          "mean_diff": 0.0033,
+          "std_diff": 0.0748,
+          "lcb95": -0.01,
+          "ucb95": 0.0167
+        }
+      },
+      "1000": {
+        "v51_no_macros": {
+          "solve_rate": 0.73,
+          "short_solve_rate": 0.8033,
+          "long16x_solve_rate": 0.7633,
+          "coverage": 0.9303,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2791,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 1000.0,
+          "mean_cpu_ms": 15.964,
+          "seed_std": 0.0458,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.78,
+              "long16x_solve_rate": 0.8,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 16.034
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.72,
+              "long16x_solve_rate": 0.76,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 16.719
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.69,
+              "long16x_solve_rate": 0.73,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 15.14
+            }
+          ],
+          "mean_active_macros_per_world": 0.0,
+          "mean_silenced_macros_per_world": 24.0
+        },
+        "v51_epigenetic_24": {
+          "solve_rate": 0.73,
+          "short_solve_rate": 0.8033,
+          "long16x_solve_rate": 0.7633,
+          "coverage": 0.9303,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2791,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 1000.0,
+          "mean_cpu_ms": 27.124,
+          "seed_std": 0.0458,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.78,
+              "long16x_solve_rate": 0.8,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 26.439
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.72,
+              "long16x_solve_rate": 0.76,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 27.701
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.69,
+              "long16x_solve_rate": 0.73,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 27.232
+            }
+          ],
+          "mean_active_macros_per_world": 0.383,
+          "mean_silenced_macros_per_world": 23.617
+        },
+        "v51_epigenetic_200": {
+          "solve_rate": 0.73,
+          "short_solve_rate": 0.8033,
+          "long16x_solve_rate": 0.7633,
+          "coverage": 0.9303,
+          "selective_error": 0.0,
+          "total_errors": 0,
+          "total_answered": 2791,
+          "worlds_with_error_total": 0,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 1000.0,
+          "mean_cpu_ms": 24.991,
+          "seed_std": 0.0458,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.78,
+              "long16x_solve_rate": 0.8,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 24.481
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.72,
+              "long16x_solve_rate": 0.76,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 26.648
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.69,
+              "long16x_solve_rate": 0.73,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 23.845
+            }
+          ],
+          "mean_active_macros_per_world": 0.583,
+          "mean_silenced_macros_per_world": 199.417
+        },
+        "paired_24_minus_no_macros": {
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "lcb95": 0.0,
+          "ucb95": 0.0
+        },
+        "paired_200_minus_24": {
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "lcb95": 0.0,
+          "ucb95": 0.0
+        }
+      }
+    },
+    "ast_d23": {
+      "90": {
+        "v51_no_macros": {
+          "solve_rate": 0.3033,
+          "short_solve_rate": 0.3233,
+          "long16x_solve_rate": 0.3333,
+          "coverage": 0.3587,
+          "selective_error": 0.00186,
+          "total_errors": 2,
+          "total_answered": 1076,
+          "worlds_with_error_total": 2,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 90.0,
+          "mean_cpu_ms": 2.747,
+          "seed_std": 0.0551,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.34,
+              "long16x_solve_rate": 0.37,
+              "selective_error": 0.00485,
+              "mean_cpu_ms": 2.576
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.24,
+              "long16x_solve_rate": 0.27,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 2.879
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.33,
+              "long16x_solve_rate": 0.36,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 2.785
+            }
+          ],
+          "mean_active_macros_per_world": 0.0,
+          "mean_silenced_macros_per_world": 24.0
+        },
+        "v51_epigenetic_24": {
+          "solve_rate": 0.3533,
+          "short_solve_rate": 0.37,
+          "long16x_solve_rate": 0.3867,
+          "coverage": 0.408,
+          "selective_error": 0.00082,
+          "total_errors": 1,
+          "total_answered": 1224,
+          "worlds_with_error_total": 1,
+          "macro_used_frac": 0.1367,
+          "mean_expansions": 90.0,
+          "mean_cpu_ms": 3.604,
+          "seed_std": 0.0907,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.42,
+              "long16x_solve_rate": 0.46,
+              "selective_error": 0.00204,
+              "mean_cpu_ms": 3.394
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.25,
+              "long16x_solve_rate": 0.28,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.878
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.39,
+              "long16x_solve_rate": 0.42,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.54
+            }
+          ],
+          "mean_active_macros_per_world": 0.36,
+          "mean_silenced_macros_per_world": 23.64
+        },
+        "v51_epigenetic_200": {
+          "solve_rate": 0.37,
+          "short_solve_rate": 0.3867,
+          "long16x_solve_rate": 0.4033,
+          "coverage": 0.428,
+          "selective_error": 0.00234,
+          "total_errors": 3,
+          "total_answered": 1284,
+          "worlds_with_error_total": 2,
+          "macro_used_frac": 0.1967,
+          "mean_expansions": 90.0,
+          "mean_cpu_ms": 4.961,
+          "seed_std": 0.0755,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.45,
+              "long16x_solve_rate": 0.49,
+              "selective_error": 0.00192,
+              "mean_cpu_ms": 5.816
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.3,
+              "long16x_solve_rate": 0.33,
+              "selective_error": 0.00567,
+              "mean_cpu_ms": 5.725
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.36,
+              "long16x_solve_rate": 0.39,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 3.341
+            }
+          ],
+          "mean_active_macros_per_world": 0.597,
+          "mean_silenced_macros_per_world": 199.403
+        },
+        "paired_24_minus_no_macros": {
+          "mean_diff": 0.05,
+          "std_diff": 0.1371,
+          "lcb95": 0.03,
+          "ucb95": 0.0733
+        },
+        "paired_200_minus_24": {
+          "mean_diff": 0.0167,
+          "std_diff": 0.1526,
+          "lcb95": -0.0067,
+          "ucb95": 0.0433
+        }
+      },
+      "240": {
+        "v51_no_macros": {
+          "solve_rate": 0.49,
+          "short_solve_rate": 0.52,
+          "long16x_solve_rate": 0.5367,
+          "coverage": 0.58,
+          "selective_error": 0.00287,
+          "total_errors": 5,
+          "total_answered": 1740,
+          "worlds_with_error_total": 4,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 240.0,
+          "mean_cpu_ms": 8.481,
+          "seed_std": 0.0964,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.56,
+              "long16x_solve_rate": 0.61,
+              "selective_error": 0.00301,
+              "mean_cpu_ms": 8.552
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.38,
+              "long16x_solve_rate": 0.41,
+              "selective_error": 0.00444,
+              "mean_cpu_ms": 8.982
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.53,
+              "long16x_solve_rate": 0.59,
+              "selective_error": 0.0016,
+              "mean_cpu_ms": 7.909
+            }
+          ],
+          "mean_active_macros_per_world": 0.0,
+          "mean_silenced_macros_per_world": 24.0
+        },
+        "v51_epigenetic_24": {
+          "solve_rate": 0.4933,
+          "short_solve_rate": 0.53,
+          "long16x_solve_rate": 0.54,
+          "coverage": 0.5867,
+          "selective_error": 0.00284,
+          "total_errors": 5,
+          "total_answered": 1760,
+          "worlds_with_error_total": 4,
+          "macro_used_frac": 0.15,
+          "mean_expansions": 240.0,
+          "mean_cpu_ms": 9.546,
+          "seed_std": 0.0987,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.56,
+              "long16x_solve_rate": 0.61,
+              "selective_error": 0.00296,
+              "mean_cpu_ms": 9.651
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.38,
+              "long16x_solve_rate": 0.41,
+              "selective_error": 0.00444,
+              "mean_cpu_ms": 8.818
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.54,
+              "long16x_solve_rate": 0.6,
+              "selective_error": 0.00157,
+              "mean_cpu_ms": 10.169
+            }
+          ],
+          "mean_active_macros_per_world": 0.36,
+          "mean_silenced_macros_per_world": 23.64
+        },
+        "v51_epigenetic_200": {
+          "solve_rate": 0.5133,
+          "short_solve_rate": 0.55,
+          "long16x_solve_rate": 0.56,
+          "coverage": 0.603,
+          "selective_error": 0.00166,
+          "total_errors": 3,
+          "total_answered": 1809,
+          "worlds_with_error_total": 3,
+          "macro_used_frac": 0.2333,
+          "mean_expansions": 240.0,
+          "mean_cpu_ms": 9.23,
+          "seed_std": 0.0666,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.57,
+              "long16x_solve_rate": 0.62,
+              "selective_error": 0.00292,
+              "mean_cpu_ms": 9.757
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.44,
+              "long16x_solve_rate": 0.47,
+              "selective_error": 0.0,
+              "mean_cpu_ms": 9.317
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.53,
+              "long16x_solve_rate": 0.59,
+              "selective_error": 0.0016,
+              "mean_cpu_ms": 8.615
+            }
+          ],
+          "mean_active_macros_per_world": 0.597,
+          "mean_silenced_macros_per_world": 199.403
+        },
+        "paired_24_minus_no_macros": {
+          "mean_diff": 0.0033,
+          "std_diff": 0.1004,
+          "lcb95": -0.0133,
+          "ucb95": 0.02
+        },
+        "paired_200_minus_24": {
+          "mean_diff": 0.02,
+          "std_diff": 0.0926,
+          "lcb95": 0.0067,
+          "ucb95": 0.0367
+        }
+      },
+      "1000": {
+        "v51_no_macros": {
+          "solve_rate": 0.6167,
+          "short_solve_rate": 0.67,
+          "long16x_solve_rate": 0.6967,
+          "coverage": 0.781,
+          "selective_error": 0.00341,
+          "total_errors": 8,
+          "total_answered": 2343,
+          "worlds_with_error_total": 6,
+          "macro_used_frac": 0.0,
+          "mean_expansions": 1000.0,
+          "mean_cpu_ms": 30.178,
+          "seed_std": 0.0306,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.61,
+              "long16x_solve_rate": 0.71,
+              "selective_error": 0.00374,
+              "mean_cpu_ms": 29.455
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.59,
+              "long16x_solve_rate": 0.66,
+              "selective_error": 0.00397,
+              "mean_cpu_ms": 30.758
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.72,
+              "selective_error": 0.00254,
+              "mean_cpu_ms": 30.322
+            }
+          ],
+          "mean_active_macros_per_world": 0.0,
+          "mean_silenced_macros_per_world": 24.0
+        },
+        "v51_epigenetic_24": {
+          "solve_rate": 0.6167,
+          "short_solve_rate": 0.67,
+          "long16x_solve_rate": 0.6967,
+          "coverage": 0.781,
+          "selective_error": 0.00341,
+          "total_errors": 8,
+          "total_answered": 2343,
+          "worlds_with_error_total": 6,
+          "macro_used_frac": 0.09,
+          "mean_expansions": 1000.0,
+          "mean_cpu_ms": 27.644,
+          "seed_std": 0.0306,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.61,
+              "long16x_solve_rate": 0.71,
+              "selective_error": 0.00374,
+              "mean_cpu_ms": 26.946
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.59,
+              "long16x_solve_rate": 0.66,
+              "selective_error": 0.00397,
+              "mean_cpu_ms": 27.921
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.72,
+              "selective_error": 0.00254,
+              "mean_cpu_ms": 28.065
+            }
+          ],
+          "mean_active_macros_per_world": 0.36,
+          "mean_silenced_macros_per_world": 23.64
+        },
+        "v51_epigenetic_200": {
+          "solve_rate": 0.6167,
+          "short_solve_rate": 0.67,
+          "long16x_solve_rate": 0.6967,
+          "coverage": 0.781,
+          "selective_error": 0.00341,
+          "total_errors": 8,
+          "total_answered": 2343,
+          "worlds_with_error_total": 6,
+          "macro_used_frac": 0.16,
+          "mean_expansions": 1000.0,
+          "mean_cpu_ms": 26.458,
+          "seed_std": 0.0306,
+          "per_seed": [
+            {
+              "seed": 606,
+              "solve_rate": 0.61,
+              "long16x_solve_rate": 0.71,
+              "selective_error": 0.00374,
+              "mean_cpu_ms": 26.334
+            },
+            {
+              "seed": 707,
+              "solve_rate": 0.59,
+              "long16x_solve_rate": 0.66,
+              "selective_error": 0.00397,
+              "mean_cpu_ms": 26.989
+            },
+            {
+              "seed": 808,
+              "solve_rate": 0.65,
+              "long16x_solve_rate": 0.72,
+              "selective_error": 0.00254,
+              "mean_cpu_ms": 26.05
+            }
+          ],
+          "mean_active_macros_per_world": 0.597,
+          "mean_silenced_macros_per_world": 199.403
+        },
+        "paired_24_minus_no_macros": {
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "lcb95": 0.0,
+          "ucb95": 0.0
+        },
+        "paired_200_minus_24": {
+          "mean_diff": 0.0,
+          "std_diff": 0.0,
+          "lcb95": 0.0,
+          "ucb95": 0.0
+        }
+      }
+    }
+  },
+  "dynamic_autosilencing": {
+    "n_seeds": 5,
+    "all_self_silenced": true,
+    "total_fires_after_silence": 0,
+    "mean_steps_to_silence": 5.6,
+    "per_seed": [
+      {
+        "seed": 101,
+        "decoy_macro_id": "ES1_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+        "silenced_at_step": 4,
+        "final_negative_methylation": 1,
+        "final_self_silenced": true,
+        "fires_after_silence": 0
+      },
+      {
+        "seed": 202,
+        "decoy_macro_id": "ES1_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+        "silenced_at_step": 6,
+        "final_negative_methylation": 1,
+        "final_self_silenced": true,
+        "fires_after_silence": 0
+      },
+      {
+        "seed": 303,
+        "decoy_macro_id": "ES1_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+        "silenced_at_step": 4,
+        "final_negative_methylation": 1,
+        "final_self_silenced": true,
+        "fires_after_silence": 0
+      },
+      {
+        "seed": 404,
+        "decoy_macro_id": "ES2_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+        "silenced_at_step": 10,
+        "final_negative_methylation": 1,
+        "final_self_silenced": true,
+        "fires_after_silence": 0
+      },
+      {
+        "seed": 505,
+        "decoy_macro_id": "ES3_S3_IF_S0_GE2_SEQ_CLR0_XOR1_ELSE_INC0",
+        "silenced_at_step": 4,
+        "final_negative_methylation": 1,
+        "final_self_silenced": true,
+        "fires_after_silence": 0
+      }
+    ]
+  },
+  "telemetry": {
+    "wall_time_sec": 356.61,
+    "peak_rss_mb": 172.113,
+    "energy_joules": "desconocido",
+    "zero_external_crates": true,
+    "zero_pip_deps": true,
+    "zero_backprop": true,
+    "zero_wt_transport": true,
+    "zero_test_leakage": true
+  }
+}

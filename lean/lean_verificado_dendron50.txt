@@ -1,0 +1,87 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: Dendron50.lean
+ExitCode: 0
+DeclaredTheorems: 71
+PrintedAxiomAudits: 71
+NegativeControlsRejected: 5/5
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'Dendron50.perceptron_cannot_compute_xor' depends on axioms: [propext, Quot.sound]
+'Dendron50.single_dcaap_branch_computes_xor' depends on axioms: [propext, Quot.sound]
+'Dendron50.branchDrive_ones_eq_countTrue' depends on axioms: [propext, Quot.sound]
+'Dendron50.single_dcaap_branch_exact_threshold' depends on axioms: [propext, Quot.sound]
+'Dendron50.single_dcaap_branch_exact_interval' depends on axioms: [propext, Quot.sound]
+'Dendron50.countTrue_le_length' depends on axioms: [propext, Quot.sound]
+'Dendron50.parityBool_eq_countTrue_mod2' depends on axioms: [propext, Quot.sound]
+'Dendron50.single_dendron_computes_nbit_parity' depends on axioms: [propext, Quot.sound]
+'Dendron50.traceAB_traceBA_same_bag' depends on axioms: [propext]
+'Dendron50.dendroplexing_distinguishes_order' depends on axioms: [propext, Quot.sound]
+'Dendron50.bag_of_events_blind_to_order' depends on axioms: [propext, Quot.sound]
+'Dendron50.zero_basal_implies_zero_soma_any_apical' depends on axioms: [propext]
+'Dendron50.zero_basal_never_fires_any_apical' depends on axioms: [propext, Quot.sound]
+'Dendron50.somaPotential_nil_apical_le' depends on axioms: [propext, Quot.sound]
+'Dendron50.apical_amplification_monotone' depends on axioms: [propext, Quot.sound]
+'Dendron50.apical_strict_amplification_iff_positive_basal' depends on axioms: [propext, Quot.sound]
+'Dendron50.additive_negation_overridable' depends on axioms: [propext, Quot.sound]
+'Dendron50.shunting_veto_unoverridable' depends on axioms: [propext]
+'Dendron50.shunting_veto_blocks_any_threshold' depends on axioms: [propext, Quot.sound]
+'Dendron50.shunting_divisive_veto_zero' depends on axioms: [propext]
+'Dendron50.shunting_divisive_monotone_conductance' depends on axioms: [propext, Quot.sound]
+'Dendron50.composed_veto_active_if_mem_true' depends on axioms: [propext, Quot.sound]
+'Dendron50.composed_veto_monotone_append' depends on axioms: [propext]
+'Dendron50.composed_veto_unoverridable' depends on axioms: [propext, Quot.sound]
+'Dendron50.all_branches_vetoed_implies_zero_soma' depends on axioms: [propext, Quot.sound]
+'Dendron50.perisomatic_veto_unoverridable' does not depend on any axioms
+'Dendron50.vetoed_branch_invariant_under_arbitrary_drive' depends on axioms: [propext, Quot.sound]
+'Dendron50.labile_betting_step_martingale' depends on axioms: [propext, Quot.sound]
+'Dendron50.int_mul_nonneg_le' depends on axioms: [propext, Quot.sound]
+'Dendron50.labile_betting_wealth_nonneg' depends on axioms: [propext, Quot.sound]
+'Dendron50.ofNat_toNat_of_nonneg' depends on axioms: [propext, Quot.sound]
+'Dendron50.labile_betting_step_is_nat_supermartingale' depends on axioms: [propext, Quot.sound]
+'Dendron50.stoppedSpineWealth_lt_eq' depends on axioms: [propext, Quot.sound]
+'Dendron50.consolidatedBy_iff_stoppedSpineWealth_ge' depends on axioms: [propext]
+'Dendron50.stopped_spine_is_supermartingale' depends on axioms: [propext, Quot.sound]
+'Dendron50.supermartingale_expected_wealth_nonincreasing' depends on axioms: [propext, Quot.sound]
+'Dendron50.optional_stopping_labile_spine' depends on axioms: [propext, Quot.sound]
+'Dendron50.markov_on_stopped_spine' depends on axioms: [propext]
+'Dendron50.labile_spine_ville_bound' depends on axioms: [propext, Quot.sound]
+'Dendron50.labile_betting_eprocess_ville_bound' depends on axioms: [propext, Quot.sound]
+'Dendron50.sumFalseConsolidation_succ' depends on axioms: [propext, Quot.sound]
+'Dendron50.anyFalseConsolidation_le_sum' depends on axioms: [propext, Quot.sound]
+'Dendron50.atp_capped_spines_fwer_bound' depends on axioms: [propext, Quot.sound]
+'Dendron50.mdl_rejects_zero_gain_branch' depends on axioms: [propext, Quot.sound]
+'Dendron50.mdl_pac_rejects_insufficient_gain' depends on axioms: [propext, Quot.sound]
+'Dendron50.evalDendron_append' depends on axioms: [propext, Quot.sound]
+'Dendron50.disjoint_context_branch_zero_on_observed' does not depend on any axioms
+'Dendron50.metaplastic_freeze_preserves_eval' depends on axioms: [propext]
+'Dendron50.thymic_sprouting_preserves_observed' depends on axioms: [propext, Quot.sound]
+'Dendron50.thymic_iterated_sprouting_preserves_observed' depends on axioms: [propext, Quot.sound]
+'Dendron50.unscaled_residual_geometric_growth' depends on axioms: [propext, Quot.sound]
+'Dendron50.rescaled_residual_prefix_bound' depends on axioms: [propext, Quot.sound]
+'Dendron50.residual_depth_bounded_growth' depends on axioms: [propext, Quot.sound]
+'Dendron50.div_step_residual_bounded_growth' depends on axioms: [propext, Quot.sound]
+'Dendron50.contractive_residual_depth_bounded' depends on axioms: [propext]
+'Dendron50.symmetric_divisive_shunting_below_threshold' depends on axioms: [propext, Quot.sound]
+'Dendron50.symmetric_lateral_inhibition_abstains' depends on axioms: [propext, Quot.sound]
+'Dendron50.asymmetric_lateral_inhibition_selects_winner' depends on axioms: [propext, Quot.sound]
+'Dendron50.symmetric_hard_veto_lateral_abstains' depends on axioms: [propext, Quot.sound]
+'Dendron50.paged_lookup_mem_catalog' does not depend on any axioms
+'Dendron50.paged_lookup_none_of_not_mem' does not depend on any axioms
+'Dendron50.paged_response_preserves_provenance' does not depend on any axioms
+'Dendron50.unauthorized_sid_rejected' does not depend on any axioms
+'Dendron50.paged_multi_response_all_authorized' depends on axioms: [propext, Quot.sound]
+'Dendron50.anyVetoActive_append_left' depends on axioms: [propext]
+'Dendron50.oneshot_sprouting_preserves_all_pl05_vetoes' depends on axioms: [propext]
+'Dendron50.oneshot_thymic_rejects_pl05_poison' depends on axioms: [propext, Quot.sound]
+'Dendron50.oneshot_sprouting_generalizes_when_safe' depends on axioms: [propext]
+'Dendron50.oneshot_sprouting_preserves_positive_memory' depends on axioms: [propext]
+'Dendron50.paged_oneshot_preserves_provenance_and_pl05' depends on axioms: [propext]
+'Dendron50.pl05_inverted_role_blocked_after_oneshot' does not depend on any axioms
+
+--- NEGATIVE CONTROLS ---
+[REJECTED exit=1] NegControl_Dendron50_1.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Dendron50_1.lean:15:28: error: Tactic `decide` proved that the proposition
+[REJECTED exit=1] NegControl_Dendron50_2.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Dendron50_2.lean:13:2: error: omega could not prove the goal:
+[REJECTED exit=1] NegControl_Dendron50_3.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Dendron50_3.lean:14:2: error: omega could not prove the goal:
+[REJECTED exit=1] NegControl_Dendron50_4.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Dendron50_4.lean:13:2: error: omega could not prove the goal:
+[REJECTED exit=1] NegControl_Dendron50_5.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Dendron50_5.lean:24:2: error: Tactic `decide` proved that the proposition

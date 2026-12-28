@@ -1,0 +1,37 @@
+Compiler: Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Module: Macros51.lean
+ExitCode: 0
+DeclaredTheorems: 23
+PrintedAxiomAudits: 23
+NegativeControlsRejected: 3/3
+ZeroSorry: True | ZeroNativeDecide: True | ZeroWarnings: True
+
+--- LEAN KERNEL OUTPUT ---
+'Macros51.born_methylated_zero_gate' does not depend on any axioms
+'Macros51.lofo_nonpositive_forces_methylation' depends on axioms: [propext, Quot.sound]
+'Macros51.negative_methylation_auto_silences' depends on axioms: [propext, Quot.sound]
+'Macros51.zero_basal_blocks_apical_macro' depends on axioms: [propext]
+'Macros51.promoter_below_threshold_stays_methylated' depends on axioms: [propext, Quot.sound]
+'Macros51.all_methylated_preserves_mdl' depends on axioms: [propext]
+'Macros51.all_methylated_zero_boost' does not depend on any axioms
+'Macros51.all_methylated_zero_macro_cost' depends on axioms: [propext]
+'Macros51.filter_eq_nil_of_all_false' depends on axioms: [propext]
+'Macros51.insertByScore_congr' depends on axioms: [propext]
+'Macros51.rankPrimitives_congr' depends on axioms: [propext]
+'Macros51.methylated_macro_zero_budget_cost' depends on axioms: [propext]
+'Macros51.libraryBoost_append' depends on axioms: [propext]
+'Macros51.macroBudgetCost_append' depends on axioms: [propext]
+'Macros51.library_scaling_zero_degradation_when_silenced' depends on axioms: [propext]
+'Macros51.lofo_filtered_decoys_zero_degradation' depends on axioms: [propext, Quot.sound]
+'Macros51.combinedVisited_length_le_budget' depends on axioms: [propext, Quot.sound]
+'Macros51.combinedVisited_covers_cold_prefix' depends on axioms: [propext]
+'Macros51.nthOpt_mem_take' does not depend on any axioms
+'Macros51.epigenetic_cold_floor_preserves_completeness' depends on axioms: [propext, Quot.sound]
+'Macros51.epigenetic_oog_zero_error_calibration' depends on axioms: [propext]
+'Macros51.consensus_predict_safe_when_truth_survives' depends on axioms: [propext, Quot.sound]
+'Macros51.epigenetic_cold_floor_and_oog_preserved' depends on axioms: [propext, Quot.sound]
+
+--- NEGATIVE CONTROLS ---
+[REJECTED exit=1] NegControl_Macros51_1.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Macros51_1.lean:16:2: error: Tactic `decide` proved that the proposition
+[REJECTED exit=1] NegControl_Macros51_2.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Macros51_2.lean:16:2: error: Tactic `decide` proved that the proposition
+[REJECTED exit=1] NegControl_Macros51_3.lean: C:\Users\luisa\.gemini\antigravity\scratch\glypton-dendron\lean\NegControl_Macros51_3.lean:15:2: error: Tactic `decide` proved that the proposition
