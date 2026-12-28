@@ -19,7 +19,7 @@
 
 ## Core Scientific Findings (100% Audited from `results/` & `lean/`)
 
-**Glypton-Dendron** replaces passive point neurons and global backpropagation with active dendritic compartments: non-monotonic calcium action potentials ($\operatorname{dCaAP}(z)=\tanh(z)+0.25\,z\,e^{-z^2/2}$), ATP/MDL metabolic double-gate pruning, local 3-factor burst credit ($0\,W^\top$), shunting-inhibition veto, context-free frozen-base **`Auto-Supermask-16`**, physical **`E-Stitch`** shortcuts, epistemic/aleatoric **`VOI`** routing into monotone line-search $\mu\text{PC}$, and epigenetically methylated program-search macros.
+**Glypton-Dendron** replaces passive point neurons and global backpropagation with active dendritic compartments: non-monotonic calcium action potentials ($\mathrm{dCaAP}(z)=\tanh(z)+0.25\,z\,e^{-z^2/2}$), ATP/MDL metabolic double-gate pruning, local 3-factor burst credit ($0\,W^\top$), shunting-inhibition veto, context-free frozen-base **`Auto-Supermask-16`**, physical **`E-Stitch`** shortcuts, epistemic/aleatoric **`VOI`** routing into monotone line-search $\mu\text{PC}$, and epigenetically methylated program-search macros.
 
 | Pillar | Benchmark | **Glypton-Dendron (0-BP, 0 $W^\top$)** | Strongest Comparator | Delta / Gain |
 |---|---|---:|---:|---:|
