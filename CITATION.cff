@@ -40,6 +40,11 @@ keywords:
   - Formal Verification
   - Lean 4
   - Rust
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25709170"
+    description: "Zenodo v1.0.0 Version DOI (bilingual monographs + full reproducible archive)"
+doi: "10.5281/zenodo.25709170"
 version: "1.0.0"
 date-released: "2026-12-28"
 license: MIT
@@ -51,7 +56,8 @@ preferred-citation:
       affiliation: "Independent Researcher, Caracas, Venezuela"
       orcid: "https://orcid.org/0009-0005-0761-9337"
   title: "Glypton-Dendron (v5.0–v5.2): Biophysical Active-Dendrite Compartmentalization, Zero-Forgetting 200-Task Continual Learning Without Task IDs or Replay, VOI Adaptive Routing, and 213 Standalone Lean 4.36.0 Proofs"
+  doi: "10.5281/zenodo.25709170"
   year: 2026
   month: 12
   publisher: "Zenodo"
-  url: "https://github.com/luisagreda-aidev/glypton-dendron"
+  url: "https://doi.org/10.5281/zenodo.25709170"

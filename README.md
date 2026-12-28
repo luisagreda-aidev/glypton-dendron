@@ -1,5 +1,6 @@
 # Glypton-Dendron (`v5.0–v5.2`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25709170.svg)](https://doi.org/10.5281/zenodo.25709170)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-0D5C5C.svg)](LICENSE)
 [![Paper: CC BY 4.0](https://img.shields.io/badge/Paper_License-CC_BY_4.0-1B4F72.svg)](LICENSE)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean_4.36.0-213_Proofs_|_0_sorryAx-5B2C6F.svg)](lean/)
@@ -9,6 +10,7 @@
 **Biophysical Active-Dendrite Compartmentalization, Zero-Forgetting 200-Task Continual Learning Without Task IDs or Replay, and Value-of-Information Adaptive Routing**
 
 > **Bilingual Scientific Monograph (Paper I, v1.0.0):**
+> - **Zenodo DOI:** [`10.5281/zenodo.25709170`](https://doi.org/10.5281/zenodo.25709170)
 > - **English PDF:** [`paper/glypton_dendron_paper_en.pdf`](paper/glypton_dendron_paper_en.pdf) ([LaTeX source](paper/glypton_dendron_paper_en.tex))
 > - **Spanish PDF:** [`paper/glypton_dendron_paper_es.pdf`](paper/glypton_dendron_paper_es.pdf) ([LaTeX source](paper/glypton_dendron_paper_es.tex))
 > - **Author:** Luis Eduardo Agreda Gonzalez (Independent Researcher, Caracas, Venezuela · ORCID [`0009-0005-0761-9337`](https://orcid.org/0009-0005-0761-9337))
@@ -114,6 +116,7 @@ python scripts/verify_all.py
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  url          = {https://github.com/luisagreda-aidev/glypton-dendron}
+  doi          = {10.5281/zenodo.25709170},
+  url          = {https://doi.org/10.5281/zenodo.25709170}
 }
 ```
